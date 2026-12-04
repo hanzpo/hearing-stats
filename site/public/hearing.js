@@ -1,6 +1,8 @@
 import { getJSON, clock, minutes, pct, who, tagFor, el, summary } from "./common.js";
 
-const slug = new URLSearchParams(location.search).get("h");
+const params = new URLSearchParams(location.search);
+const slug = params.get("h");
+const startAt = Number(params.get("t")) || 0;
 const d = await getJSON(`/data/${slug}.json`);
 const S = summary(d);
 const role = (id) => (d.people[id] ? d.people[id].role : "unknown");
@@ -8,7 +10,12 @@ const isWitness = (id) => role(id) === "witness";
 
 document.title = `${S.wit.map((w) => who(d, w)).join(", ")} · Hearing stats`;
 document.getElementById("title").textContent = S.wit.map((w) => who(d, w)).join(", ");
-document.getElementById("meta").textContent = `${d.title} · ${d.committee} · ${d.date}`;
+document.getElementById("meta").append(
+  `${d.title} · ${d.committee} · ${d.date} · `,
+  el("a", { href: `https://www.youtube.com/watch?v=${d.source.id}`, target: "_blank", rel: "noopener" }, `Video (${d.source.publisher})`),
+  " · ",
+  el("a", { href: `/data/${slug}.json`, download: `${slug}.json` }, "Data"),
+);
 
 document.getElementById("numbers").append(
   ...[
@@ -24,13 +31,17 @@ let pending = null;
 window.onYouTubeIframeAPIReady = () => {
   player = new YT.Player("player", {
     videoId: d.source.id,
-    playerVars: { start: Math.floor(d.offset || 0), rel: 0, playsinline: 1 },
+    playerVars: { start: Math.floor((d.offset || 0) + startAt), rel: 0, playsinline: 1 },
     events: { onReady: () => pending != null && seek(pending) },
   });
 };
 if (window.YT && YT.Player) window.onYouTubeIframeAPIReady();
 
 function seek(t) {
+  t = Math.max(0, t);
+  const u = new URL(location.href);
+  u.searchParams.set("t", Math.floor(t));
+  history.replaceState(null, "", u);
   if (!player || !player.seekTo) return (pending = t);
   player.seekTo((d.offset || 0) + Math.max(0, t), true);
   player.playVideo();
@@ -47,12 +58,15 @@ for (const t of d.turns) {
     title: `${who(d, t.p)} ${clock(t.s)}`,
   }));
 }
+const head = el("b", { class: "head" });
+tl.append(head);
+const ticks = document.getElementById("ticks");
 tl.addEventListener("click", (e) => {
   const r = tl.getBoundingClientRect();
   seek(((e.clientX - r.left) / r.width) * d.duration);
 });
 document.getElementById("legend").append(
-  ...[["var(--witness)", "Witness"], ["var(--questioner)", "Senators"], ["var(--chair)", "Chair"]].map(([c, l]) =>
+  ...[["var(--witness)", "Witness"], ["var(--questioner)", "Senators"], ["var(--chair)", "Chair"], ["var(--mark)", "Interruption"]].map(([c, l]) =>
     el("span", {}, el("i", { style: `background:${c}` }), l),
   ),
 );
@@ -85,7 +99,8 @@ function drawRounds() {
       const p = d.people[r.questioner];
       const share = cols[3][1](r);
       return el("tr", { on: { click: () => seek(r.s) } },
-        el("td", { class: "name" }, who(d, r.questioner), " ", el("span", { class: "party" }, tagFor(p))),
+        el("td", { class: "name" }, who(d, r.questioner), " ", el("span", { class: "party" }, tagFor(p)),
+          r.note ? el("div", { class: "note" }, r.note) : null),
         el("td", { class: "num" }, minutes(r.questioner_seconds)),
         el("td", { class: "num" }, minutes(r.witness_seconds)),
         el("td", {}, el("div", { class: "share" },
@@ -142,6 +157,25 @@ document.getElementById("highlights").append(...cards.filter(([, rows]) => rows.
         at ? el("span", { class: "at" }, at) : null,
         el("span", { class: "val" }, val)))))));
 
+const words = (text) => text.split(/\s+/).filter(Boolean);
+const lastTurn = (p, t) => {
+  let best = null;
+  for (const x of d.turns) if (x.p === p && x.s < t && (!best || x.s > best.s)) best = x;
+  return best;
+};
+const nearTurn = (p, t) => {
+  let best = null;
+  for (const x of d.turns) if (x.p === p && Math.abs(x.s - t) < 2 && (!best || Math.abs(x.s - t) < Math.abs(best.s - t))) best = x;
+  return best;
+};
+function context(x) {
+  const a = lastTurn(x.of, x.t), b = nearTurn(x.by, x.t);
+  const lines = [];
+  if (a) { const w = words(a.text); lines.push(`${who(d, x.of)}: “${w.length > 12 ? "… " : ""}${w.slice(-12).join(" ")}”`); }
+  if (b) { const w = words(b.text); lines.push(`${who(d, x.by)}: “${w.slice(0, 12).join(" ")}${w.length > 12 ? " …" : ""}”`); }
+  return lines;
+}
+
 const filters = [
   ["All", () => true],
   ["Of the witness", (x) => isWitness(x.of)],
@@ -151,17 +185,33 @@ const filters = [
 let fIdx = 0;
 const fbox = document.getElementById("filter");
 const events = document.getElementById("events");
+const involved = [...new Set(d.interruptions.flatMap((x) => [x.by, x.of]))]
+  .filter((id) => d.people[id])
+  .sort((a, b) => who(d, a).localeCompare(who(d, b)));
+const personSel = el("select", { on: { change: () => drawEvents() } },
+  el("option", { value: "" }, "Anyone"),
+  involved.map((id) => el("option", { value: id }, who(d, id))));
 
 function drawEvents() {
+  const pid = personSel.value;
+  const byPerson = (x) => !pid || x.by === pid || x.of === pid;
   fbox.replaceChildren(...filters.map(([l, fn], i) =>
     el("button", { class: i === fIdx ? "on" : "", on: { click: () => { fIdx = i; drawEvents(); } } },
-      `${l} (${d.interruptions.filter(fn).length})`)));
-  events.replaceChildren(...d.interruptions.filter(filters[fIdx][1]).map((x) =>
+      `${l} (${d.interruptions.filter((x) => fn(x) && byPerson(x)).length})`)), personSel);
+  const shown = d.interruptions.filter((x) => filters[fIdx][1](x) && byPerson(x));
+  events.replaceChildren(...shown.map((x) =>
     el("li", {},
       el("button", { on: { click: () => seek(x.t - 4) } }, clock(x.t)),
-      el("span", {}, `${who(d, x.by)} interrupted ${who(d, x.of)}`),
+      el("div", {},
+        el("div", {}, `${who(d, x.by)} interrupted ${who(d, x.of)}`),
+        context(x).map((l) => el("div", { class: "quote" }, l))),
     )));
   if (!events.children.length) events.append(el("li", { class: "note" }, "None"));
+  ticks.replaceChildren(...shown.map((x) => el("i", {
+    style: `left:${(x.t / d.duration) * 100}%`,
+    title: `${clock(x.t)} ${who(d, x.by)} interrupted ${who(d, x.of)}`,
+    on: { click: () => seek(x.t - 4) },
+  })));
 }
 drawEvents();
 
@@ -185,18 +235,30 @@ const nodes = d.turns.map((t) => {
 turnsBox.append(...nodes);
 
 const esc = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
-document.getElementById("search").addEventListener("input", (e) => {
-  const q = e.target.value.trim().toLowerCase();
-  for (const n of nodes) {
-    const hit = !q || n._text.toLowerCase().includes(q);
+const search = document.getElementById("search");
+const speakerSel = document.getElementById("speaker");
+const count = document.getElementById("count");
+speakerSel.append(...[...new Set(d.turns.map((t) => t.p))]
+  .filter((id) => d.people[id])
+  .sort((a, b) => who(d, a).localeCompare(who(d, b)))
+  .map((id) => el("option", { value: id }, who(d, id))));
+function filterTurns() {
+  const q = search.value.trim().toLowerCase();
+  const sp = speakerSel.value;
+  const re = q ? new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi") : null;
+  let hits = 0;
+  d.turns.forEach((t, i) => {
+    const n = nodes[i];
+    const hit = (!sp || t.p === sp) && (!q || n._text.toLowerCase().includes(q));
     n.hidden = !hit;
-    if (!q) n._p.textContent = n._text;
-    else if (hit) {
-      const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
-      n._p.innerHTML = esc(n._text).replace(re, (m) => `<mark>${m}</mark>`);
-    }
-  }
-});
+    if (hit) hits++;
+    if (!re) n._p.textContent = n._text;
+    else if (hit) n._p.innerHTML = esc(n._text).replace(re, (m) => `<mark>${m}</mark>`);
+  });
+  count.textContent = q || sp ? `${hits} ${hits === 1 ? "turn" : "turns"}` : "";
+}
+search.addEventListener("input", filterTurns);
+speakerSel.addEventListener("change", filterTurns);
 
 const box = document.getElementById("transcript");
 let hovering = false;
@@ -205,7 +267,9 @@ box.addEventListener("mouseleave", () => (hovering = false));
 let current = -1;
 setInterval(() => {
   if (!player || !player.getCurrentTime || player.getPlayerState() !== 1) return;
+  head.style.display = "block";
   const t = player.getCurrentTime() - (d.offset || 0);
+  head.style.left = `${(t / d.duration) * 100}%`;
   let i = d.turns.findIndex((x) => x.e >= t);
   if (i < 0 || d.turns[i].s > t + 1) return;
   if (i === current) return;

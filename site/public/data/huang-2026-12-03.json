@@ -1622,6 +1622,7 @@
    "e": 11172.327,
    "interruptions_by_questioner": 6,
    "interruptions_of_questioner": 2,
+   "note": "Closing time, used for questions",
    "questioner": "warren",
    "questioner_seconds": 257.482,
    "s": 10826.575,

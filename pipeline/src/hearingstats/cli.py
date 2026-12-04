@@ -95,6 +95,10 @@ def export(slug):
         **{k: st[k] for k in ("rules", "duration", "questioning_start", "rounds", "interruptions", "turns")},
         "manifest": m["stages"],
     }
+    for n in h.get("round_notes", []):
+        for r in data["rounds"]:
+            if r["s"] <= n["at"] < r["e"]:
+                r["note"] = n["note"]
     SITE_DATA.mkdir(parents=True, exist_ok=True)
     write_json(SITE_DATA / f"{slug}.json", data)
     idx_path = SITE_DATA / "index.json"

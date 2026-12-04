@@ -19,6 +19,7 @@
     <div class="highlights" id="highlights"></div>
     <h2>Timeline</h2>
     <div class="timeline" id="timeline"></div>
+    <div class="ticks" id="ticks"></div>
     <div class="legend" id="legend"></div>
     <h2>Questioning rounds</h2>
     <div class="scroll"><table id="rounds"></table></div>
@@ -29,7 +30,11 @@
   <div class="side">
     <div class="video"><div id="player"></div></div>
     <div class="transcript" id="transcript">
-      <input id="search" type="search" placeholder="Search transcript">
+      <div class="tools">
+        <input id="search" type="search" placeholder="Search transcript">
+        <select id="speaker"><option value="">Everyone</option></select>
+      </div>
+      <div class="note" id="count"></div>
       <div id="turns"></div>
     </div>
   </div>

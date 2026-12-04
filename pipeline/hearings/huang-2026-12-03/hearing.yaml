@@ -206,5 +206,8 @@ corrections:
 - - bunt rochester
   - Blunt Rochester
 questioning_start: 736
+round_notes:
+  - at: 10827
+    note: Closing time, used for questions
 notes:
 - SPEAKER_11 is mapped to Crapo because the chair says 'Senator Grable' (a mistranscription) right before the turn. Inferred, not yet confirmed from video.

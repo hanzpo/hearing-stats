@@ -77,6 +77,9 @@ h2 { font-size: 18px; margin: 32px 0 12px; }
 
 .timeline { display: flex; height: 14px; border-radius: 3px; overflow: hidden; background: var(--soft); cursor: pointer; }
 .timeline i { display: block; height: 100%; }
+.timeline .head { display: none; position: absolute; top: 0; bottom: 0; width: 2px; background: var(--fg); pointer-events: none; }
+.ticks { position: relative; height: 8px; margin-top: 2px; }
+.ticks i { position: absolute; top: 0; width: 2px; height: 8px; margin-left: -1px; background: var(--mark); cursor: pointer; }
 .legend { display: flex; gap: 16px; color: var(--muted); font-size: 13px; margin-top: 6px; }
 .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
 
@@ -107,7 +110,7 @@ td.name { white-space: nowrap; }
 .card li .val { font-variant-numeric: tabular-nums; font-weight: 600; }
 
 .events { list-style: none; padding: 0; margin: 0; }
-.events li { display: flex; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.events li { display: flex; align-items: baseline; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); }
 .events button, .time {
   font: inherit;
   font-variant-numeric: tabular-nums;
@@ -119,6 +122,17 @@ td.name { white-space: nowrap; }
 }
 .events button:hover, .time:hover { color: var(--fg); text-decoration: underline; }
 
+select {
+  font: inherit;
+  font-size: 13px;
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--fg);
+}
+.events .quote { color: var(--muted); font-size: 13px; }
+.filter { align-items: center; }
 .filter { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
 .filter button {
   font: inherit;
@@ -133,11 +147,13 @@ td.name { white-space: nowrap; }
 .filter button.on { background: var(--fg); color: var(--bg); border-color: var(--fg); }
 
 .transcript { overflow-y: auto; border-top: 1px solid var(--line); padding-right: 6px; flex: 1; min-height: 240px; }
+.tools { display: flex; gap: 8px; margin: 10px 0 4px; }
+.tools input { flex: 1; min-width: 0; }
 .transcript input {
   width: 100%;
   font: inherit;
   padding: 7px 10px;
-  margin: 10px 0;
+  margin: 0;
   border: 1px solid var(--line);
   border-radius: 6px;
   background: var(--bg);
