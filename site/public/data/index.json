@@ -1,22 +1,385 @@
 [
  {
+  "by_questioners": 96,
+  "by_witness": 23,
   "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
   "date": "2026-12-03",
+  "manifest": {
+   "audio": {
+    "audio.wav": "503a966288e1ceb491fd3f2febbc7ae6ced26cec9a32a6c9b6fff4f6de3630c2"
+   },
+   "diarize": {
+    "diarization.json": "2256b2ee06b95281bd7f4ea871aa696666269d215a52d1a41e5f6af2f36e52ef"
+   },
+   "stats": {
+    "stats.json": "28a7d71e2618d0d692487f53423861cc00bfb0ff6a4fa252d330bbb0f3e18688"
+   },
+   "transcribe": {
+    "words.json": "ce300afcab782bb26daf8c37cac4ea83b336c21d87ac2b19cc134ceae9157701"
+   }
+  },
+  "rounds": 24,
+  "share": 0.34,
   "slug": "huang-2026-12-03",
+  "source": {
+   "id": "d-jQsrSTNhY",
+   "kind": "youtube",
+   "publisher": "Associated Press"
+  },
   "title": "Protecting America's AI Advantage: Oversight of U.S. Export Controls",
   "witnesses": [
    "Jensen Huang"
   ]
  },
  {
+  "accuracy": {
+   "max_error": 0.013,
+   "official_transcript": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61426/html/CHRG-119shrg61426.htm",
+   "official_words": 31727,
+   "our_words": 31352
+  },
+  "by_questioners": 14,
+  "by_witness": 4,
+  "committee": "Senate Committee on Commerce, Science, and Transportation",
+  "date": "2025-05-08",
+  "manifest": {
+   "audio": {
+    "audio.wav": "316e896eff086d7243d12170f72a775a3d99dcc6e5aee86b3f229b574567a400"
+   },
+   "diarize": {
+    "diarization.json": "062935accd7097be53a7536aa790d38c61a23b36c539c8d3ac92b59ec5a56416"
+   },
+   "stats": {
+    "stats.json": "b719e21329733148b8c3072b4328e8b5990e4cff8dbd9fc997296ea71cde1938"
+   },
+   "transcribe": {
+    "words.json": "16ecf1dc05edc1ce23cb0a357f2ad91f6a9d0b7cc1aa02d565672d37a39c3f98"
+   }
+  },
+  "rounds": 24,
+  "share": 0.521,
+  "slug": "altman-2025-05-08",
+  "source": {
+   "id": "jOqTg1W_F5Q",
+   "kind": "youtube",
+   "publisher": "CNBC Television"
+  },
+  "title": "Winning the AI Race: Strengthening U.S. Capabilities in Computing and Innovation",
+  "witnesses": [
+   "Sam Altman",
+   "Lisa Su",
+   "Michael Intrator",
+   "Brad Smith"
+  ]
+ },
+ {
+  "accuracy": {
+   "max_error": 0.013,
+   "official_transcript": "https://www.govinfo.gov/content/pkg/CHRG-118shrg57444/html/CHRG-118shrg57444.htm",
+   "official_words": 31917,
+   "our_words": 31963
+  },
+  "by_questioners": 101,
+  "by_witness": 19,
+  "committee": "Senate Committee on the Judiciary",
+  "date": "2024-01-31",
+  "manifest": {
+   "audio": {
+    "audio.wav": "71a2796897af2f2e1b4f077f96e7adc7c49a49689f354c4def96eca3b54a45ce"
+   },
+   "diarize": {
+    "diarization.json": "329e0c39ee2011954f18e6a2d4cbe520645ef4a2f2b4e53bef441c3f8ff07f2b"
+   },
+   "stats": {
+    "stats.json": "9da9c2eea58a850abe0cb469eb764675e56ef12f3701e0d0e3b494140655444e"
+   },
+   "transcribe": {
+    "words.json": "a5e66f10983e66b354541b48a7c39efdcde26676448a5d47d60b872a23a3f6b4"
+   }
+  },
+  "rounds": 19,
+  "share": 0.254,
+  "slug": "child-safety-2024-01-31",
+  "source": {
+   "id": "VDmeGQcpRLQ",
+   "kind": "youtube",
+   "publisher": "PBS NewsHour"
+  },
+  "title": "Big Tech and the Online Child Sexual Exploitation Crisis",
+  "witnesses": [
+   "Mark Zuckerberg",
+   "Shou Chew",
+   "Evan Spiegel",
+   "Linda Yaccarino",
+   "Jason Citron"
+  ]
+ },
+ {
+  "accuracy": {
+   "max_error": 0.017,
+   "official_transcript": "https://www.govinfo.gov/content/pkg/CHRG-118shrg53503/html/CHRG-118shrg53503.htm",
+   "official_words": 19593,
+   "our_words": 19834
+  },
+  "by_questioners": 8,
+  "by_witness": 4,
   "committee": "Senate Judiciary Subcommittee on Privacy, Technology, and the Law",
   "date": "2023-07-25",
+  "manifest": {
+   "audio": {
+    "audio.wav": "c3f80702872f20fd56574522098ed5c381218e4cd23e6576df5456de9f1cea8e"
+   },
+   "diarize": {
+    "diarization.json": "b6c563ef01900f12ae703fd45d813b16ca0e1aa3a4466fcc589b72ed2993af79"
+   },
+   "stats": {
+    "stats.json": "f9d778249d1e480305df9749dc2197f751cd315bcbeb15112930db4248ab0b84"
+   },
+   "transcribe": {
+    "words.json": "c3dda4f508c108c117a37298a6046137e3f4ae324a2da10ad62e1d4ffde485b8"
+   }
+  },
+  "rounds": 9,
+  "share": 0.558,
   "slug": "amodei-2023-07-25",
+  "source": {
+   "id": "3yorhctVvm4",
+   "kind": "youtube",
+   "publisher": "The Independent"
+  },
   "title": "Oversight of A.I.: Principles for Regulation",
   "witnesses": [
    "Dario Amodei",
    "Yoshua Bengio",
    "Stuart Russell"
+  ]
+ },
+ {
+  "accuracy": {
+   "max_error": 0.026,
+   "official_transcript": "https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm",
+   "official_words": 28290,
+   "our_words": 28347
+  },
+  "by_questioners": 27,
+  "by_witness": 17,
+  "committee": "Senate Judiciary Subcommittee on Privacy, Technology, and the Law",
+  "date": "2023-05-16",
+  "manifest": {
+   "audio": {
+    "audio.wav": "bbc561198a38096c15a8612ea03eed7723d95bbc804b18c1a4902c46aa3c572e"
+   },
+   "diarize": {
+    "diarization.json": "8d89cadba23af14ab7dd7041514a09f8ded45139b3bf79c3e4334cadf6021598"
+   },
+   "stats": {
+    "stats.json": "87366dd943a0628109c046c48e70d0914df9b4c15998a96172e5b00a42c0183a"
+   },
+   "transcribe": {
+    "words.json": "50d84fa1050a5a924be8ee6d90e184f0e0c2862bf7760cf07cb38c775a8520d5"
+   }
+  },
+  "rounds": 17,
+  "share": 0.457,
+  "slug": "altman-2023-05-16",
+  "source": {
+   "id": "AqbwNV61gCA",
+   "kind": "youtube",
+   "publisher": "The Independent"
+  },
+  "title": "Oversight of A.I.: Rules for Artificial Intelligence",
+  "witnesses": [
+   "Sam Altman",
+   "Gary Marcus",
+   "Christina Montgomery"
+  ]
+ },
+ {
+  "accuracy": {
+   "max_error": 0.033,
+   "official_transcript": "https://www.govinfo.gov/content/pkg/CHRG-117shrg54110/html/CHRG-117shrg54110.htm",
+   "official_words": 25779,
+   "our_words": 24652
+  },
+  "by_questioners": 3,
+  "by_witness": 5,
+  "committee": "Senate Commerce Subcommittee on Consumer Protection, Product Safety, and Data Security",
+  "date": "2021-10-05",
+  "manifest": {
+   "audio": {
+    "audio.wav": "7fc6d6c8cc8f0a3d535c52cc002c009d1bc885df8c013725214077fda0486b7a"
+   },
+   "diarize": {
+    "diarization.json": "53fde7471fd7d434865997bfd416bc2972ef72c864c734dd2ee1acef10a261b7"
+   },
+   "stats": {
+    "stats.json": "f715aee1deb51872afd0550d2c3165772cac3869e401cc7b9bd5f05212ad9f91"
+   },
+   "transcribe": {
+    "words.json": "2e5cbf114d3f8d0c2453f56f6813789110a4201e2067068da15f69bdd51b7ae0"
+   }
+  },
+  "rounds": 22,
+  "share": 0.446,
+  "slug": "haugen-2021-10-05",
+  "source": {
+   "id": "hHGIwcJ7THU",
+   "kind": "youtube",
+   "publisher": "PBS NewsHour"
+  },
+  "title": "Protecting Kids Online: Testimony from a Facebook Whistleblower",
+  "witnesses": [
+   "Frances Haugen"
+  ]
+ },
+ {
+  "by_questioners": 30,
+  "by_witness": 3,
+  "committee": "Senate Committee on the Judiciary",
+  "date": "2020-11-17",
+  "manifest": {
+   "audio": {
+    "audio.wav": "fef200f5678bf3217b9f1d0ee8f5adc2b7c7d216f8674bb49c05b099348d3660"
+   },
+   "diarize": {
+    "diarization.json": "c07228ef5a738538b84157daedcd3b58366771a0a40891304b3b7e6a2576d4b5"
+   },
+   "stats": {
+    "stats.json": "b800e14d14b649041ac576588dd2cb5df7cd8632a44b47bc199736dc1545afc9"
+   },
+   "transcribe": {
+    "words.json": "32d52da636e4a379779383d01c3622f24800120b22add4ec0495a7c13f69dbc8"
+   }
+  },
+  "rounds": 20,
+  "share": 0.364,
+  "slug": "zuckerberg-dorsey-2020-11-17",
+  "source": {
+   "id": "2MPU-LOg8c4",
+   "kind": "youtube",
+   "publisher": "CNBC Television"
+  },
+  "title": "Breaking the News: Censorship, Suppression, and the 2020 Election",
+  "witnesses": [
+   "Jack Dorsey",
+   "Mark Zuckerberg"
+  ]
+ },
+ {
+  "accuracy": {
+   "max_error": 0.008,
+   "official_transcript": "https://www.govinfo.gov/content/pkg/CHRG-116shrg54131/html/CHRG-116shrg54131.htm",
+   "official_words": 31148,
+   "our_words": 30962
+  },
+  "by_questioners": 22,
+  "by_witness": 2,
+  "committee": "Senate Committee on Commerce, Science, and Transportation",
+  "date": "2020-10-28",
+  "manifest": {
+   "audio": {
+    "audio.wav": "4fb4296578ffe853f3b8581ff585059f0f0523b88edc2465ce228cb184721626"
+   },
+   "diarize": {
+    "diarization.json": "1ab056a2f7b8b37a85b3fb54268db29d8ad87d37b4a431a4f66733fdb9b4dfa9"
+   },
+   "stats": {
+    "stats.json": "607f38c94c5f88d685f1fe0ae6eb6994feccf295c72822f84702a4cfcd61b297"
+   },
+   "transcribe": {
+    "words.json": "7272a2e30e995a191a90df14d3455b79d67f00f35d52ba93fdceec1ba22c4a60"
+   }
+  },
+  "rounds": 21,
+  "share": 0.364,
+  "slug": "dorsey-pichai-zuckerberg-2020-10-28",
+  "source": {
+   "id": "MDl_SERbni4",
+   "kind": "youtube",
+   "publisher": "Fox Business"
+  },
+  "title": "Does Section 230's Sweeping Immunity Enable Big Tech Bad Behavior?",
+  "witnesses": [
+   "Jack Dorsey",
+   "Sundar Pichai",
+   "Mark Zuckerberg"
+  ]
+ },
+ {
+  "accuracy": {
+   "max_error": 0.007,
+   "official_transcript": "https://www.govinfo.gov/content/pkg/CHRG-115shrg31350/html/CHRG-115shrg31350.htm",
+   "official_words": 22895,
+   "our_words": 23207
+  },
+  "by_questioners": 8,
+  "by_witness": 3,
+  "committee": "Senate Select Committee on Intelligence",
+  "date": "2018-09-05",
+  "manifest": {
+   "audio": {
+    "audio.wav": "34a8d62ce30636f291bc4a83e36f5f2195821760725e1817059b2a7f03a3cce1"
+   },
+   "diarize": {
+    "diarization.json": "04ce19f130c7d1ebb98e19d1051567c90805eca8b4cd5db6e3cfc96b851bf671"
+   },
+   "stats": {
+    "stats.json": "7d68431dca75970fe929414bcf16a035ca3d7a60bc602e76c159de10696cff1e"
+   },
+   "transcribe": {
+    "words.json": "b4050103f425e203253b4485512dbf12e7ed4ed662b3d53eb7bd00c6cabcbeb5"
+   }
+  },
+  "rounds": 14,
+  "share": 0.425,
+  "slug": "sandberg-dorsey-2018-09-05",
+  "source": {
+   "id": "Tov1AydRhvc",
+   "kind": "youtube",
+   "publisher": "CNBC Television"
+  },
+  "title": "Foreign Influence Operations' Use of Social Media Platforms (Company Witnesses)",
+  "witnesses": [
+   "Sheryl Sandberg",
+   "Jack Dorsey"
+  ]
+ },
+ {
+  "accuracy": {
+   "max_error": 0.005,
+   "official_transcript": "https://www.govinfo.gov/content/pkg/CHRG-115shrg37801/html/CHRG-115shrg37801.htm",
+   "official_words": 44165,
+   "our_words": 43237
+  },
+  "by_questioners": 46,
+  "by_witness": 4,
+  "committee": "Senate Committees on Commerce, Science, and Transportation and on the Judiciary",
+  "date": "2018-04-10",
+  "manifest": {
+   "audio": {
+    "audio.wav": "6a3670c80d8a310387f2a76909cdb2c21900683a09a5ebe2f8dae08d3a716923"
+   },
+   "diarize": {
+    "diarization.json": "9abdad15038a369c3a437999417217776d36e9b7c9c6850c41d8af67b3328df5"
+   },
+   "stats": {
+    "stats.json": "c26a67eb3768d77c8447e36ea457a1f7a5b60fb5135ac60838e6bb2dd8965785"
+   },
+   "transcribe": {
+    "words.json": "7aeb61b0a2a05887763293df2e3670a6cf446b7c8ac9cd96eaaa7c462b754ae2"
+   }
+  },
+  "rounds": 42,
+  "share": 0.414,
+  "slug": "zuckerberg-2018-04-10",
+  "source": {
+   "id": "qAZiDRonYZI",
+   "kind": "youtube",
+   "publisher": "PBS NewsHour"
+  },
+  "title": "Facebook, Social Media Privacy, and the Use and Abuse of Data",
+  "witnesses": [
+   "Mark Zuckerberg"
   ]
  }
 ]

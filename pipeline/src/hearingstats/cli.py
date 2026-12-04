@@ -79,6 +79,18 @@ def run(slug, stages, od=None):
             record(slug, st, files)
 
 
+def summary(data):
+    wit = {k for k, v in data["people"].items() if v["role"] == "witness"}
+    qs = sum(r["questioner_seconds"] for r in data["rounds"])
+    ws = sum(r["witness_seconds"] for r in data["rounds"])
+    return {
+        "share": r3(ws / (ws + qs)) if ws + qs else 0,
+        "by_questioners": sum(1 for x in data["interruptions"] if x["of"] in wit and x["by"] not in wit),
+        "by_witness": sum(1 for x in data["interruptions"] if x["by"] in wit),
+        "rounds": len(data["rounds"]),
+    }
+
+
 def export(slug):
     h = load_hearing(slug)
     st = read_json(out_dir(slug) / "stats.json")
@@ -90,9 +102,10 @@ def export(slug):
         "committee": h["committee"],
         "source": {k: h["source"][k] for k in ("kind", "id", "publisher")},
         "offset": h.get("trim", {}).get("start", 0),
+        "notes": h.get("site_notes", []),
         "people": {k: {**v, **st["people"].get(k, {})} for k, v in h["people"].items()},
         "unknown": st["people"].get("unknown"),
-        **{k: st[k] for k in ("rules", "duration", "questioning_start", "rounds", "interruptions", "turns")},
+        **{k: st[k] for k in ("rules", "duration", "questioning_start", "exclude", "rounds", "interruptions", "turns")},
         "manifest": m["stages"],
     }
     for n in h.get("round_notes", []):
@@ -106,7 +119,19 @@ def export(slug):
     idx = [x for x in idx if x["slug"] != slug] + [{
         "slug": slug, "title": h["title"], "date": str(h["date"]), "committee": h["committee"],
         "witnesses": [v["name"] for v in h["people"].values() if v["role"] == "witness"],
+        **summary(data),
+        "source": data["source"],
+        "manifest": data["manifest"],
     }]
+    if h.get("official_transcript"):
+        from .validate import accuracy
+        acc = accuracy(slug)
+        idx[-1]["accuracy"] = {
+            "official_transcript": h["official_transcript"],
+            "max_error": r3(acc["max_error"]),
+            "official_words": acc["official_words"],
+            "our_words": acc["our_words"],
+        }
     write_json(idx_path, sorted(idx, key=lambda x: x["date"], reverse=True))
     print(f"wrote {SITE_DATA / f'{slug}.json'}")
 

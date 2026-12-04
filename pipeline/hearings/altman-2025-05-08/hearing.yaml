@@ -137,7 +137,34 @@ people:
     party: D
     state: DE
     role: member
-speakers: {}
+questioning_start: 1871
+speakers:
+  SPEAKER_00: rosen
+  SPEAKER_01: blunt_rochester
+  SPEAKER_02: cantwell
+  SPEAKER_03: su
+  SPEAKER_04: fetterman
+  SPEAKER_05: sullivan
+  SPEAKER_06: curtis
+  SPEAKER_07: schmitt
+  SPEAKER_08: altman
+  SPEAKER_09: schatz
+  SPEAKER_10: lujan
+  SPEAKER_11: smith
+  SPEAKER_12: kim
+  SPEAKER_13: intrator
+  SPEAKER_14: cruz
+  SPEAKER_15: budd
+  SPEAKER_16: sheehy
+  SPEAKER_17: young
+  SPEAKER_18: klobuchar
+  SPEAKER_19: duckworth
+  SPEAKER_20: lummis
+  SPEAKER_21: moreno
+  SPEAKER_22: peters
+  SPEAKER_23: markey
+  SPEAKER_24: moran
+  SPEAKER_25: hickenlooper
 official_labels:
   Mr. Altman: altman
   Ms. Su: su

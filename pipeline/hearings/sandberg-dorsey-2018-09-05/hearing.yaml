@@ -89,7 +89,27 @@ people:
     party: D
     state: NM
     role: member
-speakers: {}
+exclude:
+- - 4640
+  - 5225
+questioning_start: 1470
+speakers:
+  SPEAKER_00: sandberg
+  SPEAKER_01: harris
+  SPEAKER_02: king
+  SPEAKER_03: blunt
+  SPEAKER_04: burr
+  SPEAKER_05: cotton
+  SPEAKER_06: rubio
+  SPEAKER_07: manchin
+  SPEAKER_08: wyden
+  SPEAKER_09: collins
+  SPEAKER_11: heinrich
+  SPEAKER_12: dorsey
+  SPEAKER_13: reed
+  SPEAKER_14: risch
+  SPEAKER_15: lankford
+  SPEAKER_16: warner
 official_labels:
   Ms. Sandberg: sandberg
   Mr. Dorsey: dorsey

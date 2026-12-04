@@ -1,0 +1,3104 @@
+{
+ "committee": "Senate Commerce Subcommittee on Consumer Protection, Product Safety, and Data Security",
+ "date": "2021-10-05",
+ "duration": 11101.722,
+ "exclude": [
+  [
+   5326,
+   6734
+  ]
+ ],
+ "interruptions": [
+  {
+   "by": "blumenthal",
+   "cut_at": 2044.589,
+   "of": "blackburn",
+   "overlap": 0.388,
+   "t": 2044.201
+  },
+  {
+   "by": "moran",
+   "cut_at": 3244.132,
+   "of": "haugen",
+   "overlap": 0.524,
+   "t": 3243.608
+  },
+  {
+   "by": "haugen",
+   "cut_at": 3245.87,
+   "of": "moran",
+   "overlap": 0.591,
+   "t": 3245.279
+  },
+  {
+   "by": "cantwell",
+   "cut_at": 3497.054,
+   "of": "moran",
+   "overlap": 1.451,
+   "t": 3495.603
+  },
+  {
+   "by": "blackburn",
+   "cut_at": 4871.81,
+   "of": "blumenthal",
+   "overlap": 1.08,
+   "t": 4870.73
+  },
+  {
+   "by": "blumenthal",
+   "cut_at": 4883.032,
+   "of": "lujan",
+   "overlap": 1.131,
+   "t": 4881.901
+  },
+  {
+   "by": "hickenlooper",
+   "cut_at": 6736.852,
+   "of": "blumenthal",
+   "overlap": 0.372,
+   "t": 6736.48
+  },
+  {
+   "by": "lummis",
+   "cut_at": 7524.965,
+   "of": "haugen",
+   "overlap": 0.372,
+   "t": 7524.593
+  },
+  {
+   "by": "haugen",
+   "cut_at": 7917.612,
+   "of": "sullivan",
+   "overlap": 0.405,
+   "t": 7917.207
+  },
+  {
+   "by": "sullivan",
+   "cut_at": 8064.323,
+   "of": "haugen",
+   "overlap": 0.523,
+   "t": 8063.8
+  },
+  {
+   "by": "haugen",
+   "cut_at": 8121.445,
+   "of": "sullivan",
+   "overlap": 0.422,
+   "t": 8121.023
+  },
+  {
+   "by": "haugen",
+   "cut_at": 8432.637,
+   "of": "scott_fl",
+   "overlap": 0.894,
+   "t": 8431.743
+  },
+  {
+   "by": "haugen",
+   "cut_at": 9849.108,
+   "of": "klobuchar",
+   "overlap": 0.557,
+   "t": 9848.551
+  }
+ ],
+ "manifest": {
+  "audio": {
+   "audio.wav": "7fc6d6c8cc8f0a3d535c52cc002c009d1bc885df8c013725214077fda0486b7a"
+  },
+  "diarize": {
+   "diarization.json": "53fde7471fd7d434865997bfd416bc2972ef72c864c734dd2ee1acef10a261b7"
+  },
+  "stats": {
+   "stats.json": "f715aee1deb51872afd0550d2c3165772cac3869e401cc7b9bd5f05212ad9f91"
+  },
+  "transcribe": {
+   "words.json": "2e5cbf114d3f8d0c2453f56f6813789110a4201e2067068da15f69bdd51b7ae0"
+  }
+ },
+ "notes": [
+  "The source video starts during Senator Blackburn's opening statement, so the chair's opening statement is not included."
+ ],
+ "offset": 0,
+ "people": {
+  "blackburn": {
+   "interrupted": 1,
+   "interruptions_made": 1,
+   "name": "Marsha Blackburn",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 294.185,
+   "round_seconds_witness": 209.062,
+   "rounds": 3,
+   "seconds": 717.899,
+   "state": "TN",
+   "words": 1587
+  },
+  "blumenthal": {
+   "interrupted": 2,
+   "interruptions_made": 2,
+   "name": "Richard Blumenthal",
+   "party": "D",
+   "role": "chair",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 790.474,
+   "round_seconds_witness": 543.109,
+   "rounds": 3,
+   "seconds": 962.734,
+   "state": "CT",
+   "words": 2550
+  },
+  "cantwell": {
+   "interrupted": 0,
+   "interruptions_made": 1,
+   "name": "Maria Cantwell",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 223.764,
+   "round_seconds_witness": 143.219,
+   "rounds": 1,
+   "seconds": 226.532,
+   "state": "WA",
+   "words": 682
+  },
+  "cruz": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "Ted Cruz",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 143.333,
+   "round_seconds_witness": 243.492,
+   "rounds": 1,
+   "seconds": 143.62,
+   "state": "TX",
+   "words": 417
+  },
+  "haugen": {
+   "interrupted": 3,
+   "interruptions_made": 5,
+   "name": "Frances Haugen",
+   "role": "witness",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 0.0,
+   "round_seconds_witness": 0.0,
+   "rounds": 0,
+   "seconds": 3816.378,
+   "title": "Former product manager, Facebook",
+   "words": 11662
+  },
+  "hickenlooper": {
+   "interrupted": 0,
+   "interruptions_made": 1,
+   "name": "John Hickenlooper",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 151.488,
+   "round_seconds_witness": 128.452,
+   "rounds": 1,
+   "seconds": 160.565,
+   "state": "CO",
+   "words": 410
+  },
+  "klobuchar": {
+   "interrupted": 1,
+   "interruptions_made": 0,
+   "name": "Amy Klobuchar",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 1,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 440.981,
+   "round_seconds_witness": 289.589,
+   "rounds": 2,
+   "seconds": 443.074,
+   "state": "MN",
+   "words": 1287
+  },
+  "lee": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "Mike Lee",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 298.772,
+   "round_seconds_witness": 112.187,
+   "rounds": 1,
+   "seconds": 299.042,
+   "state": "UT",
+   "words": 790
+  },
+  "lujan": {
+   "interrupted": 1,
+   "interruptions_made": 0,
+   "name": "Ben Ray Luján",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 234.324,
+   "round_seconds_witness": 137.971,
+   "rounds": 1,
+   "seconds": 241.139,
+   "state": "NM",
+   "words": 651
+  },
+  "lummis": {
+   "interrupted": 0,
+   "interruptions_made": 1,
+   "name": "Cynthia Lummis",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 1,
+   "round_seconds_own": 174.64,
+   "round_seconds_witness": 155.335,
+   "rounds": 1,
+   "seconds": 177.357,
+   "state": "WY",
+   "words": 372
+  },
+  "markey": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "Ed Markey",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 706.946,
+   "round_seconds_witness": 277.442,
+   "rounds": 2,
+   "seconds": 707.318,
+   "state": "MA",
+   "words": 1752
+  },
+  "moran": {
+   "interrupted": 2,
+   "interruptions_made": 1,
+   "name": "Jerry Moran",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 1,
+   "round_interruptions_of_witness": 1,
+   "round_seconds_own": 72.682,
+   "round_seconds_witness": 217.183,
+   "rounds": 1,
+   "seconds": 83.077,
+   "state": "KS",
+   "words": 206
+  },
+  "schatz": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "Brian Schatz",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 97.608,
+   "round_seconds_witness": 182.4,
+   "rounds": 1,
+   "seconds": 98.047,
+   "state": "HI",
+   "words": 296
+  },
+  "scott_fl": {
+   "interrupted": 1,
+   "interruptions_made": 0,
+   "name": "Rick Scott",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 1,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 90.82,
+   "round_seconds_witness": 192.341,
+   "rounds": 1,
+   "seconds": 91.208,
+   "state": "FL",
+   "words": 331
+  },
+  "sullivan": {
+   "interrupted": 2,
+   "interruptions_made": 1,
+   "name": "Dan Sullivan",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 2,
+   "round_interruptions_of_witness": 1,
+   "round_seconds_own": 158.729,
+   "round_seconds_witness": 171.619,
+   "rounds": 1,
+   "seconds": 160.046,
+   "state": "AK",
+   "words": 459
+  },
+  "thune": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "John Thune",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 199.666,
+   "round_seconds_witness": 174.351,
+   "rounds": 1,
+   "seconds": 199.986,
+   "state": "SD",
+   "words": 581
+  },
+  "wicker": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "Roger Wicker",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 0.0,
+   "round_seconds_witness": 0.0,
+   "rounds": 0,
+   "seconds": 158.402,
+   "state": "MS",
+   "words": 368
+  },
+  "young": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "Todd Young",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 103.073,
+   "round_seconds_witness": 192.577,
+   "rounds": 1,
+   "seconds": 104.623,
+   "state": "IN",
+   "words": 251
+  }
+ },
+ "questioning_start": 673.0,
+ "rounds": [
+  {
+   "e": 1685.168,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "blumenthal",
+   "questioner_seconds": 187.647,
+   "s": 1209.749,
+   "seconds": {
+    "blackburn": 0.405,
+    "blumenthal": 187.647,
+    "haugen": 221.807,
+    "hickenlooper": 0.709,
+    "klobuchar": 0.388,
+    "schatz": 0.439,
+    "unknown": 0.034,
+    "young": 0.775
+   },
+   "witness_seconds": 221.807
+  },
+  {
+   "e": 2047.373,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "blackburn",
+   "questioner_seconds": 188.498,
+   "s": 1685.168,
+   "seconds": {
+    "blackburn": 188.498,
+    "blumenthal": 3.409,
+    "cantwell": 0.355,
+    "haugen": 153.881,
+    "lujan": 0.102,
+    "unknown": 1.198
+   },
+   "witness_seconds": 153.881
+  },
+  {
+   "e": 2440.055,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "klobuchar",
+   "questioner_seconds": 239.492,
+   "s": 2047.373,
+   "seconds": {
+    "blackburn": 0.557,
+    "blumenthal": 0.017,
+    "cantwell": 0.017,
+    "haugen": 138.591,
+    "klobuchar": 239.492,
+    "unknown": 0.051
+   },
+   "witness_seconds": 138.591
+  },
+  {
+   "e": 2832.01,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "thune",
+   "questioner_seconds": 199.666,
+   "s": 2440.055,
+   "seconds": {
+    "blackburn": 0.472,
+    "blumenthal": 0.388,
+    "cantwell": 0.085,
+    "haugen": 174.351,
+    "scott_fl": 0.388,
+    "thune": 199.666
+   },
+   "witness_seconds": 174.351
+  },
+  {
+   "e": 3148.889,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "schatz",
+   "questioner_seconds": 97.608,
+   "s": 2832.01,
+   "seconds": {
+    "blumenthal": 0.439,
+    "haugen": 182.4,
+    "schatz": 97.608
+   },
+   "witness_seconds": 182.4
+  },
+  {
+   "e": 3495.62,
+   "interruptions_by_questioner": 1,
+   "interruptions_of_questioner": 1,
+   "questioner": "moran",
+   "questioner_seconds": 72.682,
+   "s": 3186.976,
+   "seconds": {
+    "blackburn": 0.237,
+    "cantwell": 0.017,
+    "haugen": 217.183,
+    "moran": 72.682,
+    "unknown": 0.354
+   },
+   "witness_seconds": 217.183
+  },
+  {
+   "e": 3867.376,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "cantwell",
+   "questioner_seconds": 223.764,
+   "s": 3495.62,
+   "seconds": {
+    "blackburn": 0.321,
+    "cantwell": 223.764,
+    "haugen": 143.219,
+    "lummis": 0.287,
+    "moran": 1.434
+   },
+   "witness_seconds": 143.219
+  },
+  {
+   "e": 4332.451,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "lee",
+   "questioner_seconds": 298.772,
+   "s": 3883.12,
+   "seconds": {
+    "blumenthal": 3.848,
+    "haugen": 112.187,
+    "lee": 298.772,
+    "sullivan": 0.017,
+    "thune": 0.084,
+    "unknown": 0.439,
+    "young": 0.017
+   },
+   "witness_seconds": 112.187
+  },
+  {
+   "e": 4848.1,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "markey",
+   "questioner_seconds": 378.218,
+   "s": 4332.451,
+   "seconds": {
+    "blumenthal": 0.844,
+    "haugen": 106.01,
+    "hickenlooper": 1.08,
+    "markey": 378.218,
+    "unknown": 0.557
+   },
+   "witness_seconds": 106.01
+  },
+  {
+   "e": 4923.667,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "blackburn",
+   "questioner_seconds": 18.14,
+   "s": 4887.217,
+   "seconds": {
+    "blackburn": 18.14,
+    "blumenthal": 0.81,
+    "haugen": 15.323
+   },
+   "witness_seconds": 15.323
+  },
+  {
+   "e": 6744.226,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "lujan",
+   "questioner_seconds": 234.324,
+   "s": 4933.319,
+   "seconds": {
+    "blumenthal": 2.498,
+    "haugen": 137.971,
+    "hickenlooper": 5.586,
+    "lujan": 234.324,
+    "sullivan": 0.05,
+    "unknown": 0.067
+   },
+   "witness_seconds": 137.971
+  },
+  {
+   "e": 7050.946,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "hickenlooper",
+   "questioner_seconds": 151.488,
+   "s": 6744.226,
+   "seconds": {
+    "blumenthal": 1.063,
+    "haugen": 128.452,
+    "hickenlooper": 151.488,
+    "lujan": 0.455
+   },
+   "witness_seconds": 128.452
+  },
+  {
+   "e": 7464.181,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "cruz",
+   "questioner_seconds": 143.333,
+   "s": 7050.946,
+   "seconds": {
+    "blumenthal": 2.228,
+    "cruz": 143.333,
+    "haugen": 243.492,
+    "klobuchar": 1.468,
+    "thune": 0.236,
+    "unknown": 0.523
+   },
+   "witness_seconds": 243.492
+  },
+  {
+   "e": 7840.713,
+   "interruptions_by_questioner": 1,
+   "interruptions_of_questioner": 0,
+   "questioner": "lummis",
+   "questioner_seconds": 174.64,
+   "s": 7464.181,
+   "seconds": {
+    "blackburn": 0.017,
+    "blumenthal": 2.835,
+    "haugen": 155.335,
+    "lummis": 174.64,
+    "unknown": 0.372
+   },
+   "witness_seconds": 155.335
+  },
+  {
+   "e": 8207.288,
+   "interruptions_by_questioner": 1,
+   "interruptions_of_questioner": 2,
+   "questioner": "sullivan",
+   "questioner_seconds": 158.729,
+   "s": 7840.713,
+   "seconds": {
+    "blumenthal": 4.825,
+    "haugen": 171.619,
+    "lujan": 0.505,
+    "sullivan": 158.729,
+    "unknown": 0.49
+   },
+   "witness_seconds": 171.619
+  },
+  {
+   "e": 8544.738,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 1,
+   "questioner": "scott_fl",
+   "questioner_seconds": 90.82,
+   "s": 8242.574,
+   "seconds": {
+    "cruz": 0.287,
+    "haugen": 192.341,
+    "scott_fl": 90.82
+   },
+   "witness_seconds": 192.341
+  },
+  {
+   "e": 9327.89,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "blumenthal",
+   "questioner_seconds": 442.377,
+   "s": 8544.738,
+   "seconds": {
+    "blumenthal": 442.377,
+    "haugen": 190.909,
+    "hickenlooper": 0.522,
+    "sullivan": 0.761,
+    "unknown": 1.333,
+    "young": 0.725
+   },
+   "witness_seconds": 190.909
+  },
+  {
+   "e": 9669.001,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "young",
+   "questioner_seconds": 103.073,
+   "s": 9327.89,
+   "seconds": {
+    "blumenthal": 3.071,
+    "haugen": 192.577,
+    "unknown": 0.591,
+    "young": 103.073
+   },
+   "witness_seconds": 192.577
+  },
+  {
+   "e": 9806.127,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "blackburn",
+   "questioner_seconds": 87.547,
+   "s": 9669.001,
+   "seconds": {
+    "blackburn": 87.547,
+    "blumenthal": 0.894,
+    "cantwell": 0.54,
+    "haugen": 39.858,
+    "lummis": 1.603
+   },
+   "witness_seconds": 39.858
+  },
+  {
+   "e": 10186.321,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 1,
+   "questioner": "klobuchar",
+   "questioner_seconds": 201.489,
+   "s": 9806.127,
+   "seconds": {
+    "blackburn": 0.185,
+    "blumenthal": 2.396,
+    "haugen": 150.998,
+    "hickenlooper": 0.303,
+    "klobuchar": 201.489,
+    "sullivan": 0.489,
+    "unknown": 1.198,
+    "wicker": 0.523
+   },
+   "witness_seconds": 150.998
+  },
+  {
+   "e": 10738.032,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "markey",
+   "questioner_seconds": 328.728,
+   "s": 10186.321,
+   "seconds": {
+    "haugen": 171.432,
+    "hickenlooper": 0.506,
+    "lummis": 0.422,
+    "markey": 328.728,
+    "unknown": 0.54
+   },
+   "witness_seconds": 171.432
+  },
+  {
+   "e": 11101.722,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "blumenthal",
+   "questioner_seconds": 160.45,
+   "s": 10738.032,
+   "seconds": {
+    "blumenthal": 160.45,
+    "haugen": 130.393,
+    "lee": 0.27,
+    "markey": 0.372,
+    "unknown": 0.084
+   },
+   "witness_seconds": 130.393
+  }
+ ],
+ "rules": {
+  "interruption_min_hold_after": 1.0,
+  "interruption_min_lead": 0.5,
+  "interruption_min_overlap": 0.3,
+  "interruption_min_turn": 1.5,
+  "loop_max_phrase": 8,
+  "loop_min_repeats": 4,
+  "loop_min_repeats_single": 6,
+  "round_merge_gap": 2.0,
+  "round_min_turn": 10.0,
+  "round_min_witness": 10.0,
+  "turn_merge_gap": 0.5,
+  "word_snap": 1.0
+ },
+ "slug": "haugen-2021-10-05",
+ "source": {
+  "id": "hHGIwcJ7THU",
+  "kind": "youtube",
+  "publisher": "PBS NewsHour"
+ },
+ "title": "Protecting Kids Online: Testimony from a Facebook Whistleblower",
+ "turns": [
+  {
+   "e": 440.1,
+   "p": "blackburn",
+   "s": 0.0,
+   "text": "looking at how they are evading that law and working around it and as the chairman said a privacy and online privacy passing a federal privacy standard has been long in the works I filed my first privacy bill when I was in the house back in 2012 and I think that it will be this Congress and this subcommittee that is going to lead the way to online privacy, data security, Section 230 reforms, and of course Senator Klobuchar always wants to talk about antitrust. And I have to give a nod, Senator Markey is down there. When we were in the House, we were probably two of the only ones who were talking about the need to have a federal privacy standard. Now as the chairman mentioned, last week we heard from Miss Davis who had global safety for Facebook and it was surprising to us that what she tried to do was to minimize the information that was in these documents to minimize the research and to minimize the knowledge that Facebook had at one point I even reminded her the research was was not third-party research. The research was their, Facebook's, internal research. So they knew what they were doing. They knew where the violations were. And they know they are guilty. They know this. Their research tells them this. last week in advance of our hearing Facebook released two studies and said that the Wall Street Journal was all wrong they had just gotten it wrong as if the Wall Street Journal did not know how to read these documents and how to work through this research having seen the data that you've presented and the other studies that Facebook did not publicly share, I feel pretty confident that it's Facebook who has done the misrepresenting to this committee. Here are some of the numbers that Facebook chose not to share. And Mr. Chairman, I think it's important that we look at these as we talk about the setting for this hearing, what we learned last week, what you and I have been learning over the past three years about big tech and Facebook and here you go 66% of teen girls on Instagram and 40% of teen boys experience negative social comparisons this is Facebook's research 52% of teen girls who experienced negative social comparison on Instagram said it was caused by images related to beauty Social comparison is worse on Instagram because it is perceived as real life but based on celebrity standards. Social comparison mimics the grief cycle and includes a downward emotional spiral encompassing a range of emotions from jealousy to self-proclaimed body dysmorphia. Facebook addiction, which Facebook calls, conveniently, problematic use, is most severe in teens peaking at age 14. Here's what else we know. Facebook is not interested in making significant changes to improve kids safety on their platforms, at least not when that would would result in losing eyeballs on post, or decreasing their ad revenues. In fact, Facebook is running scared, as they know that in their own words, young adults are less active and less engaged on Facebook, and that they are running out of teens to add to Instagram. So teens are looking at other platforms like TikTok, and Facebook is only making those changes that add to its users' numbers and ultimately its profits. Follow the money. So what are these changes? Allowing users to create multiple accounts that Facebook does not delete and encouraging teens to create second accounts they can hide from their parents. They are also studying younger and younger children as young as eight so that they can market to them. and while miss davis says that kids below 13 are not allowed on facebook or instagram we know that they are because she told us that they recently had deleted 600 000 accounts from children under age 13. so how do you get that many underage accounts if you aren't turning a blind eye to them in the first place and then in order to try to clean it up you go to delete it and then you say oh by the way we just in the last month deleted six hundred thousand underage accounts and speaking of turning a blind eye Facebook turns a blind eye to user privacy news broke yesterday that the private data of over over 1.5 billion, that's right, 1.5 billion Facebook users is being sold on a hacking forum. That's its biggest data breach to date. Examples like this underscore my strong concerns about Facebook collecting the data of kids and teens and what they are doing with it. Facebook also turns a blind eye toward blatant human exploitation, taking place on its platform, trafficking, forced labor, cartels, the worst possible things one can imagine. Big tech companies have gotten away with abusing consumers for too long. It is clear that Facebook prioritizes profit over the well-being of children and all users. So, as a mother and a grandmother, this is an issue that is of particular concern to me. So, we thank you for being here today, Ms. Haugen, and we look forward to getting to the truth about what Facebook is doing with users' data and how they are abusing their privacy and how they show a lack of respect for the individuals that are on their network. We look forward to the testimony. Thank you, Mr. Chairman. Thanks,"
+  },
+  {
+   "e": 447.56,
+   "p": "blumenthal",
+   "s": 440.18,
+   "text": "Senator Blackman. Thank you, Senator Blackman. I don't know whether a ranking member would like to make... If you don't mind,"
+  },
+  {
+   "e": 619.64,
+   "p": "wicker",
+   "s": 447.74,
+   "text": "thank you, Chairman Blumenthal, and I will just take a moment or two, and I do appreciate being able to speak speak as ranking member of the full committee this this miss how can this is a this a subcommittee hearing you see some vacant seats there's pretty good attendance for a subcommittee there are also a lot of things going on so people will be coming get going but i'm i'm willing to predict that this will have almost 100 attendance by members of the subcommittee because of the importance of this subject matter so thanks for coming forward to share concerns concerns about Facebook's business practices, particularly with respect to children and teens. And of course, that is the main topic of our—it's the title of our hearing today, Protecting Kids Online. The recent revelations about Facebook's mental health effects on children and its plan to target younger audiences are indeed disturbing. I think you're going to see a lot of bipartisan concern about this today and in future hearings. They show how urgent it is for Congress to act against powerful tech companies on behalf of children and the broader public. And I say powerful tech companies, they are possessive of immense, immense power. Their product is addictive, and people on both sides of this dais are concerned about this. I talked to an opinion maker just down the hall a few moments before this hearing. This person said the tech gods have been demystified now. And I think this hearing today, Mr. Chair, is part of the process of demystifying big tech. The children of America are hooked on their product. It is often destructive and harmful, and there is a cynical knowledge. on behalf of the leadership of these big tech companies, that that is true. Ms. Hogan, I hope you will have a chance to talk about your work experience at Facebook and perhaps compare it to other social media companies. I also look forward to hearing your thoughts on how this committee and how this Congress can ensure greater accountability and transparency, especially with regard to children. So thank you, Mr. Chairman, and thank you, Ms. Hogan, for being here today."
+  },
+  {
+   "e": 665.34,
+   "p": "blumenthal",
+   "s": 620.46,
+   "text": "Thanks, Senator Wicker. Our witness this morning is Frances Haugen. She was the lead product manager on Facebook's Civic Misinformation Team. She holds a degree in electrical and computer engineering from Olin College and an MBA from Harvard. She made the courageous decision, as all of us here and many others around the world know, to leave Facebook and reveal the terrible truths about the company she learned during her tenure there. And I think we are all in agreement here in expressing our gratitude and our admiration for your bravery in coming forward. Thank you, Ms. Haugen. Please proceed."
+  },
+  {
+   "e": 1207.14,
+   "p": "haugen",
+   "s": 672.8,
+   "text": "Good afternoon, Chairman Blumenthal, Ranking Member Blackburn, and members of the Subcommittee. Thank you for the opportunity to appear before you. My name is Frances Haugen. I used to work at Facebook. I joined Facebook because I think Facebook has the potential to bring out the best in us. But I'm here today because I believe Facebook's products harm children, stoke division, and weaken our democracy. The company's leadership knows how to make Facebook and Instagram safer, but won't make the necessary changes because they have put their astronomical profits before people. Congressional action is needed. They won't solve this crisis without your help. Yesterday we saw Facebook get taken off the internet. I don't know why I went down, but I know that for more than five hours, Facebook wasn't used to deepen divides, destabilize democracies, and make young girls and women feel bad about their bodies. It also means that millions of small businesses weren't able to reach potential customers, and countless photos of new babies weren't joyously celebrated by family and friends around the world. I believe in the potential of Facebook. We can have social media we enjoy that connects us without tearing apart our democracy, putting our children in danger, and sowing ethnic violence around the world. We can do better. I have worked as a product manager at large tech companies since 2006, including Google, Pinterest, Yelp, and Facebook. My job has largely focused on algorithmic products like Google Plus Search and recommendation systems like the one that powers the Facebook newsfeed. Having worked on four different types of social networks, I understand how complex and nuanced these problems are. However, the choices being made inside of Facebook are disastrous for our children, for our public safety, for our privacy, and for our democracy. And that is why we must demand Facebook make changes. During my time at Facebook, Facebook, first working as the lead product manager for civic misinformation and later on counterespionage, I saw Facebook repeatedly encounter conflicts between its own profits and our safety. Facebook consistently resolved these conflicts in favor of its own profits. The result has been more division, more harm, more lies, more threats, and more combat. In some cases, this dangerous online talk has led to actual violence that harms and and even kills people. This is not simply a matter of certain social media users being angry or unstable or about one side being radicalized against the other. It is about Facebook choosing to grow at all costs, becoming an almost trillion dollar company by buying its profits with our safety. During my time at Facebook, I came to realize a devastating truth. Almost no one outside of Facebook knows what happens inside of Facebook. The company intentionally hides vital information from the public, from the U.S. government, and from governments around the world. The documents I have provided to Congress prove that Facebook has repeatedly misled the public about what its own research reveals about the safety of children, the efficacy of its artificial intelligence systems, and its role in spreading divisive and extreme messages. messages. I came forward because I believe that every human being deserves the dignity of the truth. The severity of this crisis demands that we break out of our previous regulatory frames. Facebook wants to trick you into thinking that privacy protections or changes to Section 230 alone will be sufficient. While important, these will not get to the core of the issue, which is that no one truly understands the destructive choices made by Facebook, except Facebook. We can afford nothing less than full transparency. As long as Facebook is operating in the shadows, hiding its research from public scrutiny, it is unaccountable. Until the incentives change, Facebook will not change. Left alone, Facebook will continue to make choices that go against the common good, good. Our common good. When we realized big tobacco was hiding the harms it caused, the government took action. When we figured out cars were safer with seatbelts, the government took action. And when our government learned that opioids were taking lives, the government took action. I implore you to do the same here. Today, Facebook shapes our perception of the world by choosing the information we see. Even those who don't use Facebook are are impacted by the majority who do. A company with such frightening influence over so many people, over their deepest thoughts, feelings, and behavior, needs real oversight. But Facebook's closed design means it has no real oversight. Only Facebook knows how it personalizes your feed for you. At other large tech companies like Google, any independent researcher can download from the internet the company search results and write papers about what they find and they do but Facebook hides behind walls that keeps researchers and regulators from understanding the true dynamics of their system Facebook will tell you privacy means they can't give you data this is not true when tobacco companies claimed that filtered cigarettes were safer for consumers scientists could independently independently invalidate these marketing messages and confirm that, in fact, they posed a greater threat to human health. The public cannot do the same with Facebook. We are given no other option than to take their marketing messages on blind faith. Not only does the company hide most of its own data, my disclosure has proved that when Facebook is directly asked questions as important as how do you impact the health and safety of our children they mislead and they they choose to mislead and misdirect Facebook has not earned our blind faith this inability to see into Facebook's actual systems and confirm how they work is communicated and to work as can and confirm that they work as communicated is like the Department of Transportation regulating cars by only watching them drive down the highway today no regulator has a menu of solutions for how to fix facebook because facebook didn't want them to know enough about what's causing the problems otherwise they wouldn't otherwise there wouldn't have been need for a whistleblower how is the public supposed to assess if facebook is resolving conflicts of interest in a way that is aligned with the public good if the public has no visibility into how facebook operates rates. This must change. Facebook wants you to believe that the problems we're talking about are unsolvable. They want you to believe in false choices. They want you to believe that you must choose between a Facebook full of divisive and extreme content or losing one of the most important values our country was founded upon, free speech. That you must choose between public oversight of Facebook's choices and your personal privacy. That to be able to share fun photos of your kids with old friends you must also be inundated with anger-driven virality they want you to believe that this is just part of the deal i am here today to tell you that's not true these problems are solvable a safer free speech respecting more enjoyable social media is possible but there is one thing that i hope everyone takes away from these disclosures it is that facebook can change but is clearly not going to do so on its own my fear is that without action divisive and extremist behaviors we see today are only the beginning what we saw in myanmar and are now seeing in ethiopia are only the opening chapters of a story so terrifying no one wants to read the end of it congress can change the rules that facebook plays by and stop the many harms it is now causing We now know the truth about Facebook's destructive impact. I really appreciate the seriousness which the members of Congress and the Securities and Exchange Commission are approaching these issues. I came forward at great personal risk because I believe we still have time to act. But we must act now. I'm asking you, our elected representatives, to act. Thank you."
+  },
+  {
+   "e": 1282.9,
+   "p": "blumenthal",
+   "s": 1209.22,
+   "text": "Thank you, Ms. Haugen. And thank you for taking that personal risk. And we will do anything and everything to protect and stop any retaliation against you and any legal action that the company may bring to bear, or anyone else. And we've made that, I think, very clear in the course of these proceedings. I want to ask you about this idea of disclosure. You've talked about looking, in effect, at a car going down the road, and we're going to have five-minute rounds of questions, maybe a second round if you're willing to do it. We're here today to look under the hood, and that's what we need to do more. In August, Senator Blackburn and I wrote to Mark Zuckerberg, and we asked him pretty straightforward questions about how the company works and safeguards children and teens on Instagram, Facebook, Dodge, Duff, Sidetrack, in effect misled us. So I'm going to ask you a few straightforward questions to break down some of what you have said and"
+  },
+  {
+   "e": 1283.38,
+   "p": "schatz",
+   "s": 1282.9,
+   "text": "if"
+  },
+  {
+   "e": 1297.58,
+   "p": "blumenthal",
+   "s": 1283.38,
+   "text": "you can answer them yes or no that would be great as Facebook's research its own research ever found that its platforms can have a negative effect on children and teens mental health or well-being"
+  },
+  {
+   "e": 1311.72,
+   "p": "haugen",
+   "s": 1300.04,
+   "text": "many of Facebook's internal research reports indicate that Facebook has a serious negative harm on a non significant not a significant portion of of teenagers and children."
+  },
+  {
+   "e": 1322.24,
+   "p": "blumenthal",
+   "s": 1312.94,
+   "text": "And has Facebook ever offered features that it knew had a negative effect on children's and teens' mental health?"
+  },
+  {
+   "e": 1344.78,
+   "p": "haugen",
+   "s": 1323.28,
+   "text": "Facebook knows that its amplification algorithms, things like engagement-based ranking on Instagram, can lead children from very innocuous topics, like healthy recipes. I think all of us could eat a little more healthy. All the way from just something innocent, like healthy recipes to anorexia promoting content over a very short period of time and"
+  },
+  {
+   "e": 1353.88,
+   "p": "blumenthal",
+   "s": 1344.78,
+   "text": "has Facebook ever found again in its research that kids show sign of addiction on Instagram Facebook"
+  },
+  {
+   "e": 1385.92,
+   "p": "haugen",
+   "s": 1353.88,
+   "text": "has studied a pattern that they call problematic use well we might more commonly call addiction it has a very high bar for what it believes it is it says you you self-identify that you you don't have control over your usage and that it is materially harming your health, your schoolwork, or your physical health. Five to six percent of 14-year-olds have the self-awareness to admit both those questions. It is likely that far more than five to six percent of 14-year-olds are addicted to Instagram."
+  },
+  {
+   "e": 1419.26,
+   "p": "blumenthal",
+   "s": 1387.28,
+   "text": "Last Thursday, my colleagues and I asked Ms. Davis, who was was representing Facebook about how the decision would have been made whether to pause permanently Instagram for kids. And she said, quote, there's no one person who makes a decision like that. We think about that collaboratively. It's as though she couldn't mention Mark Zuckerberg's name. Isn't he the one who will be making this decision from your experience in the company?"
+  },
+  {
+   "e": 1440.64,
+   "p": "haugen",
+   "s": 1420.24,
+   "text": "Mark holds a very unique role in the tech industry in that he holds over 55% of all the voting shares for Facebook. There are no similarly powerful companies that are as unilaterally controlled. And in the end, the buck stops with Mark. There is no one currently holding Mark accountable by himself."
+  },
+  {
+   "e": 1447.22,
+   "p": "blumenthal",
+   "s": 1441.02,
+   "text": "And Mark Zuckerberg, in effect, is the algorithm designer in chief, correct? right I"
+  },
+  {
+   "e": 1474.3,
+   "p": "haugen",
+   "s": 1447.22,
+   "text": "received an MBA from Harvard and they emphasized to us that we are responsible for the organizations that we build mark has built an organization that is very metrics driven that isn't it is intended to be flat there is no unilateral responsibility the metrics make the decision unfortunately that itself is a decision and in the end if he is the CEO and the chairman of facebook he is responsible for those decisions"
+  },
+  {
+   "e": 1476.44,
+   "p": "blumenthal",
+   "s": 1474.3,
+   "text": "the buck stops with him"
+  },
+  {
+   "e": 1477.8,
+   "p": "haugen",
+   "s": 1476.44,
+   "text": "the buck stops with him"
+  },
+  {
+   "e": 1498.74,
+   "p": "blumenthal",
+   "s": 1477.8,
+   "text": "and speaking of the buck stopping uh you have said that facebook should declare moral bankruptcy i agree i think it's its actions and its failure to acknowledge its responsibility indicate moral bankruptcy there"
+  },
+  {
+   "e": 1540.48,
+   "p": "haugen",
+   "s": 1498.74,
+   "text": "is a cycle occurring inside the company where facebook Facebook has struggled for a long time to recruit and retain the number of employees it needs to tackle the large scope of projects that it has chosen to take on. Facebook is stuck in a cycle where it struggles to hire. That causes it to understaff projects, which causes scandals, which then makes it harder to hire. Part of why Facebook needs to come out and say, we did something wrong, we made some choices that we regret is the only way we can move forward and heal facebook is we first have to admit the truth like the way we'll have reconciliation and we can move forward is by first being honest and declaring moral bankruptcy being"
+  },
+  {
+   "e": 1570.34,
+   "p": "blumenthal",
+   "s": 1540.48,
+   "text": "honest and acknowledging that facebook has caused and aggravated a lot of pain simply make more money and it has profited off spreading spreading disinformation and misinformation, and sowing hate. Facebook's answers to Facebook's destructive impact always seems to be more Facebook. We need more Facebook, which means more pain and more money for Facebook. Would you agree?"
+  },
+  {
+   "e": 1615.72,
+   "p": "haugen",
+   "s": 1572.1,
+   "text": "I don't think at any point Facebook set out to make a destructive platform. I think it is a challenge of that Facebook has set up organization where the parts of the organization responsible for growing and expanding the organization are separate and not not regularly cross-pollinated with the parts of the company that focus on the harms that the company is causing and as a result regularly integrity actions projects that were hard-fought by the teams trying to keep us safe are undone by new growth projects that counteract those same remedies so I do think it's a thing of there are are organizational problems that need oversight and Facebook needs help in order to move forward to a more healthy place and"
+  },
+  {
+   "e": 1639.12,
+   "p": "blumenthal",
+   "s": 1615.72,
+   "text": "whether it's teens bullied into suicidal thoughts or the genocide of ethnic minorities in Myanmar or fanning the flames of division within our own country or in Europe they are are ultimately responsible for the immorality of the pain that's caused."
+  },
+  {
+   "e": 1667.46,
+   "p": "haugen",
+   "s": 1640.18,
+   "text": "Facebook needs to take responsibility for the consequences of its choices. It needs to be willing to accept small trade-offs on profit. And I think just that act of being able to admit that it's a mixed bag is important. And I think that what we saw from Antigone last week is an example of the kind of behavior we need to support Facebook in growing out of, which is instead of just focusing on all the good they do, admit they have responsibilities to also remedy the harm."
+  },
+  {
+   "e": 1680.78,
+   "p": "blumenthal",
+   "s": 1667.84,
+   "text": "But Mark Zuckerberg's new policy is no apologies, no admissions, no acknowledgment, nothing to see here. We're going to deflect it and go sailing."
+  },
+  {
+   "e": 1682.34,
+   "p": "blackburn",
+   "s": 1681.78,
+   "text": "I"
+  },
+  {
+   "e": 1683.84,
+   "p": "blumenthal",
+   "s": 1682.34,
+   "text": "turn to the ranking member."
+  },
+  {
+   "e": 1738.26,
+   "p": "blackburn",
+   "s": 1684.72,
+   "text": "Thank you Mr. Chairman, thank you for your testimony. I want to stay with Ms. Davis and some of her comments because I had asked her last week about the underage users and she had made the comment, I'm going to quote from her testimony, if we find an account of someone who's under 13 we remove them. In the last three months we removed 600,000 accounts of under 13 year olds, end quote. And I have to tell you it seems to me that there's a problem if you have 600 000 accounts from children who ought not to be there in the first place so what did mark zuckerberg know about facebook's plans to bring kids on as new users and advertise to them"
+  },
+  {
+   "e": 1781.12,
+   "p": "haugen",
+   "s": 1738.26,
+   "text": "there are reports within facebook that show cohort analyses where they examine out what ages do people join Facebook and Instagram and based on those cohort analyses so Facebook likes to say children lie about their ages to get onto the platform the reality is enough kids tell the truth that you can work backwards to figure out what are approximately the real ages of anyone who's on the platform when Facebook does cohort analyses and looks back retrospectively it discovers things like you know up to 10 to 15 percent of even 10 year olds and a given cohort may be on Facebook or Instagram okay"
+  },
+  {
+   "e": 1796.38,
+   "p": "blackburn",
+   "s": 1781.12,
+   "text": "so this is why Adam Masseri who's the CEO of Instagram would have replied to Jojo Siwa when she said to him oh I've been on Instagram since I was 8 he said he didn't want to know that ah"
+  },
+  {
+   "e": 1797.18,
+   "p": "haugen",
+   "s": 1796.38,
+   "text": "so it would"
+  },
+  {
+   "e": 1798.52,
+   "p": "blackburn",
+   "s": 1797.18,
+   "text": "would be for this reason, correct?"
+  },
+  {
+   "e": 1830.68,
+   "p": "haugen",
+   "s": 1801.22,
+   "text": "A pattern of behavior that I saw at Facebook was that often problems were so understaffed that there was kind of an implicit discouragement from having better detection systems. So for example, I worked, my last team at Facebook was on the counter espionage team within the threat intelligence org. And at any given time, our team could only handle a third of the cases that we knew about. We knew that if we built even a basic detector, we would likely have many more cases. Okay,"
+  },
+  {
+   "e": 1832.04,
+   "p": "blackburn",
+   "s": 1830.82,
+   "text": "then let me ask you"
+  },
+  {
+   "e": 1832.78,
+   "p": "haugen",
+   "s": 1832.04,
+   "text": "this."
+  },
+  {
+   "e": 1883.7,
+   "p": "blackburn",
+   "s": 1834.2,
+   "text": "So, you look at the way that they have the data, but they're choosing to keep that data and advertise from it, right? You sell it to third parties. So, what does Facebook do? You've got these 600,000 accounts that ought not to be be on there and right but then you delete those accounts but what happens to that data does Facebook keep that data do they keep it until those children go to age 13 since as you're saying they can work backward and figure out the true age of a user so what do they do with it do they delete it do Do they store it? Do they keep it? How do they process that?"
+  },
+  {
+   "e": 1916.2,
+   "p": "haugen",
+   "s": 1887.92,
+   "text": "My understanding of Facebook's data retention policies, and I want to be really clear, I didn't work directly on that, is that when they delete an account, they delete all the data within, I believe, 90 days in compliance with GDPR. With regard to children underage on the platform, Facebook could do substantially more to detect more of those children and they should have to publish for Congress those processes because there are lots of subtleties and those things and they could be much more effective than probably what they're doing today got it"
+  },
+  {
+   "e": 1957.24,
+   "p": "blackburn",
+   "s": 1916.2,
+   "text": "now staying with this underage children since this hearing is all about kids and about online privacy I want you to tell me how Facebook is able to do market research on these children that are under age 13 because mrs. Davis was really she didn't deny this last week so how are they doing this do they bring kids into focus groups with their parents how do they get that permission she said they got permission from parents is there a permission slip"
+  },
+  {
+   "e": 1958.2,
+   "p": "unknown",
+   "s": 1957.24,
+   "text": "or"
+  },
+  {
+   "e": 1965.68,
+   "p": "blackburn",
+   "s": 1958.2,
+   "text": "a form that gets assigned and then how do they know which kids to target?"
+  },
+  {
+   "e": 2020.02,
+   "p": "haugen",
+   "s": 1968.64,
+   "text": "There's a bunch to unpack there. We'll start with maybe how did they recruit children for focus groups or recruit teenagers? Most tech companies have systems where they can analyze the data that is on their servers, so most of the focus groups I read read or that I saw analysis of were around Messenger Kids, which has children on it. And those focus groups appear to be children interacting in person. Often large tech companies use either sourcing agencies that will go and identify people who meet certain demographic criteria, or they will reach out directly based on data on the platform. So, for example, on the case of Messenger Kids, maybe you would want to study a child that was an active user and one that was a less active user you might reach out to some that came from each population and"
+  },
+  {
+   "e": 2024.56,
+   "p": "blackburn",
+   "s": 2020.02,
+   "text": "so these are children that are under age 13. yeah and they know"
+  },
+  {
+   "e": 2030.8,
+   "p": "haugen",
+   "s": 2024.56,
+   "text": "it um for for some of these studies and i assume they get i assume they get permission but i don't work on that okay"
+  },
+  {
+   "e": 2044.16,
+   "p": "blackburn",
+   "s": 2030.8,
+   "text": "well we're still waiting to get a copy of that parental consent form that would involve children um my time is expired mr chairman i'll save my other questions for our second round if we're able to get those. Thank"
+  },
+  {
+   "e": 2046.96,
+   "p": "blumenthal",
+   "s": 2044.16,
+   "text": "you. Thank you, Senator Blackburn. Senator Klobuchar."
+  },
+  {
+   "e": 2192.32,
+   "p": "klobuchar",
+   "s": 2047.18,
+   "text": "Thank you very much, Mr. Chairman. Thank you so much, Ms. Haugen, for shedding a light on how Facebook time and time again has put profit over people. When their own research found that more than 13% of teen girls say that Instagram made their thoughts of suicide worse, what did they do? They proposed Instagram for Kids, which has now been put on pause because of public pressure. when they found out that their algorithms are fostering polarization misinformation and hate that they allowed 99% of their violent contact to remain unchecked on their platform including lead up to the January 6th insurrection what did they do they now as we know Mark Zuckerberg's going sailing and saying no apologies I think the time has come for action and I think you are the the catalyst for that action you have said privacy legislation is not enough I completely agree with you but I think you know we have not done anything to update our privacy laws in this country our federal privacy laws nothing zilch in any major way why because there are lobbyists around every single corner of this building that have been hired by the tech industry we have done nothing when it comes to making the algorithms more transparent allowing for the university research that you referred to why because facebook and the other tech companies are throwing a bunch of money around this town and people are listening to them we have done nothing significantly past although we are on a bipartisan basis working in the antitrust subcommittee to get something done on consolidation which you understand allows the dominant platforms um to control all this like the bullies in the neighborhood buy out the companies that maybe could have competed with them and added the bells and whistles so the time for action is now so I'll start I'll start with something that I asked Facebook's head of safety when she testified before us last week I asked her how they estimate the lifetime value of a user for kids who start using their products before they turn 13 she evaded the question and said that's not the way we think about it is that right or is it your experience that Facebook estimates and that and puts a value on how much money they get from users in general I'll get to kids in a second is that a motivating force for them"
+  },
+  {
+   "e": 2217.2,
+   "p": "haugen",
+   "s": 2192.32,
+   "text": "based on what I saw in terms of allocation of integrity spending so one of the things disclosed in the Wall Street Journal was that I believe it's like 87% of all the misinformation spending is spent on English but only about like 9% of the users are English speakers it seems that Facebook invests more in users who make them more money even though the danger may not be evenly distributed based on profitability"
+  },
+  {
+   "e": 2227.98,
+   "p": "klobuchar",
+   "s": 2217.6,
+   "text": "does it make sense that having a younger person get hooked on social media at a young age makes them more profitable over the long term as they have a life ahead of them"
+  },
+  {
+   "e": 2247.8,
+   "p": "haugen",
+   "s": 2227.98,
+   "text": "facebook's internal documents talk about the importance of getting younger users for example tweens onto instagram like instagram kids because they need to have um like they know that children bring their parents online and things like that and so they understand the value of younger users for the long-term success of Facebook Facebook"
+  },
+  {
+   "e": 2261.48,
+   "p": "klobuchar",
+   "s": 2247.8,
+   "text": "reported advertising revenue to be fifty one dollars and fifty eight cents per user last quarter in the US and Canada when I asked miss Davis how much of that came from Instagram users under 18 she wouldn't say"
+  },
+  {
+   "e": 2262.48,
+   "p": "haugen",
+   "s": 2261.48,
+   "text": "do"
+  },
+  {
+   "e": 2265.74,
+   "p": "klobuchar",
+   "s": 2262.48,
+   "text": "you think that teens are profitable for their company I"
+  },
+  {
+   "e": 2278.84,
+   "p": "haugen",
+   "s": 2265.74,
+   "text": "would assume so based on advertising for things like television You have substantially higher advertising rates for customers who don't yet have preferences or habits. And so I'm sure they are some of the more profitable users on Facebook, but I do not work directly on that."
+  },
+  {
+   "e": 2311.78,
+   "p": "klobuchar",
+   "s": 2279.28,
+   "text": "Another major issue that's come out of this, eating disorders. Studies have found that eating disorders actually have the highest mortality rate of any mental illness for women. And I led a bill on this with Senators Capito and Baldwin that we passed into law. And I'm concerned that this algorithms that they have pushes outrageous content Promoting anorexia and the like I know it's personal to you Do you think that their algorithms push some of this content to young girls Facebook"
+  },
+  {
+   "e": 2344.22,
+   "p": "haugen",
+   "s": 2311.78,
+   "text": "knows that they're the Engagement based ranking the way that they pick the content in Instagram for young users for all users Amplifies preferences and they have done something called a proactive a proactive incident response where they say take things that they've heard for example like can you be led by the algorithms to anorexia content and they have literally recreated that experiment themselves and confirmed yes this this happens to people so Facebook knows that they are that they are leading young users to anorexia content do"
+  },
+  {
+   "e": 2349.3,
+   "p": "klobuchar",
+   "s": 2344.22,
+   "text": "you think they are deliberately designing their product to be addictive beyond even that content"
+  },
+  {
+   "e": 2366.24,
+   "p": "haugen",
+   "s": 2349.3,
+   "text": "Facebook has a long history of having a successful and very effective growth division, where they take little tiny tweaks, and they constantly, constantly, constantly are trying to optimize it to grow. Those kinds of stickiness could be construed as things that facilitate addiction."
+  },
+  {
+   "e": 2397.32,
+   "p": "klobuchar",
+   "s": 2366.7,
+   "text": "Right. Last thing I'll ask is, we've seen this same kind of content in the political world. You brought up other countries and what's been happening there. On 60 Minutes, you said that Facebook implemented safeguards to reduce misinformation ahead of the 2020 election, but turned off those safeguards right after the election and you know that the insurrection occurred January 6 do you think that Facebook turned off the safeguards because they were costing the company money because it was reducing profits Facebook"
+  },
+  {
+   "e": 2435.06,
+   "p": "haugen",
+   "s": 2397.32,
+   "text": "has been emphasizing a false choice they've said the safeguards that were in place before the election and implicated free speech the choices that were happening on the platform were really about how reactive and twitchy was the platform right like how viral was the platform and Facebook changed those safety defaults in the run-up to the election because they knew they were dangerous and because they wanted that growth back they wanted the acceleration of the platform back after the election they they returned to their original defaults and the fact that they had to break the glass on January 6th and turn them back on I think that's deeply problematic agree"
+  },
+  {
+   "e": 2437.66,
+   "p": "klobuchar",
+   "s": 2435.06,
+   "text": "thank you very much for your bravery in coming forward."
+  },
+  {
+   "e": 2591.96,
+   "p": "thune",
+   "s": 2439.68,
+   "text": "Senator Thune. Thank you Mr. Chair and Ranking Member Blackburn. I've been arguing for some time that it is time for Congress to act and I think the question is always what is the correct way to do it, the right way to do it, consistent with our First Amendment right to free speech. This committee doesn't have jurisdiction over the antitrust issue that's the Judiciary Committee and I'm not averse to looking at the monopolistic nature of Facebook honestly I think that's a real issue that needs to be examined and perhaps addressed as well but at least under this committee's jurisdiction there are a couple of things I think we can do and I have a piece of legislation and Senators Blackburn and Blumenthal are both co-sponsors called the filter bubble transparency act and essentially what it would do is give users the options to engage with social media platforms without being manipulated by these secret formulas that essentially dictate the content that you see when you open up an app or log on to a website we also I think need to hold big tech accountable by reforming section 230 and one of the best opportunities I think to do that at least for in a bipartisan way is the platform accountability and consumer transparency or the pact act and that's legislation that I've co-sponsored with Senator senator's shots, which in addition to stripping Section 230 protections for content that a court determines to be illegal, the PACT Act would also increase transparency and due process for users around the content moderation process, and importantly, in the context we're talking about today with this hearing with a major big tech whistleblower, the PACT Act would explore the viability of a federal program for big tech employees to blow the whistle and wrongdoing inside the companies where they work in my view we should encourage employees in the tech sector like you to speak up about uh questionable practices of big tech companies so we can among other things ensure that americans are fully aware of how social media platforms are using artificial intelligence and opaque algorithms to keep them hooked on the platform so let me miss haugen just ask you we've learned from the information that you provided that that Facebook conducts what's called engagement-based ranking, which you've described as very dangerous. Could you talk more about why engagement-based ranking is dangerous and do you think Congress should seek to pass legislation like the Filter Bubble Transparency Act that would give users the ability to avoid engagement-based ranking altogether?"
+  },
+  {
+   "e": 2686.52,
+   "p": "haugen",
+   "s": 2594.5,
+   "text": "Facebook is going to say, you don't wanna give up engagement-based ranking. You're not gonna like Facebook as much if we're not picking out the content for you that's that's just not true there are a lot of Facebook likes to present things as false choices like you have to choose between having lots of spam like let's say imagine we ordered our feeds by time like on iMessage or on there are other forms of social media that are chronologically based they're gonna say you're gonna get spam you're gonna get spammed like you're not gonna enjoy your feed the reality is that those experiences have a lot of permutations there are ways that we can make those experiences where computers don't regulate what we see we together socially regulate what we see but they don't want us to have that conversation because Facebook knows that when they pick out their content that we focus on using computers we spend more time on their platform they make more money the dangers of engagement based ranking are that Facebook knows that content that elicits an extreme reaction from you is more likely to get a click a comment or reshare and it's interesting because those clicks and comments and reshares aren't even necessarily for your benefit it's because they know that other people will produce more content if they get the likes and comments and reshares they prioritize content in your feed so you will give little hits of dopamine to your friends so they will create more content and they have run experiments on on people, producer-side experiments, where they have confirmed this."
+  },
+  {
+   "e": 2731.18,
+   "p": "thune",
+   "s": 2687.84,
+   "text": "So you and your part of the information you provided the Wall Street Journal, it's been found that Facebook altered its algorithm in attempt to boost these meaningful social interactions or MSI. But rather than strengthening bonds between family and friends on the platform, the algorithm instead rewarded more outrage and sensationalism. And I think Facebook would say that its algorithms are used to connect individuals with other friends and family that are largely positive do you believe that facebook's algorithms make its platform a better place for more users and should consumers have the option to use facebook and instagram without being manipulated by algorithms designed to keep them engaged on that platform i"
+  },
+  {
+   "e": 2822.12,
+   "p": "haugen",
+   "s": 2731.18,
+   "text": "strongly believe like i've spent most of my career working on systems like engagement based ranking like when i come to you and say these things i'm basically damning 10 years of my own work right engagement based ranking Facebook says we can do it safely because we have AI you know the artificial intelligence will find the bad content that we know our engagement based ranking is promoting they've written blog posts on how they know engagement based rankings dangerous but the AI will save us Facebook's own research says they cannot adequately identify dangerous content and as a result those dangerous algorithms that they admit are picking picking up the extreme sentence, the division, they can't protect us from the harms that they know exist in their own system. So I don't think it's just a question of saying should people have the option of choosing to not be manipulated by their algorithms. I think if we had appropriate oversight or if we were formed 230 to make Facebook responsible for the consequences of their intentional ranking decisions, I think they would get get rid of engagement-based ranking, because it is causing teenagers to be exposed to more anorexia content. It is pulling families apart. And in places like Ethiopia, it's literally fanning ethnic violence. I encourage reform of these platforms, not picking and choosing individual ideas, but instead making the platforms themselves safer, less twitchy, less reactive, less viral, because that's how we scalably solve these problems."
+  },
+  {
+   "e": 2830.9,
+   "p": "thune",
+   "s": 2822.48,
+   "text": "Thank you. Mr. Chair, I would simply say let's let's get to work. We got some things we can do here. Thanks. I agree. Thank you, Senator"
+  },
+  {
+   "e": 2831.26,
+   "p": "blumenthal",
+   "s": 2830.9,
+   "text": "Schott."
+  },
+  {
+   "e": 2846.0,
+   "p": "schatz",
+   "s": 2831.62,
+   "text": "Thank you, Mr. Chairman, Ranking Member. Thank you for your courage in coming forward. Was there a particular moment when you came to the conclusion that reform from the inside was impossible and that you decided to be a whistleblower?"
+  },
+  {
+   "e": 2889.88,
+   "p": "haugen",
+   "s": 2849.12,
+   "text": "there was a long series of moments where I became aware that Facebook one faced with conflicts of interest between its own profits and the common good public safety that Facebook consistently chose to prioritize its profits I think the moment which I realized we needed to get help from the outside that the only way these problems would be solved is by solving them together not solving them alone was when civic integrity was dissolved following the 2020 election it really felt like a betrayal of the promises that facebook had made to people who had sacrificed a great deal to keep the election safe by basically dissolving our community and integrating in just other parts of the company"
+  },
+  {
+   "e": 2895.68,
+   "p": "schatz",
+   "s": 2889.88,
+   "text": "and when i know their their response is that they've sort of distributed to the duties yeah"
+  },
+  {
+   "e": 2896.44,
+   "p": "haugen",
+   "s": 2895.68,
+   "text": "that's"
+  },
+  {
+   "e": 2898.22,
+   "p": "schatz",
+   "s": 2896.44,
+   "text": "an excuse right um"
+  },
+  {
+   "e": 2904.28,
+   "p": "haugen",
+   "s": 2898.22,
+   "text": "i i cannot see into the hearts of other men uh and i i i don't know what let"
+  },
+  {
+   "e": 2906.6,
+   "p": "schatz",
+   "s": 2904.28,
+   "text": "me say it this way it won't work right and"
+  },
+  {
+   "e": 2936.54,
+   "p": "haugen",
+   "s": 2906.6,
+   "text": "i i i can tell you that when i left the company so my the people who i worked with were disproportionately maybe 75 of my pod of seven people um those are product managers program managers most of them had come from civic integrity all of us left the inauthentic behavior pod uh either for other parts of the company or the company entirely over the same six week period of time so six months after the reorganization we had clearly lost faith that those changes were coming you"
+  },
+  {
+   "e": 2952.18,
+   "p": "schatz",
+   "s": 2936.54,
+   "text": "said in your opening statement that they know how to make facebook and instagram safer so thought experiment you are now the chief executive officer and chairman of the company, what changes would you immediately institute?"
+  },
+  {
+   "e": 3003.36,
+   "p": "haugen",
+   "s": 2953.0,
+   "text": "I would immediately establish a policy of how to share information and research from inside the company with appropriate oversight bodies like Congress. I would give proposed legislation to Congress saying here's what an effective oversight agency would look like. I would would actively engage with academics to make sure that people who are confirming our Facebook's marketing message is true have the information they need to confirm these things. And I would immediately implement the, quote, soft interventions that were identified to protect the 2020 election. So that's things like requiring someone to click on a link before resharing it. Because other companies like Twitter have found that that significantly reduces misinformation. information. No one is censored by being forced to click on a link before resharing it."
+  },
+  {
+   "e": 3049.6,
+   "p": "schatz",
+   "s": 3004.7,
+   "text": "Thank you. I want to pivot back to Instagram's targeting of kids. We all know that they announced a pause, but that reminds me of what they announced when they were going to issue a digital currency, and they got beat up by the U.S. Senate Banking Committee, and they said, never mind, and now they're coming back around hoping that nobody notices that they are going to try to issue a currency now let's set aside for the moment the sort of the the business model which appears to be gobble up everything do everything that's the gross growth strategy do you believe that they're actually going to discontinue instagram kids or they're just waiting for the dust to settle i"
+  },
+  {
+   "e": 3079.4,
+   "p": "haugen",
+   "s": 3049.6,
+   "text": "i would be sincerely surprised if they do not continue working on instagram kids and i would be amazed if a year from now we don't have this conversation again why Facebook understands that if they want to continue to grow they have to find new users they have to make sure that that the next generation is just as engaged with Instagram as the current one and the way they'll do that is by making sure that children establish habits before they have good self-regulation by"
+  },
+  {
+   "e": 3080.42,
+   "p": "schatz",
+   "s": 3079.4,
+   "text": "hooking kids by"
+  },
+  {
+   "e": 3080.92,
+   "p": "haugen",
+   "s": 3080.42,
+   "text": "hooking kids"
+  },
+  {
+   "e": 3083.74,
+   "p": "unknown",
+   "s": 3080.92,
+   "text": "I"
+  },
+  {
+   "e": 3103.82,
+   "p": "haugen",
+   "s": 3083.74,
+   "text": "would like to emphasize One of the documents that we sent in on problematic use examined the rates of problematic use by age, and that peaked with 14-year-olds. It's just like cigarettes. Teenagers don't have good self-regulation. They say explicitly, I feel bad when I use Instagram, and yet I can't stop. We need to protect the kids."
+  },
+  {
+   "e": 3128.62,
+   "p": "schatz",
+   "s": 3104.56,
+   "text": "Just my final question. I have a long list of misstatements, misdirections, and outright lies from the company. I don't have the time to read them, but you're as intimate with all of these deceptions as I am. So I will just jump to the end. If you were a member of this panel, would you believe what Facebook is saying?"
+  },
+  {
+   "e": 3146.24,
+   "p": "haugen",
+   "s": 3128.98,
+   "text": "I would not believe. Facebook has not earned our right to just have blind trust in them. Last week, one of the most beautiful things I heard on the committee was trust is earned. and facebook has not earned our trust thank"
+  },
+  {
+   "e": 3146.4,
+   "p": "schatz",
+   "s": 3146.24,
+   "text": "you"
+  },
+  {
+   "e": 3164.82,
+   "p": "blumenthal",
+   "s": 3148.5,
+   "text": "thanks senator schatz uh senator moran uh and then uh we've been joined by the chair senator cantwell she'll be next we're gonna break at about 11 30 if that's okay because we have a vote um and then we'll reconvene"
+  },
+  {
+   "e": 3167.12,
+   "p": "klobuchar",
+   "s": 3164.82,
+   "text": "okay mr"
+  },
+  {
+   "e": 3176.04,
+   "p": "moran",
+   "s": 3167.12,
+   "text": "chairman thank you uh the conversation so far reminds me me that you and I ought to resolve our differences and introduce legislation. So as Senator Thune said, let's"
+  },
+  {
+   "e": 3186.78,
+   "p": "blumenthal",
+   "s": 3176.04,
+   "text": "go to work. Our differences are very minor or they seem very minor in the face of the revelations that we've now seen. So I'm hoping we can move forward,"
+  },
+  {
+   "e": 3218.76,
+   "p": "moran",
+   "s": 3186.9,
+   "text": "Senator Moran. I share that view, Mr. Chairman. Thank you. Thank you very much for your testimony. What examples do you know? we've talked about particularly children teenage girls in specifically but what other examples do you know about where Facebook or Instagram knew its decisions would be harmful to its users but still proceeded with the with the plan and executed those harmful that harmful behavior"
+  },
+  {
+   "e": 3244.06,
+   "p": "haugen",
+   "s": 3218.76,
+   "text": "Facebook's internal research is aware that there are a variety of problems facing children on Instagram that are they know that severe harm is happening to children for example in the case of bullying Facebook knows that Instagram dramatically changes the experience of high school so when we were in high school when I was in high school most kids looked at"
+  },
+  {
+   "e": 3245.54,
+   "p": "moran",
+   "s": 3244.06,
+   "text": "me and changed your your word"
+  },
+  {
+   "e": 3318.24,
+   "p": "haugen",
+   "s": 3245.54,
+   "text": "sorry the when I was in high school you know or most kids have positive home lives like it doesn't matter how bad it is at school kids can go home and reset for 16 hours kids kids who are bullied on Instagram the bullying follows them home it follows them into their bedrooms the last thing they see before they go to bed at night is someone being cruel to them or the first thing they see in the morning is someone being cruel to them kids are learning that their own friends like people who they care about them are cruel to them like think about how that's going to impact their domestic relationships when they become 20-somethings or 30-somethings to believe that people who care about you are mean to you Facebook knows that parents today because they didn't experience these things they never experienced this addictive experience with a piece of technology they give their children bad advice they say things like why don't you just stop using it and so that Facebook's own research is aware that children express feelings of loneliness and struggling with these things because they can't even get support from their own parents I don't understand how Facebook can know all these things and not escalate it to someone like Congress for help and support in navigating these problems. Let"
+  },
+  {
+   "e": 3323.18,
+   "p": "moran",
+   "s": 3318.24,
+   "text": "me ask the question in a broader way. Besides teenagers or besides girls or besides youth,"
+  },
+  {
+   "e": 3323.92,
+   "p": "haugen",
+   "s": 3323.44,
+   "text": "are"
+  },
+  {
+   "e": 3329.46,
+   "p": "moran",
+   "s": 3323.92,
+   "text": "there other practices at Facebook or Instagram that are known to be harmful but yet are pursued? suit"
+  },
+  {
+   "e": 3391.08,
+   "p": "haugen",
+   "s": 3329.46,
+   "text": "Facebook is aware that choices are made in establishing like meaningful social meaningful social interactions so engagement based ranking that didn't care if you bullied someone or committed hate speech in the comments that was meaningful they know that that change directly changed publishers behavior that companies like BuzzFeed wrote in and said the content is most successful on our platform is some of the content we're most ashamed of you have a problem with your ranking and they did nothing they know that politicians are being forced to take positions they know their own constituents don't like or approve of because those the ones that get distributed on Facebook that's a huge huge negative impact they all that Facebook also knows that they have admitted in public engagement based ranking is dangerous without integrity and security systems but then not rolled out those integrity and security systems to most of the languages in the world and that's what causing things like ethnic violence in Ethiopia thank"
+  },
+  {
+   "e": 3401.1,
+   "p": "moran",
+   "s": 3391.08,
+   "text": "you for your answer what is the magnitude of Facebook's revenues or profits that come from the sale of user data oh"
+  },
+  {
+   "e": 3403.92,
+   "p": "haugen",
+   "s": 3401.1,
+   "text": "I'm I'm sorry I've never worked on that I'm not aware thank"
+  },
+  {
+   "e": 3417.56,
+   "p": "moran",
+   "s": 3403.92,
+   "text": "you what regulations or legal actions by Congress or by administrative action do you think would have the most consequence or would be feared most by Facebook, Instagram, or allied companies?"
+  },
+  {
+   "e": 3488.82,
+   "p": "haugen",
+   "s": 3418.12,
+   "text": "I strongly encourage reforming Section 230 to exempt decisions about algorithms. Modifying 230 around content, I think, it's very complicated because user-generated content is something that companies have less control over. They have a hundred percent control over their algorithms and facebook should not get a free pass on choices it makes to prioritize growth and virality and reactiveness over public safety they shouldn't get a free pass on that because they're paying for their profits right now with our safety so i strongly encourage reform of 230 in that way i also believe there needs to be a dedicated oversight body because right now the only people in the world who are trained to analyze these experiments to understand what's happening inside of facebook are people who you know grew up inside of facebook or pinterest or another social media company and there needs to be a regulatory home where someone like me could do a tour of duty after working at a place like this and and have a place to work on things like regulation to bring that information out to the oversight boards that that have the right to do oversight a"
+  },
+  {
+   "e": 3495.68,
+   "p": "moran",
+   "s": 3488.82,
+   "text": "regulatory agency within the federal government yes thank you very much thank you chairman senator cantwell thank"
+  },
+  {
+   "e": 3603.76,
+   "p": "cantwell",
+   "s": 3495.68,
+   "text": "you mr chairman thank you for holding this hearing and i think my colleagues have brought up a lot of important issues and so i think i just want to continue on that vein first of all the privacy act that i introduced along with several of my colleagues actually does have ftc oversight of algorithm transparency in some instances i'd hope you take a look at that and tell us what other areas you think we should add to that level of transparency but clearly that's the the issue at hand here I think in your coming forward so thank you again for your willingness to do that the documentation that you say now exists is the level of transparency about what's going on that people haven't been able to see and so your information that you say has gone up to the highest levels at Facebook is that they purposely knew that their algorithms were continuing to have misinformation and hate information and that when presented with information about this terminology you know downstream MSI meaningful social information knowing that it was this choice you could continue this wrong-headed information hate information about the Rohingya or you could continue to get higher click-through rates and I know you said you don't know about profits but I'm pretty sure you know that on a page if you click through that next page I'm pretty sure there's a lot more ad revenue than if you didn't click through so you're saying the documents exist that at the highest level at Facebook you had information discussing these two choices and that people chose even though they knew that it was misinformation and hurtful and maybe even causing people lives they continued to choose profit we"
+  },
+  {
+   "e": 3642.66,
+   "p": "haugen",
+   "s": 3603.76,
+   "text": "have submitted documents to Congress outlining Mark Zuckerberg was directly presented with a list of quote soft interventions so a hard intervention is like taking a piece of content off Facebook taking a user off Facebook soft interventions are about making slightly different choices to make the platform less viral less twitchy mark was presented with these options and chose to not remove downstream MSI in April of 2020 even though he in even just isolated in at risk countries that's countries at risk of violence if it had any impact on the overall MSI metric so he"
+  },
+  {
+   "e": 3654.3,
+   "p": "cantwell",
+   "s": 3642.66,
+   "text": "chose which in translation means less money yeah he said right it was there another reason given why they would do it other than they thought it would really affect their numbers I"
+  },
+  {
+   "e": 3691.34,
+   "p": "haugen",
+   "s": 3654.3,
+   "text": "do not don't know for certain like Jeff Jeff Horowitz the report for the Wall Street Journal and I struggled with us we sat there and read these minutes and we're like how is this is possible like we've just read a hundred pages on how downstream MSI expands hate speech misinformation violence inciting content graphic violent content why won't you get rid of this and we the best theory that we've come up with and I want to emphasize this is just our interpretation on it is people's bonuses are tied to MSI right like people people stay or leave the company based on what they get paid and like if you hurt MSI a bunch of people didn't weren't gonna get their bonuses so"
+  },
+  {
+   "e": 3728.44,
+   "p": "cantwell",
+   "s": 3691.34,
+   "text": "you're saying that this practice even still continues today like we're still in this environment I'm personally very frustrated by this because we presented information to Facebook from one of my own constituents in 2018 talking about this issue with Rohingya pleading with the company we pleaded with the company and they continue to not address this issue now you're pointing out that these same Same algorithms are being used, and they know darn well in Ethiopia that it's causing and inciting violence. And again, they are still today choosing profit over taking this information down. Is that correct?"
+  },
+  {
+   "e": 3769.98,
+   "p": "haugen",
+   "s": 3728.76,
+   "text": "When rioting began in the United States in the summer of last year, they turned off downstream MSI only for when they detected content was health content, which is probably COVID, and civic content. But Facebook's own algorithms are bad at finding this content. It's still in the raw form for 80 90 percent of even that sensitive content in countries where they don't have Integrity systems in the language local language and in the case of Ethiopia There are a hundred million people in Ethiopia and six languages Facebook only supports two of those languages for integrity systems This strategy of focusing on language specific content specific systems AI to save us is doomed to"
+  },
+  {
+   "e": 3770.22,
+   "p": "cantwell",
+   "s": 3769.98,
+   "text": "fail"
+  },
+  {
+   "e": 3770.86,
+   "p": "haugen",
+   "s": 3770.22,
+   "text": "I"
+  },
+  {
+   "e": 3837.12,
+   "p": "cantwell",
+   "s": 3770.86,
+   "text": "need to get to one of them. First of all, I'm sending a letter to Facebook today. They better not delete any information as it relates to the Rohingya or investigations about how they proceeded on this, particularly in light of your information or the documents. But aren't we also now talking about advertising fraud? Aren't you selling something to advertisers that's not really what they're getting? We know about this because of the newspaper issues. We're trying to say that journalism that basically has to meet a different standard, a public interest standard, standard, that basically is out there basically proving every day, or they can be sued. These guys are a social media platform that doesn't have to live with that. And then the consequences, they're telling their advertisers that this was a problem. We see it. We see it. People are coming back to the local journalism because they're like, we want to be with a trusted brand. We don't want to be in your website. So I think your finding for the SEC is an interesting one, but I think that we also have to look at what are the other issues here. and one of them is did you defraud did they defraud advertisers and telling them this was the advertising content that you were going to be advertising when in reality it was something different it was based on a different model we"
+  },
+  {
+   "e": 3863.82,
+   "p": "haugen",
+   "s": 3837.12,
+   "text": "have multiple examples of question and answers for the advertising staff the sales staff where advertisers say after the riots last summer were asked should we come back to facebook or after the insurrection like should we come back to facebook and facebook said in their talking points that they gave to advertisers we're doing everything in our power to make this safer or we take down all the hate speech when we find it but facebook's own and that was not true that was not true they get three to"
+  },
+  {
+   "e": 3863.98,
+   "p": "cantwell",
+   "s": 3863.82,
+   "text": "five"
+  },
+  {
+   "e": 3864.82,
+   "p": "haugen",
+   "s": 3863.98,
+   "text": "percent of hate speech"
+  },
+  {
+   "e": 3867.48,
+   "p": "cantwell",
+   "s": 3864.82,
+   "text": "thank you thank you mr chairman thanks"
+  },
+  {
+   "e": 3875.16,
+   "p": "blumenthal",
+   "s": 3867.48,
+   "text": "senator cantwell um and if you want to make your letter available to other members of the committee i'd be glad to join you myself"
+  },
+  {
+   "e": 3876.4,
+   "p": "cantwell",
+   "s": 3875.16,
+   "text": "and thank you"
+  },
+  {
+   "e": 3877.86,
+   "p": "blumenthal",
+   "s": 3876.4,
+   "text": "thank you for suggesting it"
+  },
+  {
+   "e": 3878.48,
+   "p": "cantwell",
+   "s": 3877.86,
+   "text": "thank you"
+  },
+  {
+   "e": 3883.16,
+   "p": "blumenthal",
+   "s": 3878.48,
+   "text": "um senator lee thank"
+  },
+  {
+   "e": 3962.64,
+   "p": "lee",
+   "s": 3883.16,
+   "text": "you mr chairman and thank you ms haugen for joining us this week. It's very, very helpful. We're grateful that you're willing to make yourself available. Last week we had another witness from Facebook, Ms. Davis. She came and she testified before this committee and she focused on, among other things, the extent to which Facebook targets ads to children, including ads that are either sexually suggestive or geared toward adult themed products or themes in general now I didn't I well I appreciated her willingness to be here I didn't get the clearest answers in response to some of those questions and so I'm hoping that you can help shed some light on some of those issues related to Facebook's advertising processes here today as we get into this I want to first read you a quote that I got from from this Davis last week here's Here's what she said during her questioning, quote, when we do ads to young people, there are only three things that an advertiser can target around, age, gender, location. We also prohibit certain ads to young people, including weight loss ads. We don't allow tobacco ads at all, meaning to young people. We don't allow them to children. We don't allow them to minors, close quote."
+  },
+  {
+   "e": 3963.92,
+   "p": "thune",
+   "s": 3962.64,
+   "text": "now"
+  },
+  {
+   "e": 4151.1,
+   "p": "lee",
+   "s": 3963.92,
+   "text": "since that exchange happened last week there are a number of individuals and groups including a group called the technology transparency project or TDP that have indicated that that part of her testimony was inaccurate that it was false TDP note noted that TDP had conducted an experiment just last month and their their goal was to run a series of ads that would be targeted to children ages 13 to 17 to users in the United States now I want to emphasize that TDP didn't end up running these ads they stopped them from being distributed to the users but Facebook did in fact approve them and as I understand it Facebook approved them for an audience of up to 9.1 million users all of whom were teens so I brought a few of these to show you today this is this is the first one I wanted to showcase this first one has a colorful graphic encouraging kids to quote throw a Skittles party like no other which you know as the graphic indicates and as as the slang jargon also independently suggests this involves kids getting together randomly to abuse prescription drugs the second graphic displays an anna tip that is a tip specifically designed to encourage and promote anorexia and it's on there now that the language the anna tip itself independently promotes that the ad also promotes it insofar as it was suggesting these are images you ought to look at when you need motivation to be more anorexic I guess you could say now the third one invites children to find their partner online and to make a love connection you look lonely find your partner now to make a love connection now look it'd be an entirely different kettle of fish if this were targeted to an adult audience it is not targeted to 13 to 17 year olds now obviously I don't support and and TDP does not support these messages particularly when targeted to impressionable children and and again just to be clear TDP did not end up pushing the ads out after receiving Facebook's approval but it did did, in fact, receive Facebook's approval. So I think this says something. One could argue that it proves that Facebook is allowing and perhaps facilitating the targeting of harmful adult-themed ads to our nation's children. So could you please explain to me, Ms. Haugen, how these ads with a target audience of 13- to to 17-year-old children, how would they possibly be approved by Facebook? And is AI involved in that?"
+  },
+  {
+   "e": 4203.76,
+   "p": "haugen",
+   "s": 4153.34,
+   "text": "I did not work directly on the ad approval system. What was resonant for me about your testimony is Facebook has a deep focus on scale. So scale is, can we do things very cheaply for a huge number of people, which is part of why they rely on AI so much. it is very possible that none of those ads were seen by a human and the reality is that we've seen from repeated documents within my disclosures is that Facebook's AI systems only catch a very tiny minority of offending content and best-case scenario in the case of something like hate speech at most they will ever get 10 to 20 percent in the case of children that means drug paraphernalia ads like that it's likely if they rely on computers and not humans they will also likely never get more than 10 to 20 percent of those ads understood"
+  },
+  {
+   "e": 4219.44,
+   "p": "lee",
+   "s": 4203.76,
+   "text": "mr. chairman I've got one minor follow-up question would should be easy to answer go ahead so well Facebook make may claim that it only targets ads based on age gender and location hmm"
+  },
+  {
+   "e": 4220.24,
+   "p": "unknown",
+   "s": 4219.44,
+   "text": "even"
+  },
+  {
+   "e": 4245.22,
+   "p": "lee",
+   "s": 4220.24,
+   "text": "though these things seem to counteract that but let's set that aside for a minute and that they're not facing ads based on specific interest categories does Facebook still collect interest category data on teenagers even if they aren't at that moment targeting ads at teens based on those interest categories I"
+  },
+  {
+   "e": 4290.38,
+   "p": "haugen",
+   "s": 4245.22,
+   "text": "think it's very important to differentiate between what targeting our advertisers allowed to specify and what targeting Facebook may learn for an ad let's imagine you had some text on an ad it would likely extract out features that it thought was relevant for that ad for example in the case of something about partying it would learn partying is a concept I'm very suspicious that personalized ads are still not being delivered to teenagers on Instagram because the algorithms learn correlations they learn interactions where your party ad may still go to kids interested in partying because Facebook is profile is almost certainly has a ranking model in the background that it says this person wants more party related content"
+  },
+  {
+   "e": 4307.3,
+   "p": "lee",
+   "s": 4290.38,
+   "text": "interesting thank you that's very helpful and what that suggests to me is that while they're they're saying they're not targeting teens with those ads the algorithm might do some of that work for them which might explain why they collect the data even while claiming that they're not targeting those ads in that way"
+  },
+  {
+   "e": 4325.96,
+   "p": "haugen",
+   "s": 4307.3,
+   "text": "I can't speak to whether or not that's the the intention, but the reality is it's very, very, very difficult to understand these algorithms today. And over and over and over again, we saw these biases, the algorithms unintentionally learn. And so, yeah, it's very hard to disentangle out these factors as long as you have engagement based ranking."
+  },
+  {
+   "e": 4333.14,
+   "p": "blumenthal",
+   "s": 4326.24,
+   "text": "Thank you, Ms. Hogan. Thank you very much, Senator Lee. Senator Markey."
+  },
+  {
+   "e": 4367.66,
+   "p": "markey",
+   "s": 4333.14,
+   "text": "Thank you, Mr. Chairman, very much. Thank you, Ms. Hogan. You are a 21st century American hero warning our country of the danger for young people, for our democracy, and our nation owes you just a huge debt of gratitude for the courage you're showing here today, so thank you. you miss Hogan do you agree that Facebook actively seeks to attract children and teens onto its platforms and"
+  },
+  {
+   "e": 4380.12,
+   "p": "haugen",
+   "s": 4367.66,
+   "text": "Facebook actively markets to children or marks to children under the age of 18 to get on Instagram and definitely targets children as young as 8 to be on instant messenger kids an"
+  },
+  {
+   "e": 4431.44,
+   "p": "markey",
+   "s": 4380.12,
+   "text": "internal Facebook document from 2020 that you reveal reads why do we care care about tweens. They are a valuable but untapped audience. So Facebook only cares about children to the extent that they are of monetary value. Last week Facebook's global head of safety, Antigone Davis, told me that Facebook does not allow targeting of certain harmful content to teens. Ms. Davis stated, we don't allow weight loss ads to be shown to people under the age of 18. Yet a recent study found that Facebook permitted targeting of teens as young as 13 with ads that showed a young woman's thin waist promoting websites that glorify anorexia. Ms. Hogan, based on your time at Facebook, do you think Facebook is telling the truth?"
+  },
+  {
+   "e": 4450.7,
+   "p": "haugen",
+   "s": 4432.14,
+   "text": "I think Facebook has focused on scale over safety and it is likely that they are using artificial artificial intelligence to try to identify harmful ads without allowing the public oversight to see what is the actual effectiveness of those safety systems. You"
+  },
+  {
+   "e": 4456.42,
+   "p": "markey",
+   "s": 4450.7,
+   "text": "unearthed Facebook's research about its harm to teens. Did you raise this issue with your supervisors?"
+  },
+  {
+   "e": 4465.5,
+   "p": "haugen",
+   "s": 4457.34,
+   "text": "I did not work directly on anything involving teen mental health. This research is freely available to anyone in the company. Mr."
+  },
+  {
+   "e": 4488.06,
+   "p": "markey",
+   "s": 4465.84,
+   "text": "Davis testified last week, quote, we don't allow tobacco ads at all. We don't allow them to children either. We don't allow alcohol ads to minors. However, researchers also found that Facebook does allow targeting of teens with ads on vaping. Ms. Haugen, based on your time at Facebook, do you think Facebook is telling the truth?"
+  },
+  {
+   "e": 4499.16,
+   "p": "haugen",
+   "s": 4489.06,
+   "text": "I do not have context on that issue. issue. I assume that if they are using artificial intelligence to catch those vape ads, unquestionably ads are making its way through. Okay."
+  },
+  {
+   "e": 4635.78,
+   "p": "markey",
+   "s": 4499.78,
+   "text": "So from my perspective, listening to you and your incredibly courageous revelations time and time again, Facebook says one thing and does another. Time and time again, Facebook fails to abide by the commitments that they had made. Time and time again, Facebook lies about what they are doing. Yesterday, Facebook had a platform outage, but for years it has had a principal's outage. Its only real principal is profit. Facebook's platforms are not safe for young people. As you said, Facebook is like big tobacco, enticing young kids with that first cigarette, that first social media account designed to hook kids as users for life. Ms. Haugen, your whistleblowing shows that Facebook uses harmful features that quantify popularity, push manipulative influencer marketing, amplify harmful content to teens. And last week in this committee Facebook wouldn't even commit to not using these features on 10-year-olds. goals. Facebook is built on computer codes of misconduct. Senator Blumenthal and I have introduced the Kids Internet Design and Safety Act, the Kids Act. You have asked us to act as a committee, and Facebook has scores of lobbyists in the city right now coming in right after this hearing to tell us we can't act and have been successful for a decade in blocking this committee from acting so let me ask you a question the kids Internet Design and Safety Act or the kids act here's what the legislation does it includes outright bans on children's app features that one One, quantify popularity with likes and follower counts. Promotes two, that two, promotes influencer marketing. And three, that amplifies toxic posts and that it would prohibit Facebook from using its algorithms to promote toxic posts. Should we pass that legislation?"
+  },
+  {
+   "e": 4657.06,
+   "p": "haugen",
+   "s": 4636.92,
+   "text": "I strongly encourage reforms that push us towards human scale social media and not computer-driven social media. Those amplification harms are caused by computers choosing what's important to us, not our friends and family. And I encourage any system that children are exposed to to not use amplification systems. So"
+  },
+  {
+   "e": 4672.38,
+   "p": "markey",
+   "s": 4657.06,
+   "text": "you agree that Congress has to enact these special protections for children and teens that stop social media companies from manipulating young users and threatening their well-being to stop using its algorithm to harm kids. You agree with that?"
+  },
+  {
+   "e": 4675.6,
+   "p": "haugen",
+   "s": 4672.62,
+   "text": "I do believe Congress must act to protect children."
+  },
+  {
+   "e": 4720.46,
+   "p": "markey",
+   "s": 4675.9,
+   "text": "And children and teens also needed privacy online Bill of Rights. I'm the author of the Children's Online Privacy Protection Act of 1998. But it's only for kids under 13 because the industry stopped me from making it age 16. in 1998 because it was already their business model, but we need to update that law for the 21st century. Tell me if this should pass. One, create an online eraser button so that young users can tell websites to delete the data they've collected about them. Two, give young teens under the age of 16 and their parents control of their information. And three, ban targeted ads to children I"
+  },
+  {
+   "e": 4722.12,
+   "p": "haugen",
+   "s": 4720.46,
+   "text": "support all those actions thank"
+  },
+  {
+   "e": 4763.74,
+   "p": "markey",
+   "s": 4722.12,
+   "text": "you and and finally I've also introduced the algorithmic justice and online platform transparency Act which would one open the hood on Facebook and big text algorithms so we know how Facebook is using our data to decide what content we see and to ban ban discriminatory algorithms that harm vulnerable populations online, like showing employment and housing ads to white people, but not to black people in our country. Should Congress pass that bill?"
+  },
+  {
+   "e": 4799.68,
+   "p": "haugen",
+   "s": 4765.12,
+   "text": "Algorithmic bias issues are a major issue for our democracy. During my time at Pinterest, I became very aware of the challenges of, like I mentioned before, it's difficult for us to understand how these algorithms actually act and perform. Facebook is aware of complaints today by people like African-Americans saying that Reels doesn't give African-Americans the same distribution as white people. And until we have transparency and our ability to confirm ourselves that Facebook's marketing messages are true, we will not have a system that is compatible with democracy."
+  },
+  {
+   "e": 4846.12,
+   "p": "markey",
+   "s": 4800.1,
+   "text": "So, and I thank Senator Lee. I agree with you and your line of questions. I wrote Facebook asking them to explain that discrepancy because Facebook I think is lying about targeting 13 to 15 year olds so here's my message for Mark Zuckerberg your time of invading our privacy promoting toxic content and preying on children and teens is over Congress will be taking action you can can work with us or not work with us. But we will not allow your company to harm our children and our families and our democracy any longer. Thank you, Ms. Hogan. We will act."
+  },
+  {
+   "e": 4870.92,
+   "p": "blumenthal",
+   "s": 4847.46,
+   "text": "Thanks, Senator Markey. We're going to turn to Senator Blackburn, and then we will take a break. uh i know that uh there's some interest in another round of questions maybe uh well uh maybe we'll turn to senator luhan for his questions before"
+  },
+  {
+   "e": 4874.16,
+   "p": "blackburn",
+   "s": 4870.92,
+   "text": "uh cruise and scott and"
+  },
+  {
+   "e": 4876.72,
+   "p": "blumenthal",
+   "s": 4874.16,
+   "text": "we have others so we'll come back after the mr"
+  },
+  {
+   "e": 4882.88,
+   "p": "lujan",
+   "s": 4876.72,
+   "text": "chairman i have to um go to sit in the chair um starting at noon why don't"
+  },
+  {
+   "e": 4886.96,
+   "p": "blumenthal",
+   "s": 4882.88,
+   "text": "we I"
+  },
+  {
+   "e": 4905.9,
+   "p": "blackburn",
+   "s": 4886.96,
+   "text": "do. I have one question. This relates to what Mr. Markey was asking. Does Facebook ever employ child psychologists or mental health professionals to deal with these children online issues that we're discussing?"
+  },
+  {
+   "e": 4921.74,
+   "p": "haugen",
+   "s": 4906.32,
+   "text": "Facebook has many researchers with PhDs. I assume some of them are—I know that some Some have psychology degrees. I'm not sure if they are child specialists. Facebook also works with external agencies that are specialists at Children's Rights Online."
+  },
+  {
+   "e": 4934.44,
+   "p": "blumenthal",
+   "s": 4923.24,
+   "text": "Senator Lujan, and then at the conclusion of Senator Lujan's questions, we'll take a break. We'll come back at noon. Thank"
+  },
+  {
+   "e": 4967.48,
+   "p": "lujan",
+   "s": 4934.44,
+   "text": "you, Mr. Chairman, and I appreciate the indulgence of the committee. Ms. Hogan, last week, the committee heard directly from Miss Davis the global head of safety for Facebook during the hearing the company contested their own internal research as if it does not exist yes or no does Facebook have internal research indicating that Instagram harms teens particularly harming perceptions of body image which disproportionately affects young women yes"
+  },
+  {
+   "e": 4973.24,
+   "p": "haugen",
+   "s": 4967.48,
+   "text": "Facebook has extensive research on the impacts of its products on teenagers including young women thank"
+  },
+  {
+   "e": 4996.4,
+   "p": "lujan",
+   "s": 4973.24,
+   "text": "you for confirming these reports last week i requested facebook make the basis of this research the data set minus any personally identifiable information available to this committee do you believe it is important for transparency and safety that facebook release the basis of this internal research the core data set to allow for independent analysis i"
+  },
+  {
+   "e": 5014.8,
+   "p": "haugen",
+   "s": 4996.4,
+   "text": "believe it is vitally important for our democracy that we establish mechanisms where Facebook's internal research must be disclosed to the public on a regular basis and that we need to have privacy sensitive data sets that allow an independent researchers to confirm whether or not Facebook's marketing messages are actually true beyond"
+  },
+  {
+   "e": 5028.5,
+   "p": "lujan",
+   "s": 5014.8,
+   "text": "this particular research should Facebook make its internal primary research not just secondary slide decks of cherry-picked data but the underlying data public by default can this be done in a way that respects user privacy I"
+  },
+  {
+   "e": 5047.52,
+   "p": "haugen",
+   "s": 5028.5,
+   "text": "believe in collaboration with academics and other researchers that we can develop privacy conscious ways of exposing radically more data that is available today it is important for our ability to understand how algorithms work how Facebook shapes the information we get to see that we have these data sets be publicly available for scrutiny is"
+  },
+  {
+   "e": 5054.18,
+   "p": "lujan",
+   "s": 5047.52,
+   "text": "Facebook capable of making the right decision here on its own or is regulation needed to create real transparency of Facebook until"
+  },
+  {
+   "e": 5060.48,
+   "p": "haugen",
+   "s": 5054.18,
+   "text": "incentives change at Facebook we should not expect Facebook to change we need a call action from Congress last"
+  },
+  {
+   "e": 5091.74,
+   "p": "lujan",
+   "s": 5060.48,
+   "text": "week I asked miss Davis about shadow profiles for children on the site and she answered that no data is ever collected on children under 13 because they are not allowed to make accounts this tactfully ignores the issue Facebook knows children use their platform however instead of seeing this as a problem to be solved Facebook views this as a business opportunity yes or no does Facebook conduct research on children under 13 examining the business opportunities of connecting these young children to Facebook's products I"
+  },
+  {
+   "e": 5110.14,
+   "p": "haugen",
+   "s": 5091.74,
+   "text": "want to emphasize how vital it is that Facebook should have to publish the mechanisms by which it tries to detect these children because they are on the platform in far greater numbers than anyone is aware I do believe that or I am aware that Facebook is doing research on children under the age of 13 and they have those studies are included in my disclosure You"
+  },
+  {
+   "e": 5157.24,
+   "p": "lujan",
+   "s": 5110.14,
+   "text": "have shared your concerns about how senior management at Facebook has continuously prioritized revenue over potential user harm and safety and I have a few questions on Facebook's decision-making. Last week I asked Ms. Davis, quote, has Facebook ever found a change to its platform would potentially inflict harm on users but Facebook moved forward because the change would also grow users or increase revenue miss Davis said in response quote it's not been my experience at all at Facebook that's just not how we would approach it yes or no has Facebook ever found a feature on its platform harmed its users but the feature moved forward because it would also grow users or increase revenue Facebook"
+  },
+  {
+   "e": 5183.42,
+   "p": "haugen",
+   "s": 5157.24,
+   "text": "likes to paint that these issues are really complicated there are lots of simple issues for example requiring someone to click click through on a link before you re-share it. That's not a large imposition, but it does decrease growth a tiny little amount because in some countries, re-shares make up 35% of all the content that people see. Facebook prioritized that content on the system, the re-shares, over the impacts to misinformation, hate speech, or violence incitement."
+  },
+  {
+   "e": 5190.1,
+   "p": "lujan",
+   "s": 5183.92,
+   "text": "Did these decisions ever come from Mark Zuckerberg directly or from other senior management at Facebook?"
+  },
+  {
+   "e": 5208.24,
+   "p": "haugen",
+   "s": 5191.04,
+   "text": "We have a few choice documents that contained notes from briefings with Mark Zuckerberg where he chose metrics defined by Facebook like meaningful social interactions over changes that would have significantly decreased misinformation, hate speech, and other inciting content. And"
+  },
+  {
+   "e": 5213.3,
+   "p": "lujan",
+   "s": 5208.24,
+   "text": "this is the reference you shared earlier to Ms. Cantwell April of 2020. The"
+  },
+  {
+   "e": 5214.02,
+   "p": "haugen",
+   "s": 5213.3,
+   "text": "soft interventions."
+  },
+  {
+   "e": 5237.7,
+   "p": "lujan",
+   "s": 5214.7,
+   "text": "Facebook appeared to be able to count on the silence of its workforce for a long time even as it knowingly continued practices and policies that continue to cause and amplify harm Facebook content moderators have called out quote a culture of fear and secrecy within the company that prevented them from speaking out is there a culture of fear at Facebook around whistleblowing and external accountability"
+  },
+  {
+   "e": 5261.48,
+   "p": "haugen",
+   "s": 5237.7,
+   "text": "Facebook has a culture that that that emphasizes that that insularity is the path forward that if information is shared with the public it will just be misunderstood and I believe that relationship has to change the only way that we will solve these problems is by solving them together and we will have much better more democratic solutions if we do it collaboratively than in isolation and"
+  },
+  {
+   "e": 5281.1,
+   "p": "lujan",
+   "s": 5261.48,
+   "text": "my final question is there a senior level executive at Facebook like an inspector general who's responsible for ensuring complaints from Facebook employees are taken seriously and that employees legal ethical and moral concerns receive consideration with the real possibility of instigating change to company policies um"
+  },
+  {
+   "e": 5286.74,
+   "p": "haugen",
+   "s": 5281.1,
+   "text": "i'm not aware of that role but the company is large and it may exist i"
+  },
+  {
+   "e": 5318.74,
+   "p": "lujan",
+   "s": 5286.74,
+   "text": "appreciate that it's my understanding that there's a gentleman of by the name of roy austin who is the vice president of civil rights who's described himself as an inspector general but he does not have the authority to make these internal conflicts public the oversight board was created by facebook to review moderation policies related to public content specifically it was not created to allow employees to raise concerns um so again another area of interest i believe that we have to act on i thank you for coming forward today my"
+  },
+  {
+   "e": 5320.64,
+   "p": "haugen",
+   "s": 5318.74,
+   "text": "pleasure happy to serve"
+  },
+  {
+   "e": 5324.5,
+   "p": "unknown",
+   "s": 5320.64,
+   "text": "the"
+  },
+  {
+   "e": 5325.46,
+   "p": "lujan",
+   "s": 5324.5,
+   "text": "committee is in recess"
+  },
+  {
+   "e": 6734.74,
+   "p": "unknown",
+   "s": 6733.98,
+   "text": "Thank"
+  },
+  {
+   "e": 6737.16,
+   "p": "blumenthal",
+   "s": 6734.74,
+   "text": "you for your patience. We're"
+  },
+  {
+   "e": 6801.1,
+   "p": "hickenlooper",
+   "s": 6737.16,
+   "text": "going to reconvene, and we'll go to Senator Hickenlooper. Thank you, Mr. Chair, and thank you, Ms. Haugen, for your direct answers and for being willing to come out and, you know, provide such clarity on so many of these issues. Obviously, Facebook can manipulate its algorithms to attract users. and I guess my question would be do you feel in your humble opinion that you know simply maximizing profits no matter the societal impact that is justified and I think the question then would be that that's the short question which I think I know the answer what impact a Facebook's bottom line would it have if the algorithm was changed to promote safety and to instead of to change to to to save the lives of young women rather than putting them at risk"
+  },
+  {
+   "e": 6806.08,
+   "p": "unknown",
+   "s": 6801.1,
+   "text": "learn"
+  },
+  {
+   "e": 6851.3,
+   "p": "haugen",
+   "s": 6806.08,
+   "text": "about the talk button Facebook today has a profit Profit makes approximately $40 billion a year in profit. A lot of the changes that I'm talking about are not going to make Facebook an unprofitable company. It just won't be a ludicrously profitable company like it is today. Engagement-based ranking, which causes those amplification problems that leads young women from, you know, innocuous topics like healthy recipes to anorexia content. If it were removed, people would consume less content on Facebook. But Facebook would still be profitable. And so I encourage oversight and public scrutiny into how these algorithms work and the consequences of them."
+  },
+  {
+   "e": 6904.12,
+   "p": "hickenlooper",
+   "s": 6852.7,
+   "text": "Well, and I appreciate that. I'm a former small business owner, I started a brew pub back in 1988. And really was always, we worked very hard to look, again, we weren't doing investigations But we were very sensitive to whether someone had too much to drink, whether we had a frequent customer who was frequently putting himself at risk, and others. Obviously, I think the Facebook business model puts, well, it poses risk to youth and to teens. You compared it to cigarette companies, which I thought was rightfully so. If this, I guess the question is, is this level of risk appropriate? Or is there a level of risk that would be appropriate?"
+  },
+  {
+   "e": 6945.3,
+   "p": "haugen",
+   "s": 6904.76,
+   "text": "I think there is an opportunity to reframe some of these oversight actions. So when we think of them as these trade-offs of like, it's either profitability or safety, I think that's a false choice. And then reality, the thing I'm asking for is a move from short-termism, which is what Facebook is run under today, right? Is being led by metrics and not led by people. and that with appropriate oversight and some of these constraints it's possible that facebook could actually be a much more profitable company five or ten years down the road because it wasn't as toxic not as many people quit it but that's one of those counterfactuals that we can't actually test so regulation might actually make facebook more profitable over the long term right"
+  },
+  {
+   "e": 6993.12,
+   "p": "hickenlooper",
+   "s": 6945.3,
+   "text": "that's often the case i think the same could be said for automobiles and go down the list of all those those things that there's so much pushback in the beginning I also thought that the the question of of how do we assess the impact to their bottom line we had a representative Facebook in here recently who talked about that 8 out of 10 Facebook users feel their life is better and that their job is to get to 10 out of 10 maybe this is the 2 to 20 percent that they're missing I don't I don't know how large the demographic is of people that are caught back up into this circuitous sense of really taking them down into the wrong direction, how many people that is. Do you have any idea?"
+  },
+  {
+   "e": 7040.24,
+   "p": "haugen",
+   "s": 6994.5,
+   "text": "That quote last week was really shocking to me, because I don't know if you're aware of this, but in the case of cigarettes, only about 10% of people who smoke ever get lung cancer. right so the idea that you know 20% of your users could be facing serious mental health issues and that's not a problem is shocking I also want to emphasize for people that that eating disorders are serious right they're going to be women walking around this planet in 60 years with brittle bones because of choices that Facebook made around emphasizing profit today or they're gonna be women when they're in 20 years who want to have babies who can't because they're infertile as a result of eating disorders today they're serious and i think there's an opportunity here for having public oversight and public involvement especially in matters that impact children great"
+  },
+  {
+   "e": 7044.22,
+   "p": "hickenlooper",
+   "s": 7040.24,
+   "text": "well thank you for being so direct on this and for stepping forward"
+  },
+  {
+   "e": 7044.9,
+   "p": "haugen",
+   "s": 7044.22,
+   "text": "i"
+  },
+  {
+   "e": 7047.92,
+   "p": "hickenlooper",
+   "s": 7044.9,
+   "text": "yield back the floor chair thanks senator hickam"
+  },
+  {
+   "e": 7051.04,
+   "p": "blumenthal",
+   "s": 7047.92,
+   "text": "senator cruz thank"
+  },
+  {
+   "e": 7069.64,
+   "p": "cruz",
+   "s": 7051.04,
+   "text": "you mr chairman ms haugen welcome thank you for your testimony uh when it concerns facebook there are a number of concerns that this committee and Congress has been focused on. Two of the biggest have been Facebook's intentional targeting of kids with content that is harmful to the children and"
+  },
+  {
+   "e": 7070.38,
+   "p": "unknown",
+   "s": 7069.64,
+   "text": "then"
+  },
+  {
+   "e": 7119.24,
+   "p": "cruz",
+   "s": 7070.38,
+   "text": "secondly in a discreet issue is the pattern of Facebook and social media engaging in political censorship. I want to start with the first issue, targeting kids. As you're aware and as indeed the documents that you provided indicated Facebook according to the public reporting on it Facebook's internal reports found that Instagram makes quote body image issues worse for one in three teen girls and additionally it showed that quote 13% of British users and 6% of American users trace their desire to kill themselves to Instagram. Is that a fair and accurate characterization of what Facebook's research concluded?"
+  },
+  {
+   "e": 7137.3,
+   "p": "haugen",
+   "s": 7120.34,
+   "text": "I only know what I read in the documents that were included in my disclosure. That is that is an accurate description of the ones that I have read. Because Facebook has not come forward with the total corpus of their known research I don't know what their other things say but yes there is documents that say those things."
+  },
+  {
+   "e": 7157.82,
+   "p": "cruz",
+   "s": 7137.66,
+   "text": "So we had testimony last week in the Senate with a witness from Facebook who claimed that that that information was not accurate and needed to be in context now of course she wasn't willing to provide the context the alleged mysterious context do you know of any context that would make those data anything other than horrifying and deeply disturbing"
+  },
+  {
+   "e": 7192.34,
+   "p": "haugen",
+   "s": 7157.82,
+   "text": "engagement based ranking and these processes of the amplification they they impact all users of Facebook the algorithms are very smart in the sense that they latch on to things that people want to continue to engage with and unfortunately in the case of teen girls and things like self harm they develop these feedback cycles where children are using Instagram as to self-soothe but then are exposed to more and more content that makes them hate themselves this is a thing where we can't say 80% of kids are okay we need to say how do we save all the kids the"
+  },
+  {
+   "e": 7201.7,
+   "p": "cruz",
+   "s": 7192.34,
+   "text": "Wall Street Journal reported that Mark Mark Zuckerberg was personally aware of this research. Do you have any information one way or the other as to Mr. Zuckerberg's awareness of the research?"
+  },
+  {
+   "e": 7248.96,
+   "p": "haugen",
+   "s": 7202.16,
+   "text": "We have, excuse me, one of the documents included in the disclosures details something called Project Daisy, which is an initiative to remove likes off of Instagram. The internal research showed that removing likes off Instagram is not effective as long as you leave comments on those posts. And yet the research directly presented it to Mark Zuckerberg said we should still pursue this as a feature to launch even though it's not effective because the government journalists and academics want us to do this like it would get us positive points of the public that that kind of duplicity is why we need to have more transparency and why if we want to have a system that is coherent with democracy we must have public oversight from Congress do"
+  },
+  {
+   "e": 7258.42,
+   "p": "cruz",
+   "s": 7248.96,
+   "text": "you know if Facebook any of the research it conducted attempted to quantify how many teenage girls may have taken their lives because of Facebook's products I"
+  },
+  {
+   "e": 7261.18,
+   "p": "haugen",
+   "s": 7258.42,
+   "text": "am not aware of that research do"
+  },
+  {
+   "e": 7277.0,
+   "p": "cruz",
+   "s": 7261.18,
+   "text": "you know if Facebook made any changes when they got back that 13% of British users and 6% of American users trace their desire to kill themselves to Instagram do you know if they made any changes in response to that research to try to correct or mitigate that?"
+  },
+  {
+   "e": 7294.58,
+   "p": "haugen",
+   "s": 7277.18,
+   "text": "I found it very surprising that when Antonia Davis was confronted with this research last week, she couldn't enumerate a five-point plan, a ten-point plan of the actions that they took. I also find it shocking that once Facebook had this research, it didn't disclose it to the public because this is the kind of thing that should have oversight from Congress."
+  },
+  {
+   "e": 7299.48,
+   "p": "cruz",
+   "s": 7295.04,
+   "text": "So when you were at Facebook, were there discussions about how to respond to this this research?"
+  },
+  {
+   "e": 7306.68,
+   "p": "haugen",
+   "s": 7299.82,
+   "text": "I did not work directly on issues concerning children. These are just documents that were freely available in the company, so I'm not aware of that. Okay."
+  },
+  {
+   "e": 7314.92,
+   "p": "cruz",
+   "s": 7307.66,
+   "text": "Do you have thoughts as to what kind of changes Facebook could make to reduce or eliminate these harms?"
+  },
+  {
+   "e": 7329.66,
+   "p": "haugen",
+   "s": 7315.52,
+   "text": "You mentioned earlier concerns around free speech. A lot of the things that I advocate for are around changing the mechanisms of amplification, not around picking winners and losers in the marketplace of ideas. So explain what that"
+  },
+  {
+   "e": 7329.92,
+   "p": "klobuchar",
+   "s": 7329.66,
+   "text": "means."
+  },
+  {
+   "e": 7355.64,
+   "p": "haugen",
+   "s": 7330.16,
+   "text": "Oh, sure. So like I mentioned before, you know, like how on Twitter, if you have to click through on a link before you reshare it small actions like that friction don't require picking good ideas and bad ideas they just make the platform less twitchy less reactive and Facebook's internal research says that each one of those small actions dramatically reduces misinformation hate speech and violence inciting content on the platform so"
+  },
+  {
+   "e": 7367.56,
+   "p": "cruz",
+   "s": 7355.64,
+   "text": "and we're running out of time but but on the second major topic of concern of Facebook which is censorship based on what you seen are Are you concerned about political censorship at Facebook and in big tech?"
+  },
+  {
+   "e": 7397.12,
+   "p": "haugen",
+   "s": 7367.84,
+   "text": "I believe you cannot have a system that has as big an impact on society as Facebook does today, with as little transparency as it does. I am a strong proponent of chronological ranking, ordering by time, with a little bit of spammed emotion, because I think we don't want computers deciding what we focus on. We should have software that is human-scaled, where humans have conversations together, not computers facilitating who we get to hear from."
+  },
+  {
+   "e": 7399.62,
+   "p": "cruz",
+   "s": 7397.28,
+   "text": "So how could we get more transparency? What would produce"
+  },
+  {
+   "e": 7428.6,
+   "p": "haugen",
+   "s": 7399.62,
+   "text": "that? I strongly encourage the development of some kind of regulatory body that could work with academics, work with researchers, work with other government agencies to synthesize requests for data that are privacy conscious. This is an area that I'm really passionate about. Because right now, no one can force Facebook to disclose data. and Facebook has been stonewalling us or even worse they gave inaccurate data to researchers as there was a scandal recently showed what"
+  },
+  {
+   "e": 7429.92,
+   "p": "cruz",
+   "s": 7428.6,
+   "text": "data should they turn over in my"
+  },
+  {
+   "e": 7430.6,
+   "p": "haugen",
+   "s": 7429.92,
+   "text": "terms expired"
+  },
+  {
+   "e": 7430.9,
+   "p": "cruz",
+   "s": 7430.6,
+   "text": "so"
+  },
+  {
+   "e": 7457.86,
+   "p": "haugen",
+   "s": 7430.9,
+   "text": "for example even data as simple as what integrity systems exist today and how well do they perform like there are lots and lots of people who Facebook is conveying around the world that that Facebook safety systems apply to their language and those people aren't aware that they're using a raw original dangerous version of facebook just basic actions like transparency would make a huge difference thank"
+  },
+  {
+   "e": 7458.1,
+   "p": "blumenthal",
+   "s": 7457.86,
+   "text": "you"
+  },
+  {
+   "e": 7460.7,
+   "p": "unknown",
+   "s": 7458.1,
+   "text": "thanks"
+  },
+  {
+   "e": 7462.2,
+   "p": "blumenthal",
+   "s": 7460.7,
+   "text": "senator cruz senator loomis"
+  },
+  {
+   "e": 7482.46,
+   "p": "lummis",
+   "s": 7463.96,
+   "text": "thank you mr chairman and thank you for your testimony um if you were in my seat today instead of your seat what documents or unanswered questions would you seek from facebook especially Especially as it relates to children, but even generally speaking."
+  },
+  {
+   "e": 7525.02,
+   "p": "haugen",
+   "s": 7483.64,
+   "text": "I think any research regarding what Facebook does problematic use, i.e., the addictiveness of the product is of vital importance. And anything around what Facebook knows about parents' lack of knowledge about the platform. I only know about the documents that I have seen, right? I did not work on teens or child safety myself. but in the documents that I read Facebook articulates the idea that parents today are not aware of how dangerous Instagram is and they because they themselves did not live through these experiences they can't coach their kids on basic safety things and so at a minimum Facebook shaft to disclose what it knows in that context okay so"
+  },
+  {
+   "e": 7541.94,
+   "p": "lummis",
+   "s": 7525.02,
+   "text": "we're trying to protect individuals data that they're gathering have data privacy but have transparency in the manner in which the data is used can"
+  },
+  {
+   "e": 7575.12,
+   "p": "haugen",
+   "s": 7541.94,
+   "text": "we bridge that gap imagine I think we reasonable people can have a conversation on how many people need to see a piece of content before it's not really private like if a hundred thousand people see something is it private if 25,000 people see it is it private just disclosing the most popular content on the platform including statistics around what factors went into the promotion of that content would cause radically more transparency than we have today on how Facebook chooses what we get to focus on how they shape our reality"
+  },
+  {
+   "e": 7656.62,
+   "p": "lummis",
+   "s": 7575.12,
+   "text": "okay if if our focus is protecting the First Amendment and a rise to free speech while very carefully regulating data privacy I've heard there there are a number of things that are being discussed in Congress everything from antitrust laws to calling Facebook a utility to the idea that you just raised of a regulatory board of some sort that has authority to through understanding of the algorithms and how they're used and other mechanisms that create what we see the the face of Facebook so to speak how tell me a little more about how you envision that board working what is the in your mind based on your understanding of the company and the ill consequences what is the best approach to bridging the gap between keeping speech free and protecting individual privacy with regard to data"
+  },
+  {
+   "e": 7742.94,
+   "p": "haugen",
+   "s": 7656.62,
+   "text": "so I think those issues are they are independent issues so we can talk about free speech first which is having more transparency like Facebook has solutions today that are not content based and I am a strong advocate for non content based solutions because those solutions will also then protect the most vulnerable people in the world in a place like Ethiopia where they speak six languages if you have something that focuses on good ideas and bad ideas those systems don't work in diverse places so investing in non-content based ways to slow the platform down not only protects our freedom of speech it protects people's lives the second question is around privacy and this question of how can we have oversight and have privacy there is lots and lots of research on how to abstract data sets so you're not showing people's names you might not even be showing the content of their post you might be showing data that is about the content of their post but not the post itself there are many ways to structure these data sets that are privacy conscious and the fact that Facebook has walled off the ability to see even basic things about how the platform performs or in the case of their past academic research releasing inaccurate data or not being clear about how they pulled that data is just part of a pattern of behavior of Facebook hiding behind walls and operating the shadows and they have far too much power in our society to be allowed to continue to operate that way well"
+  },
+  {
+   "e": 7818.92,
+   "p": "lummis",
+   "s": 7742.94,
+   "text": "I had heard you make the analogy earlier to the tobacco industry and I think that that's an appropriate analogy I I really believe we're searching for the best way to address the problem and I'm I I'm not sure that it is the heavy hands like breaking up companies or calling them a utility which is why your approach of integrating people who understand the math and the uses of the math with protecting privacy it is intriguing to me so the more information that you can provide to us about how that might work to actually address the problem I think would be helpful so in my case this is an invitation to you to provide to my office or the committee information about how we can get at the root of the problem that you've identified and can document and"
+  },
+  {
+   "e": 7822.82,
+   "p": "unknown",
+   "s": 7818.92,
+   "text": "save"
+  },
+  {
+   "e": 7831.1,
+   "p": "lummis",
+   "s": 7822.82,
+   "text": "people's privacy. So I extend that invitation to you and I thank you for your testimony, Mr. Chairman, I yield back."
+  },
+  {
+   "e": 7834.4,
+   "p": "blumenthal",
+   "s": 7831.38,
+   "text": "Thanks, Senator Lummis. Senator Sullivan."
+  },
+  {
+   "e": 7871.86,
+   "p": "sullivan",
+   "s": 7840.06,
+   "text": "Thank you Mr. Chairman and I want to thank our witness here it's been a good hearing a lot of information has been learned particularly on the issue of how this is impacting our kids I think we're going to look back 20 years from now and all of us are going to be like what in the hell were we thinking when we recognize the damage that it's done to a generation of kids do you agree with that miss hugen uh"
+  },
+  {
+   "e": 7893.02,
+   "p": "haugen",
+   "s": 7871.86,
+   "text": "when facebook made statement has made statements in the past about how much benefit instagram is providing to kids mental health like kids are connecting who are once alone uh what i'm so surprised about that is if if instagram is such a positive force what have we have we seen a golden age of teenage mental health in the last 10 years no we've seen the opposite"
+  },
+  {
+   "e": 7893.46,
+   "p": "sullivan",
+   "s": 7893.02,
+   "text": "right"
+  },
+  {
+   "e": 7896.66,
+   "p": "haugen",
+   "s": 7893.46,
+   "text": "we've seen escalating rates of suicide and depression amongst teenagers do"
+  },
+  {
+   "e": 7902.32,
+   "p": "sullivan",
+   "s": 7896.66,
+   "text": "you think those rates are at least in part driven by the social media phenomena there"
+  },
+  {
+   "e": 7910.32,
+   "p": "haugen",
+   "s": 7902.32,
+   "text": "is a broad swath of research that supports the idea that usage of social media uh amplifies the risk for these mental health harms"
+  },
+  {
+   "e": 7913.74,
+   "p": "sullivan",
+   "s": 7910.32,
+   "text": "so right now and this hearing is helping illuminate it we are seeing"
+  },
+  {
+   "e": 7915.46,
+   "p": "haugen",
+   "s": 7913.74,
+   "text": "and facebook's own research shows that right"
+  },
+  {
+   "e": 7917.2,
+   "p": "sullivan",
+   "s": 7915.46,
+   "text": "yeah say that again that's"
+  },
+  {
+   "e": 7929.16,
+   "p": "haugen",
+   "s": 7917.2,
+   "text": "that and and Facebook's own research shows that. Right, the kids are saying, kids are saying I am unhappy when I use Instagram and I can't stop. That if I leave, I'm afraid I'll be ostracized. And that's so sad."
+  },
+  {
+   "e": 7931.0,
+   "p": "sullivan",
+   "s": 7929.98,
+   "text": "So they know that."
+  },
+  {
+   "e": 7932.72,
+   "p": "haugen",
+   "s": 7931.6,
+   "text": "That's what their research shows."
+  },
+  {
+   "e": 7956.14,
+   "p": "sullivan",
+   "s": 7933.58,
+   "text": "So what do you think drives them to, I had this discussion with the witness last week, and I said, well, you know, I think they called it their timeout or stop. I said, but isn't that incompatible with your business model because your business model is more time online more eyeballs online isn't that the fundamental elements of their business model"
+  },
+  {
+   "e": 7988.12,
+   "p": "haugen",
+   "s": 7958.04,
+   "text": "facebook has had both an interesting opportunity and a hard challenge from being a closed system so they have had the opportunity to hide their problems and like often people do when they can hide their problems they get in over their heads and i think facebook needs an opportunity to have congress step in and say guess what you don't have to struggle by yourself anymore you don't have to hide these things from us you don't pretend they're not problems you can declare moral bankruptcy and we can figure out how to fix these things together because we solve problems together we don't solve them alone and"
+  },
+  {
+   "e": 8006.1,
+   "p": "sullivan",
+   "s": 7988.12,
+   "text": "by moral bankruptcy one of the things that i appreciate the phrase that the chairman and you've been using is one of those elements which is they know this is a problem they know it's actually impacting negatively the mental health of the most precious assets we have in America our youth our kids I have three daughters"
+  },
+  {
+   "e": 8007.42,
+   "p": "unknown",
+   "s": 8006.1,
+   "text": "they"
+  },
+  {
+   "e": 8021.4,
+   "p": "sullivan",
+   "s": 8007.42,
+   "text": "know that that is happening and yet the moral bankruptcy from your perspective is the continued the continuation of this simply because that's how they make money I"
+  },
+  {
+   "e": 8051.42,
+   "p": "haugen",
+   "s": 8021.4,
+   "text": "I phrase it slightly differently we have financial bankruptcy because we value people's lives more than we value money right the people get in over their heads and they They need a process where they admit they did something wrong, but we have a mechanism where we forgive them and we have a way for them to move forward. Facebook is stuck in a feedback loop that they cannot get out of. They have been hiding this information because they feel trapped, right? Like they would have come forward if they had solutions to these things. They need to admit they did something wrong and they need help to solve these problems. And that's what moral bankruptcy is. Let"
+  },
+  {
+   "e": 8060.9,
+   "p": "sullivan",
+   "s": 8051.42,
+   "text": "me ask, I'm gonna switch gears here, and this is, what's your current position right now in terms of its disinformation and counterespionage?"
+  },
+  {
+   "e": 8063.98,
+   "p": "haugen",
+   "s": 8061.08,
+   "text": "My last role at Facebook was in counterespionage."
+  },
+  {
+   "e": 8065.1,
+   "p": "sullivan",
+   "s": 8064.24,
+   "text": "I'm sorry, your last role, okay."
+  },
+  {
+   "e": 8065.88,
+   "p": "haugen",
+   "s": 8065.36,
+   "text": "So"
+  },
+  {
+   "e": 8121.5,
+   "p": "sullivan",
+   "s": 8065.88,
+   "text": "one of the things, this is a very different topic, and I only got a minute or so left, but right now is Facebook, I know Facebook is not allowed in countries like China, but do they provide platforms for authoritarian or terrorist-based leaders leaders like the Ayatollahs in Iran, that's the largest state-sponsored terrorism in the world, or the Taliban, or Xi Jinping, our certain, my view, our biggest rival for this century, a communist party dictator who's trying to export his authoritarian model around the world. world, do they provide a platform for those kind of leaders who, in my view, clearly don't hold America's interests in mind? Does Facebook provide that platform?"
+  },
+  {
+   "e": 8144.6,
+   "p": "haugen",
+   "s": 8121.76,
+   "text": "During my time working with the Threat Intelligence Org, so I was a product manager supporting the counter espionage team, my team directly worked on tracking Chinese participation on the platform surveilling say weaker populations in places around the world that you could actually find the Chinese based on them doing these kinds of things so"
+  },
+  {
+   "e": 8146.66,
+   "p": "sullivan",
+   "s": 8144.6,
+   "text": "Facebook yeah I'm sorry we"
+  },
+  {
+   "e": 8168.14,
+   "p": "haugen",
+   "s": 8146.66,
+   "text": "also saw active persuasion of say the Iran government doing espionage on other state actors so this is definitely thing that is happening and I believe Facebook's consistent understaffing of the counter espionage information operations and counterterrorism teams is a national security issue and I'm speaking to other parts of Congress about that so"
+  },
+  {
+   "e": 8180.5,
+   "p": "sullivan",
+   "s": 8168.14,
+   "text": "you are saying in essence that the the platform whether Facebook knows it or not is being utilized by some of our adversaries in a way that helps push and promote their interests at the expense of America's"
+  },
+  {
+   "e": 8194.44,
+   "p": "haugen",
+   "s": 8180.5,
+   "text": "yes Facebook's so very aware that this is happening on the platform and I believe the fact that Congress doesn't get a report of exactly how many people are working on these things internally is is unacceptable because you have a right to keep the american people safe great"
+  },
+  {
+   "e": 8201.86,
+   "p": "blumenthal",
+   "s": 8194.44,
+   "text": "thank you very much thanks senator selvin uh you may have just opened an area for another year sorry"
+  },
+  {
+   "e": 8207.36,
+   "p": "haugen",
+   "s": 8201.86,
+   "text": "yeah yeah i've i've i have strong national security concerns about how facebook operates today well"
+  },
+  {
+   "e": 8240.34,
+   "p": "blumenthal",
+   "s": 8207.36,
+   "text": "mr chairman maybe we should right i mean it's a i'm not being at all facetious uh thank you for your questions on this topic and i know you have a busy schedule but we may want to discuss this issue with you members of our committee at least informally and if you'd be willing to come back for another hearing that certainly is within the realm of possibility i haven't consulted the ranking member but or the chair woman but thank you for your honesty and your candor on that topic senator scott"
+  },
+  {
+   "e": 8288.86,
+   "p": "scott_fl",
+   "s": 8242.18,
+   "text": "Thank you, Chairman. First off, thanks for coming forward, and thanks for coming forward in a manner that you want to have positive change. So that's not always what happens. Earlier this year, I sent a letter to Facebook and other social media platforms asking them to detail the harmful impacts and effects on mental health their platforms have on children and teens. So your Your reports reveal that Facebook has been fully aware of this for a while and the harmful impacts especially on young women. So I think we all agree that's completely unacceptable and we've got to figure out how we protect the people that are vulnerable in this country from the harmful impacts of Facebook and other social media platforms. So first off, do you think there should be greater consideration for age when it comes to using any social media? I"
+  },
+  {
+   "e": 8300.74,
+   "p": "haugen",
+   "s": 8288.86,
+   "text": "strongly encourage raising age limits to 16 or 18 years old based on looking at the data around problematic use or addiction on the platform and children's self-regulation issues."
+  },
+  {
+   "e": 8305.42,
+   "p": "scott_fl",
+   "s": 8302.46,
+   "text": "So, I think you addressed this a little bit, but why do you think"
+  },
+  {
+   "e": 8306.54,
+   "p": "cruz",
+   "s": 8305.42,
+   "text": "Facebook"
+  },
+  {
+   "e": 8317.82,
+   "p": "scott_fl",
+   "s": 8306.54,
+   "text": "didn't address this publicly when they figured it out internally that they were having an adverse impact on young people, especially young women? Why didn't they come forward and say, we've got a problem, we've got to figure this out?"
+  },
+  {
+   "e": 8372.8,
+   "p": "haugen",
+   "s": 8318.54,
+   "text": "I have a huge amount of empathy for Facebook. These are really, really hard questions. And part of why I was saying, I think they feel a little trapped and isolated is the problems that are driving negative social comparison on Instagram. Facebook's own research says Instagram is actually distinctly worse than, say, TikTok or Snapchat or Reddit. it because Instagram, TikTok is about doing fun things with your friends. Snapchat is about faces and augmented reality. Reddit is vaguely about ideas but Instagram is about bodies and about comparing lifestyles and so I think there are real questions where like Instagram would have to come in and think hard about their product or about like what is their product about and I think I don't think those answers are immediately obvious. That's why I believe we need to solve problems together and not alone because collaborating with the public will give us better solutions so"
+  },
+  {
+   "e": 8377.78,
+   "p": "scott_fl",
+   "s": 8372.8,
+   "text": "do you think Facebook was trying to trying to mitigate the problem I"
+  },
+  {
+   "e": 8388.86,
+   "p": "haugen",
+   "s": 8377.78,
+   "text": "think within the set of incentives that they were working within they did the best they could unfortunately those incentives are not sustainable and they are not acceptable in our society you"
+  },
+  {
+   "e": 8394.58,
+   "p": "scott_fl",
+   "s": 8388.86,
+   "text": "think Facebook and other social media platforms ought to be able be required to report any harmful effects they have on young people"
+  },
+  {
+   "e": 8428.72,
+   "p": "haugen",
+   "s": 8394.58,
+   "text": "one of the things that I found very interesting after the report in the Wall Street Journal on teen mental health was that a former executive at the company said Facebook needs to be able to have private research and the part that I was offended by this was Facebook has had some of this research on the negative effects of Instagram on teenagers for years I strongly support the idea that Facebook should have a year maybe 18 months to have private research but given that they are the only people in the world who can do this kind of research that the public never gets to do it they shouldn't be allowed to keep secrets when people's lives are on the line"
+  },
+  {
+   "e": 8431.1,
+   "p": "unknown",
+   "s": 8428.72,
+   "text": "so"
+  },
+  {
+   "e": 8432.12,
+   "p": "scott_fl",
+   "s": 8431.1,
+   "text": "because"
+  },
+  {
+   "e": 8438.06,
+   "p": "haugen",
+   "s": 8432.12,
+   "text": "because to be clear if they make 40 billion dollars a year they have the resources to solve these problems they're choosing not to solve them"
+  },
+  {
+   "e": 8440.4,
+   "p": "scott_fl",
+   "s": 8438.06,
+   "text": "didn't that surprise you they wouldn't put more effort into this"
+  },
+  {
+   "e": 8440.88,
+   "p": "haugen",
+   "s": 8440.4,
+   "text": "no you"
+  },
+  {
+   "e": 8442.92,
+   "p": "scott_fl",
+   "s": 8440.88,
+   "text": "know it's gonna catch up with them eventually right yeah"
+  },
+  {
+   "e": 8480.18,
+   "p": "haugen",
+   "s": 8442.92,
+   "text": "like I mentioned earlier to Senator Hickenlooper right coming in and having oversight might actually make Facebook a more profitable company five or ten years from now because toxicity Facebook's own research shows they have something called an integrity holdout these are people who don't get protections from integrity systems to see what happens to them and those people who deal with a more toxic painful version of Facebook use Facebook less and so one could could rat could reason a kinder friendlier more collaborative Facebook might actually have more users five years from now so it's in everyone's interest do"
+  },
+  {
+   "e": 8498.22,
+   "p": "scott_fl",
+   "s": 8480.18,
+   "text": "you think i've got a bill and there's a lot of bills that i think we've all talked about but mine's called the data act it's going to require express consent from users for large platforms to use algorithms on somebody you agree with that i mean i mean what shouldn't we consent before they get to take our all everything about us and go sell it"
+  },
+  {
+   "e": 8499.56,
+   "p": "haugen",
+   "s": 8498.86,
+   "text": "i think"
+  },
+  {
+   "e": 8500.66,
+   "p": "scott_fl",
+   "s": 8499.56,
+   "text": "how they send things to us"
+  },
+  {
+   "e": 8544.8,
+   "p": "haugen",
+   "s": 8500.66,
+   "text": "for for um selling personal data that uh that is an issue i believe people should have substantially more control over um most people are not well informed on what the cost the cost personal costs of having their data sold are and so i worry about pushing that choice back on individual consumers in terms of should people consent to working with algorithms i worry that if facebook is allowed to give users the choice of do you want an engagement-based newsfeed or do you want a chronological newsfeed like ordered by time maybe a little spam to motion that people will choose the more addictive option that engagement based ranking even if it is leading their their daughters to eating disorders right"
+  },
+  {
+   "e": 8568.3,
+   "p": "blumenthal",
+   "s": 8544.8,
+   "text": "thank you thanks senator Scott I think we have concluded the first round unless we're missing someone who is online and not hearing anyone let's go to the second round thank you again for your patience I know you have a hard stop I think at 1 30"
+  },
+  {
+   "e": 8569.22,
+   "p": "unknown",
+   "s": 8568.3,
+   "text": "so"
+  },
+  {
+   "e": 8765.26,
+   "p": "blumenthal",
+   "s": 8569.22,
+   "text": "we'll be respectful of that limitation and I'll begin by asking a few questions first let me say senator Klobuchar very aptly raised with you the principal obstacle to our achieving legislative reform in the past, which is the tons of money spent on lobbyists and other kinds of influence peddling, to use a pejorative word, that is so evident here in the United States Congress. Some of its dark money, some of it is very overt, but I guess the point I'd like to make to you personally personally, is that your being here really sends a profound message to our nation that one person can really make a difference. One person standing up, speaking out, can overcome a lot of those obstacles for us. And you have crystallized, in a way, our consciousness here. You have been a catalyst, I think, for change in a way that we haven't seen. and i've been working on these issues for 10 15 years and you have raised awareness in a way that i think is very unique so thank you not only for your risk taking and your courage and strength and standing up but also for the effect that it has had and i also want to make another point you can tell me whether i'm correct or not i think there are other whistleblowers out there I think there are other truth-tellers in the tech world who want to come forward. And I think you're leading by example. I think you are showing them that there's a path to make this industry more responsible and more caring about kids and about the nature of our public discourse generally and about the strength of our democracies. And I think you have given them a boost, those whistleblowers out there, in potentially coming forward. I think that's tremendously important. And I think also, and again, you can tell me if I'm wrong, there are a lot of people on Facebook who are cheering for you. because there are public reports and I know of some of my friends in this world who tell me that there are people working for Facebook who wish they had the opportunity and the courage to come forward as you have done because they feel a lot of reservations about the way that that Facebook has used the platform, used algorithms, used content, and pushed it on kids in this way. So those are sort of hypotheses that I hope you can confirm. And I also would like to ask you, because a lot of parents are watching"
+  },
+  {
+   "e": 8766.3,
+   "p": "unknown",
+   "s": 8765.26,
+   "text": "right"
+  },
+  {
+   "e": 8838.4,
+   "p": "blumenthal",
+   "s": 8766.3,
+   "text": "now. so you've advised us on what you think we should do the reforms some of them that you think we should adopt stronger oversight authorized by Congress better disclosure because right now Facebook essentially is a black box yes for most of America Facebook is a black box that's designed by Mark Zuckerberg incorporated Mark Zuckerberg and his immediate coterie and the buck stops with him and reform of section 203 so there's some legal responsibility so people have a day in court some kind of recourse legally when they're harmed by Facebook because right now it has this broad immunity most of America has no No idea. Essentially, you can't sue Facebook. You have no recourse. Most America doesn't know about Section 230. And if you push a lot of members of Congress, they wouldn't know either."
+  },
+  {
+   "e": 8853.56,
+   "p": "haugen",
+   "s": 8839.2,
+   "text": "It's actually slightly worse than that. Facebook made a statement in a legal proceeding recently where they said they had the right to mislead the court because they had immunity right that 230 gave them immunity so why should they have to tell the truth about what they're showing which"
+  },
+  {
+   "e": 8855.52,
+   "p": "blumenthal",
+   "s": 8853.56,
+   "text": "is kind of shocking"
+  },
+  {
+   "e": 8856.72,
+   "p": "haugen",
+   "s": 8855.52,
+   "text": "well"
+  },
+  {
+   "e": 8937.8,
+   "p": "blumenthal",
+   "s": 8856.72,
+   "text": "it is shocking to a lawyer yeah which some of us are it's also utter disregard and contempt for the rule of law and for the very legal structure that gives them that kind of protection so it's kind of a new low in corporate conduct at least in court so you've you provided us with some of the reforms that you think are important and I think that the oversight goes a long way because it in turn would make public a lot of what is going on in this black box but for now going home tonight as you've said to endure the bullying the eating disorders the invitations to feel insecure about themselves heightened anxiety They have to live with the real world as it exists right now, and they will be haunted for their lifetimes by these experiences. What would you tell parents right now? What would you advise them about what they can do? Because they need more tools,"
+  },
+  {
+   "e": 8938.64,
+   "p": "young",
+   "s": 8937.98,
+   "text": "and"
+  },
+  {
+   "e": 8940.74,
+   "p": "blumenthal",
+   "s": 8938.64,
+   "text": "some of the proposals that have been mentioned here"
+  },
+  {
+   "e": 8941.46,
+   "p": "hickenlooper",
+   "s": 8941.18,
+   "text": "would"
+  },
+  {
+   "e": 8957.74,
+   "p": "blumenthal",
+   "s": 8941.46,
+   "text": "give parents more tools to protect their children. them right now a lot of parents tell me they feel powerless they need more information they're way behind their kids and their adeptness online"
+  },
+  {
+   "e": 8961.02,
+   "p": "unknown",
+   "s": 8957.74,
+   "text": "and"
+  },
+  {
+   "e": 8979.98,
+   "p": "blumenthal",
+   "s": 8961.02,
+   "text": "they feel that they need to be empowered in some way to protect their kids in the real world right now in real time so i offer you that open-ended opportunity to talk to us a little bit about your thoughts very"
+  },
+  {
+   "e": 9043.24,
+   "p": "haugen",
+   "s": 8979.98,
+   "text": "rarely do you have one of these generational shifts where the the generation that leads like parents who who who guide their children have such um a different set of experiences that they don't have the context to support their children in a safe way There is an active need for schools or maybe the National Institutes of Health to make established information where if parents want to learn on how they can support their kids, it should be easy for them to know what is constructive and not constructive. Because Facebook's own research says kids today feel like they are struggling alone with all these issues because their parents can't guide them. and one of the things I'm saddest when I look on Twitter is when people blame the parents for these problems with Facebook they say just take your kids phone away and the reality is those issues are a lot more complicated than that and so we need to support parents because right now if Facebook won't protect the kids we at least need to help the parents to protect the kids if"
+  },
+  {
+   "e": 9094.1,
+   "p": "blumenthal",
+   "s": 9043.24,
+   "text": "they parents are are anguished about this issue. Parents are hardly uncaring. They need the tools. They need to be empowered. And I think that the major encouragement for reforms is going to come from those parents. And you have pointed out, I think in general, but I'd like you to just confirm for me, me, this research and the documents containing that research is not only findings and conclusions, it's also a recommendation for changes. What I hear you saying is that again and again and again, these recommendations were just rejected or disregarded, correct?"
+  },
+  {
+   "e": 9113.82,
+   "p": "haugen",
+   "s": 9095.38,
+   "text": "There is a pattern of behavior that I saw at Facebook, of Facebook choosing to prioritize its profits over people and any time that Facebook faced even tiny hits to growth like 0.1% of sessions 1% of views that it shows its profits over safety and"
+  },
+  {
+   "e": 9119.34,
+   "p": "blumenthal",
+   "s": 9113.82,
+   "text": "you mentioned I think bonuses tied to downstream MSI's decor"
+  },
+  {
+   "e": 9120.7,
+   "p": "haugen",
+   "s": 9119.34,
+   "text": "MSI yeah could"
+  },
+  {
+   "e": 9121.78,
+   "p": "blumenthal",
+   "s": 9120.7,
+   "text": "you explain what you meant"
+  },
+  {
+   "e": 9182.02,
+   "p": "haugen",
+   "s": 9121.78,
+   "text": "so MSI is meaningful social interaction Facebook's internal governance is very much based around metrics so Facebook is incredibly flat to the point where they have the largest open floor plan office in the world it's a quarter of a mile long and one room right they believe in flat and instead of having internal governance they have metrics that people try to move in a world like that it doesn't matter that we now have multiple years of data saying msi may be encouraging bad content might be making spaces where people are are scared where they are shown information that puts them at risk it's so hard to dislodge a ruler like that that a yardstick that you end up in the situation where because no one is taking leadership like no one is intentionally designing these systems it's just many many people running in parallel all moving the metric that these problems get amplified and amplified and amplified and no one steps in to bring the solutions and"
+  },
+  {
+   "e": 9208.8,
+   "p": "blumenthal",
+   "s": 9182.02,
+   "text": "I just want to finish and then i think we've been joined by senator young um and then we'll go to senator blackburn and senator klobuchar um you know i spent a number of years as an attorney general helping to lead litigation against big tobacco and i came to hear from a lot of smokers"
+  },
+  {
+   "e": 9209.44,
+   "p": "unknown",
+   "s": 9208.8,
+   "text": "how"
+  },
+  {
+   "e": 9267.06,
+   "p": "blumenthal",
+   "s": 9209.44,
+   "text": "grateful they were ironically and unexpectedly that someone was fighting big tobacco because they felt they had been victimized as children they started smoking when they were seven eight twelve years old because big tobacco was hooking them and as we developed the research very methodically and purposefully addicting them at that early age when they believed that they would make themselves more popular, that they would be cool and hip if they began smoking, and then nicotine hooked them. Now, physiologically, nicotine has addictive properties. these what is it about facebook's tactics of hooking young people that makes it similar to what big tobacco has done"
+  },
+  {
+   "e": 9320.96,
+   "p": "haugen",
+   "s": 9267.06,
+   "text": "facebook's own research about instagram contains quotes from kids saying i feel bad when i use instagram but i also feel like i can't stop right i i know that the more time i spend on this the worse i feel but like i just can't like that they want the next click they want the next like they the the dopamine you know the little hits all the time and i i feel a lot of pain for those kids right like they they say they fear being ostracized if they step away from the platform so imagine you're in the situation in this relationship where every time you open the app it makes you feel worse but you also fear isolation if you don't um i think there's a huge opportunity here to make social media that makes kids feel good not feel bad and that we have an obligation to our youth to make sure that they're safe online thank"
+  },
+  {
+   "e": 9322.3,
+   "p": "blumenthal",
+   "s": 9320.96,
+   "text": "you senator young"
+  },
+  {
+   "e": 9328.16,
+   "p": "unknown",
+   "s": 9322.3,
+   "text": "jen"
+  },
+  {
+   "e": 9388.24,
+   "p": "young",
+   "s": 9328.16,
+   "text": "thank you for your compelling testimony in that testimony you discuss how facebook Facebook generates self-harm and self-hate, especially among vulnerable groups like teenage girls. I happen to be a father of four kids, three daughters, two of whom are teenagers. And as you just alluded to, most adults, myself included, have never been a teenager during the age of Facebook, Instagram, and these other social media platforms. And therefore, I think it can be really hard for many of us to fully appreciate the impact that certain posts may have, including, I would add, on a teen's mental health. So can you discuss the short and long-term consequences of body image issues on these platforms, please?"
+  },
+  {
+   "e": 9441.56,
+   "p": "haugen",
+   "s": 9392.46,
+   "text": "the patterns that children establish in their teenage years live with them for the rest of their lives the way they conceptualize who they are how they conceptualize how they interact with other people are patterns and habits they will take with them as they become adults as they themselves raise children I'm very scared about the upcoming generation because when you and I I interact in person and I say something mean to you and I see you wins or I see you cry that makes me less likely to do it the next time right that's a feedback cycle online kids don't get those cues and they learn to be incredibly cruel to each other and they normalize it and I'm scared of what will their lives look like where they grow up with the idea that it's okay to be treated badly by by people who allegedly care about them. That's a scary future."
+  },
+  {
+   "e": 9468.0,
+   "p": "young",
+   "s": 9443.78,
+   "text": "Very scary future. And I see some evidence of that as to so many parents on a regular basis. Are there other specific issues of significant consequence that the general public may not be fully aware of that are impacting vulnerable groups So you just like to elevate during the testimony"
+  },
+  {
+   "e": 9546.2,
+   "p": "haugen",
+   "s": 9468.86,
+   "text": "One of the things that's hard For people who don't look at the data of social networks every day It can be hard to conceptualize the distribution patterns of harms or just of usage That there are these things called power laws It means that a small number of users are extremely intensely engaged on any given topic and most people are just lightly engaged When you look at things like misinformation, Facebook knows that the people who are exposed to the most misinformation are people who are recently widowed, divorced, moved to a new city, are isolated in some other way. when I worked on civic misinformation we discussed the idea of the misinformation burden like the idea that when people are exposed to ideas that are not true over and over again it erodes their ability to to connect with the community at large because they no longer adhere to facts that are consensus reality the fact that Facebook knows that it's most vulnerable users people who recently recently widowed like that they're isolated that that the systems that are meant to keep them safe like demoting misinformation stop working when people look at 2 000 posts a day right and I just it breaks my heart the idea that that these rabbit holes would suck people down and then make it hard to connect with others"
+  },
+  {
+   "e": 9549.76,
+   "p": "unknown",
+   "s": 9546.2,
+   "text": "so"
+  },
+  {
+   "e": 9582.82,
+   "p": "young",
+   "s": 9549.76,
+   "text": "Miss Miss how Jen I desperately want to uh which is the American impulse. I want to solve this problem. And I do. I very much believe that Congress not only has a role, but has a responsibility to figure this out. I don't pretend to have all the answers. I would value your opinion, though, as to whether you believe that breaking up Facebook would solve any of the problems that you've discussed today. You think it would?"
+  },
+  {
+   "e": 9660.82,
+   "p": "haugen",
+   "s": 9583.54,
+   "text": "So as an algorithmic specialist, so this is someone who designs algorithmic experiences I'm actually against the breaking up of Facebook because even looking inside of just Facebook itself So not even Facebook and Instagram you see the problems of engagement based ranking repeat themselves so the problems here are about the design of algorithms of AI and the idea that AI is not intelligent and If you break up Instagram and Facebook from each other, it's likely so I used to work on Pinterest and a thing that we faced from a business model perspective was that advertisers didn't want to learn multiple advertising platforms that they wanted to learn they got one platform for Instagram and Facebook and whatever and learning a second one for Pinterest Pinterest made radically fewer dollars per user and what I'm scared of is right now Facebook is the internet for lots of the world if you go to Africa the internet is Facebook if you split Facebook and Instagram apart it's likely that most advertising dollars will go to instagram and facebook will continue to be this frankenstein that is altering like that is endangering lives around the world only now there won't be money to fund it and so i think oversight and regular oversight and um finding collaborative solutions with congress is going to be key because these systems are going to continue to exist and be dangerous even if broken up"
+  },
+  {
+   "e": 9663.7,
+   "p": "unknown",
+   "s": 9660.82,
+   "text": "thank"
+  },
+  {
+   "e": 9667.12,
+   "p": "blumenthal",
+   "s": 9663.7,
+   "text": "you thanks senator young senator blackburn"
+  },
+  {
+   "e": 9737.62,
+   "p": "blackburn",
+   "s": 9668.28,
+   "text": "Thank you, Mr. Chairman. I have a text that was just put up by Facebook's spokesperson, Andy Stone. It says, just pointing out the fact that Frances Hogan did not work on child safety or Instagram or research these issues and has no direct knowledge of the topic from her work at Facebook. So, I will simply say this to Mr. Stone, if Facebook wants to discuss their targeting of children, if they want to discuss their practices of privacy invasion or violations of the Children Online Privacy Act, I am extending to you an invitation to step forward, be sworn and testify before this committee. We would be pleased to hear from you and welcome your testimony. One quick question for you. What's the biggest threat to Facebook's existence? Is it"
+  },
+  {
+   "e": 9737.98,
+   "p": "cantwell",
+   "s": 9737.62,
+   "text": "greed?"
+  },
+  {
+   "e": 9752.4,
+   "p": "blackburn",
+   "s": 9738.2,
+   "text": "Is it regulators? Is it becoming extinct or obsolete for teenage users? what is the biggest threat to their existence I"
+  },
+  {
+   "e": 9794.04,
+   "p": "haugen",
+   "s": 9752.4,
+   "text": "think the fact that Facebook is driven so much by metrics and that these lead to a very heavy emphasis on short-termism that every little individual decision may seem like it helps with growth but if it makes it more and more toxic platform that people don't actually enjoy like when they passed meaningful social interact meaningful social interactions back in 2018 Facebook's own research said that user said it made it less meaningful right I think this aggregated set of short-term decisions endangers Facebook's future but sometimes we need to pull it away from business as usual help it write new rules if we want it to be successful in the future so"
+  },
+  {
+   "e": 9798.02,
+   "p": "blackburn",
+   "s": 9794.04,
+   "text": "they can't see the forest for the yes yes very well thank you"
+  },
+  {
+   "e": 9798.76,
+   "p": "haugen",
+   "s": 9798.02,
+   "text": "and"
+  },
+  {
+   "e": 9803.68,
+   "p": "blackburn",
+   "s": 9798.76,
+   "text": "I know senator Klobuchar is waiting so I'll yield my time back and I thank you."
+  },
+  {
+   "e": 9804.94,
+   "p": "blumenthal",
+   "s": 9803.78,
+   "text": "Thanks Senator Blackmon."
+  },
+  {
+   "e": 9849.02,
+   "p": "klobuchar",
+   "s": 9805.74,
+   "text": "Thank you very much and thank you to both of you for your leadership and all three of us are on the Judiciary Committee so we're also working on a host of other in issues including the App Store issues which is unrelated to Facebook actually including issues relating to dominant platforms when they promote their own content or engage in exclusionary conduct which i know is not our topic today i see the thumbs up from you miss hoggan which i appreciate and i think this idea of establishing some rules of the road for these tech platforms goes beyond the kid protection that we so dearly need to do and i just want to make sure you agree with me on that"
+  },
+  {
+   "e": 9862.6,
+   "p": "haugen",
+   "s": 9849.02,
+   "text": "totally i was shocked when i saw the new york times story a couple weeks ago about facebook using its own platform to promote positive news about itself I was like, wow. I knew you shaped our reality. I wasn't aware it was that much. And"
+  },
+  {
+   "e": 9896.58,
+   "p": "klobuchar",
+   "s": 9862.6,
+   "text": "that's a lot of the work that we're doing over there. So I want to get to something Senator Young was talking about, misinformation. And Senator Lujan and I have put together an exception, actually, to the 230 immunity when it comes to vaccine misinformation in the middle of a public health crisis. Last week, YouTube announced it was swiftly banning all anti-vaccine misinformation. information and I've long called on Facebook to take similar steps. They've taken some steps but do you think they can remove this content and do that they put sufficient"
+  },
+  {
+   "e": 9902.08,
+   "p": "unknown",
+   "s": 9900.52,
+   "text": "gotten the vaccines it's because"
+  },
+  {
+   "e": 9925.18,
+   "p": "klobuchar",
+   "s": 9904.42,
+   "text": "you know the guy I walked into a cafe and said his mother-in-law wouldn't get a vaccine because she thought a microchip would be planted in her arm. Could you which is false I'm just saying that for the record here um could in case it gets put on social media could you uh talk about are there are there enough resources to stop this from happening um"
+  },
+  {
+   "e": 9938.92,
+   "p": "haugen",
+   "s": 9925.18,
+   "text": "i do not believe facebook as currently structured has the capability to stop vaccine misinformation because they're overly reliant on artificial intelligence systems that they themselves say will likely never get more than 10 to 20 percent of content there"
+  },
+  {
+   "e": 9961.46,
+   "p": "klobuchar",
+   "s": 9938.92,
+   "text": "you go and yet it's a company me that what the cap over a trillion dollars from the world's biggest companies that we've ever known and that's what really bothers me here Senator Lujan and I also have pointed out the issue with content moderators does Facebook have enough content moderations for content in Spanish and other languages besides English"
+  },
+  {
+   "e": 9986.24,
+   "p": "haugen",
+   "s": 9961.46,
+   "text": "one of the things that was disclosed we have we have documentation that shows how much operational investment there was in by different languages, and it showed a consistent pattern of underinvestment in languages that are not English. I am deeply concerned about Facebook's ability to operate in a safe way in languages beyond maybe the top 20 in the world."
+  },
+  {
+   "e": 10026.14,
+   "p": "klobuchar",
+   "s": 9986.46,
+   "text": "Okay, thank you. We go back to eating disorders. Today you've said that you have documents indicating Facebook is doing studies on kids under 13, even though technically no kids kids under 13 are permitted on the platform. The potential for eating disorder content to be shown to these children raises serious concerns. Senator Blumenthal's been working on this. I've long been focused on this eating disorder issue, given the mortality rates. Are you aware of studies Facebook has conducted about whether kids under 13, under 13, on the platform are nudged towards content related to eating disorders or unhealthy diet practices? CNN also did investigation on this front. I"
+  },
+  {
+   "e": 10060.66,
+   "p": "haugen",
+   "s": 10026.14,
+   "text": "have not seen specific studies regarding eating disorders in under the age of 13, but I have seen research that indicates that they are aware that teenagers coach tweens who are on the platform to not reveal too much, to not post too often, and that they have categorized that as a myth that you can't be authentic on the platform. And that the marketing team should talk should try to advertise to teenagers to stop coaching tweens that way So we I believe we've shared that document Congress exactly."
+  },
+  {
+   "e": 10095.84,
+   "p": "klobuchar",
+   "s": 10060.8,
+   "text": "Well, thank you. And we'll be looking more speaking of the research issue Facebook has tried to downplay the internal research that was done saying it was under a love reliable It seems to me that they're trying to mislead us there The research was extensive surveying hundreds of thousands of people traveling around the world to interview users in your view are the Internal researchers at Facebook who examine how users are affected by the platform Is their work thorough are they experience is it fair for Facebook to throw them under the bus"
+  },
+  {
+   "e": 10122.3,
+   "p": "haugen",
+   "s": 10096.46,
+   "text": "Facebook has one of the top-ranked research programs in the tech industry like they've invested more in it than and I then I believe any any other social media platform. Some of the biggest heroes inside the company are the researchers, because they are boldly asking real questions and being willing to say awkward truths. The fact that Facebook is throwing them under the bus, I think, is unacceptable. And I just want researchers to know that I stand with them and that I see them."
+  },
+  {
+   "e": 10134.46,
+   "p": "klobuchar",
+   "s": 10122.52,
+   "text": "Or maybe we should say, as the name of one book, The Ugly Truth. What about Facebook blocking researchers at NYU from accessing the platform? Does that concern you? these are outside researchers I"
+  },
+  {
+   "e": 10177.76,
+   "p": "haugen",
+   "s": 10134.46,
+   "text": "am deeply concerned so for context for those who are not familiar with this research there are researchers at NYU who because Facebook does not publish enough data on political advertisements or how they are distributed these are advertisements that influence our democracy and how it operates they created a plug-in that allowed people to opt-in to volunteer to help collect this data collectively and Facebook lashed out at them and even banned some of their individual accounts the fact that Facebook is so scared of even basic transparency that it goes out of its way to block researchers who are asking awkward questions shows you the need for congressional oversight and why we need to do federal research and federal regulations on this very"
+  },
+  {
+   "e": 10179.62,
+   "p": "klobuchar",
+   "s": 10177.76,
+   "text": "good thank you thank you for your work"
+  },
+  {
+   "e": 10183.64,
+   "p": "blumenthal",
+   "s": 10179.62,
+   "text": "thanks senator Klobuchar senator Markey"
+  },
+  {
+   "e": 10186.62,
+   "p": "unknown",
+   "s": 10183.64,
+   "text": "thank"
+  },
+  {
+   "e": 10322.7,
+   "p": "markey",
+   "s": 10186.62,
+   "text": "you thank you mr. chairman thank you for your incredible leadership on this issue. As early as 2012, Facebook has wanted to allow children under the age of 12 to use its platform. At that time in 2012, I wrote a letter to Facebook asking questions about what data it planned to collect and whether the company intended to serve targeted ads at children. Now Ms. Hogan, you've made it abundantly clear why Facebook wants to bring more children onto the platform. It's to hook them early, just like cigarettes, so that they become lifelong users, so Facebook's profits increase. Yet we should also ask why in the last nine years has the company not launched Facebook for Kids or Instagram for Kids? After all, from the testimony here today, Facebook appears to to act without regard to any moral code or any conscience, or instead puts profit above people, profit above all else. The reason why Facebook hasn't officially permitted kids 12 and under to use its platform is because the Child Online Privacy Protection Act of 1998 that I'm the author of exists, because there is a privacy law on the books which I authored that gives the Federal Trade Commission regulatory power to stop websites and social media companies from invading the privacy of our children 12 and under. That's why we need to expand the Child Online Privacy Protection Act. That's why we need to pass the Kids Act that Senator Blumenthal and I have introduced and why we need an Algorithmic Justice Act to pass because the absence of regulation leads to homing teen stoking division damaging our democracy that's what you've told us today so miss Hogan I want you to come back to the protections that you are calling on us to enact this isn't complicated we're gonna be told online all day with these paid"
+  },
+  {
+   "e": 10323.86,
+   "p": "unknown",
+   "s": 10322.7,
+   "text": "the"
+  },
+  {
+   "e": 10366.74,
+   "p": "markey",
+   "s": 10323.86,
+   "text": "Facebook people Oh Congress can't act. They're not experts. It's too complicated for Congress. Just get out of the way. You're not experts. Well, this isn't complicated. Facebook and its big tech lobbyists are blocking my bills to protect kids because it would cost them money. That's how complicated it is. So let's start with the Kids Act that Senator Blumenthal and I that would ban influencer Influencer marketing to kids today's popular Influencers pedal products while they flaunt their lavish lifestyles to young users Can you explain how allowing influencer marketing to teens and children makes Facebook more money?"
+  },
+  {
+   "e": 10413.96,
+   "p": "haugen",
+   "s": 10371.34,
+   "text": "The business model that provides mostly a great deal of the content on Instagram is one where where people produce content for free. They put it on Instagram for free, no one's charged for it, but many of those content creators have sponsorships from brands or from other affiliate programs. Facebook needs those content creators to continue to make content so that we will view content and in the process view more ads. Facebook provides tools to support influencers influencers who do influencer marketing, because it gives them the supply of content that allows them to keep people on the platform, viewing more ads, making more money for them."
+  },
+  {
+   "e": 10506.9,
+   "p": "markey",
+   "s": 10414.2,
+   "text": "Yeah. So I am actually the author of the 1990 Children's Television Act. What does that do? Well, it says to all the television networks in America, stop preying upon children. Stop using all of your power in order to try to get young children in our country hooked on the products that are going to be sold. We had to pass a law that banned television stations from doing this. That's why I knew that after my law passed in 1996 to break up the monopolies of the telecommunications industry and allow in the Googles and the Facebooks and all the other companies, you name it, that we would need a child privacy protection there because everyone everyone would just move over to that new venue. It was pretty obvious, and of course, the industry said, no way we're going to have privacy laws for adults, and they blocked me from putting that on the books in 1996. But at least for children, I got up to age 12. That's all I could get out of the industry. But we also know that as time has moved on, they've become even more sophisticated so so that the Kids Act is necessary to stop children and teen apps from being features such as likes and follower counts that quantify popularity. Ms. Hogan, can you explain how allowing these features that create an online popularity contest makes Facebook more money?"
+  },
+  {
+   "e": 10590.42,
+   "p": "haugen",
+   "s": 10511.02,
+   "text": "Just to make sure, so I am only familiar with issues regarding teens from the research I have read of Facebook's so I want to put that caveat in there the research I have seen with regard to quantifiable popularity is that as long as comments are allowed so this is not a quantitative thing which is just comments as long as long as comments are still on posts on Instagram take just taking likes off Instagram doesn't fix the social comparison problem that you know teenage girls are smart they see that Sally is prettier than them her pictures are really good she gets tons of comments they don't get very many comments right and so I do think we need larger interventions than just removing quantitative measures Facebook has a product that is very attractive the reason why they have the study of problematic use is because it is kind of addictive and those kinds of things like having lots of little feedback loops keeps kids engaged and like I mentioned earlier part of why Facebook switched over to meaningful social interactions was it found that if you got more likes more comments more reshares you produced more content and so having those systems of little rewards makes people produce more content which means we view more content and we view more ads which makes them more money okay"
+  },
+  {
+   "e": 10608.7,
+   "p": "markey",
+   "s": 10590.42,
+   "text": "and the kids act that Senator Blumenthal and I are advocating for also prohibits amplification of dangerous and violent content to children and teens can you explain how algorithms pushing that dangerous content makes Facebook more money and"
+  },
+  {
+   "e": 10632.92,
+   "p": "haugen",
+   "s": 10608.7,
+   "text": "I don't think Facebook ever set out to intentionally promote divisive extreme polarizing content I do think though that they are aware of the side effects of the choices they have made around amplification and they know that algorithmic based ranking so So engagement-based ranking keeps you on their sites longer, you have longer sessions, you show up more often, and that makes them more money."
+  },
+  {
+   "e": 10642.02,
+   "p": "markey",
+   "s": 10633.32,
+   "text": "So do you believe we have to ban all features that quantify popularity as a starting point in legislation?"
+  },
+  {
+   "e": 10658.78,
+   "p": "haugen",
+   "s": 10644.36,
+   "text": "As I covered before, the internal research I've seen is that removing things like likes alone, if you don't remove things like comments, doesn't have a huge impact on social comparison. So I do believe we need to have a more integrated solution for these issues."
+  },
+  {
+   "e": 10662.06,
+   "p": "markey",
+   "s": 10658.92,
+   "text": "Should we ban targeted advertisements to children?"
+  },
+  {
+   "e": 10677.98,
+   "p": "haugen",
+   "s": 10662.34,
+   "text": "I strongly encourage banning targeted advertisements to children. And we need to have oversight in terms of, I think the algorithms will likely still learn the interests of kids and match ads to those kids, even if the advertiser can't articulate, I want to target on this interest. How"
+  },
+  {
+   "e": 10681.52,
+   "p": "markey",
+   "s": 10677.98,
+   "text": "much money does Facebook make from targeting children?"
+  },
+  {
+   "e": 10684.62,
+   "p": "haugen",
+   "s": 10681.54,
+   "text": "I don't know what fraction of their revenue comes from children. okay"
+  },
+  {
+   "e": 10687.98,
+   "p": "markey",
+   "s": 10684.62,
+   "text": "so ultimately children are not commodities no"
+  },
+  {
+   "e": 10688.66,
+   "p": "haugen",
+   "s": 10687.98,
+   "text": "they've"
+  },
+  {
+   "e": 10713.3,
+   "p": "markey",
+   "s": 10688.66,
+   "text": "always been given historically special protections that's what the children's television act of 1990 is all about they've always been given this special safety zone so that children can grow up without being preyed upon by marketers when i was a boy and the salesman would knock on the front door my mother would just say say, tell them I'm not home."
+  },
+  {
+   "e": 10714.16,
+   "p": "hickenlooper",
+   "s": 10713.7,
+   "text": "That"
+  },
+  {
+   "e": 10737.98,
+   "p": "markey",
+   "s": 10714.16,
+   "text": "man is not getting into our living room. Well, I would say to my mother, but you are home, not to him, she would say. Well, we need to give parents the ability just to say, no one's home for you and your company and your attempts to prey upon children to get into our living room. That's our moment in history. We have to make sure that we respond to the"
+  },
+  {
+   "e": 10738.36,
+   "p": "blumenthal",
+   "s": 10737.98,
+   "text": "challenge."
+  },
+  {
+   "e": 10739.08,
+   "p": "markey",
+   "s": 10738.62,
+   "text": "Thank"
+  },
+  {
+   "e": 10819.88,
+   "p": "blumenthal",
+   "s": 10739.08,
+   "text": "you, Mr. Chairman. Thank you, Senator Markey. And my thanks to Senator Markey for his leadership over many years on protecting children. As you've heard, he was a champion in the House of Representatives for coming here well before I was in the United States Senate. but around the time I was elected Attorney General I've been very pleased and honored to work with him on legislation now going forward and I joined him in thanking you I have just a few concluding questions and I seem to be the last one left standing here so the good news is I don't think we'll have others but as you may know you do know my office created an Instagram user identified as a 13-year-old girl she followed a few easily identifiable accounts on weight loss dieting eating disorders and she was deluged literally within a day of content pushed to her by algorithms that in effect promoted self-injury and eating disorders are you surprised by that fact I'm"
+  },
+  {
+   "e": 10845.66,
+   "p": "haugen",
+   "s": 10819.88,
+   "text": "not surprised by that fact Facebook has internal research where they have done even more gentle versions of that experiment where they have started from things like interest in healthy recipes so not even extreme dieting and because of the nature of engagement-based ranking and amplification of interests that That imaginary user was pushed, or that real account was pushed towards extreme dieting and pro-anorexia content very rapidly."
+  },
+  {
+   "e": 10847.82,
+   "p": "blumenthal",
+   "s": 10846.18,
+   "text": "And that's the algorithm."
+  },
+  {
+   "e": 10848.72,
+   "p": "haugen",
+   "s": 10848.08,
+   "text": "That's the algorithm."
+  },
+  {
+   "e": 10851.34,
+   "p": "blumenthal",
+   "s": 10849.64,
+   "text": "That algorithm could be changed."
+  },
+  {
+   "e": 10881.5,
+   "p": "haugen",
+   "s": 10851.76,
+   "text": "The algorithm definitely could be changed. I have firsthand experience from having worked at Pinterest. Pinterest used to be an application that was heavily based just on you follow certain people's pins, and those are put into your feed. and over time it grew to be much much more heavily based on recommendations that the algorithm would figure out what are you interested in you can have wonderful experiences that are based on human interactions so these are human scale technologies not computers choosing what we focus on"
+  },
+  {
+   "e": 10903.42,
+   "p": "blumenthal",
+   "s": 10883.0,
+   "text": "so the average parent listening here worried about their daughter or son being deluged with these kinds of content would want that kind of algorithm changed I would think and would welcome the oversight that you're recommending I"
+  },
+  {
+   "e": 10910.42,
+   "p": "haugen",
+   "s": 10903.42,
+   "text": "believe parents deserve more options and more choices and today they don't know even what they could be asking for I"
+  },
+  {
+   "e": 10966.68,
+   "p": "blumenthal",
+   "s": 10910.42,
+   "text": "just received by text literally about 15 minutes ago a message from someone in Connecticut and I'm gonna read it to you it's from a dad I'm in tears right now watching your interaction with Francis Haugen my 15 year old daughter loved her body at 14 was on Instagram constantly and maybe posting too much suddenly she started hating her body her body dysmorphia now anorexia and was in deep deep trouble before we found treatment i fear she'll never be the same i'm brokenhearted i think people tend to lose sight of the real world impact here"
+  },
+  {
+   "e": 10968.8,
+   "p": "haugen",
+   "s": 10966.68,
+   "text": "and"
+  },
+  {
+   "e": 10991.8,
+   "p": "blumenthal",
+   "s": 10968.8,
+   "text": "um i think that's the the reason that you're here I just like to invite you if you have any words to those other employees at big tech the workers who may be troubled by the misconduct or unethical conduct that they see what you would tell them"
+  },
+  {
+   "e": 10995.1,
+   "p": "unknown",
+   "s": 10991.8,
+   "text": "we"
+  },
+  {
+   "e": 11068.14,
+   "p": "haugen",
+   "s": 10995.1,
+   "text": "live in a pattern that we have seen throughout time with regard to technologies is the humans are very crafty people like we find interesting solutions we often get out over our skis right we we develop things that are of a larger scale than we know really know how to handle and what we have done in the past is when we see this happen we take a step back and we find institutions and we find frameworks for doing these things in a safe way we live in a moment where whistleblowers are very important because these technological systems are walled off they are very complicated they're things that you need to be a specialist to really understand the consequences of and the fact that we've been having the exact same kinds of false choice discussions about what to do about facebook you know is it about privacy or oversight is it about censorship or safety like the fact that we're being asked these false choices it's just an illustration of what happens when the real solutions are hidden inside of companies we need more tech employees to come forward through legitimate channels like the sec or congress to make sure that the public has the information they need in order to have technologies be human-centric not not not computer-centric"
+  },
+  {
+   "e": 11087.32,
+   "p": "blumenthal",
+   "s": 11069.2,
+   "text": "thank you on that note we'll conclude thank you for an extraordinary testimony testimony. I think that anybody watching would be impressed and much better informed. And you've done America real public service, I think."
+  },
+  {
+   "e": 11087.62,
+   "p": "haugen",
+   "s": 11087.32,
+   "text": "Oh, thank you."
+  },
+  {
+   "e": 11100.54,
+   "p": "blumenthal",
+   "s": 11088.46,
+   "text": "The record will remain open for a week. I'm sorry, for two weeks. Any senators who want to submit questions for the record should do so by October 19th. This hearing is adjourned."
+  },
+  {
+   "e": 11101.34,
+   "p": "haugen",
+   "s": 11100.72,
+   "text": "Thank you."
+  },
+  {
+   "e": 11117.94,
+   "p": "unknown",
+   "s": 11115.14,
+   "text": "Thank you."
+  }
+ ],
+ "unknown": {
+  "interrupted": 0,
+  "interruptions_made": 0,
+  "round_interrupted_by_witness": 0,
+  "round_interruptions_of_witness": 0,
+  "round_seconds_own": 0.0,
+  "round_seconds_witness": 0.0,
+  "rounds": 0,
+  "seconds": 7.831,
+  "words": 28
+ }
+}

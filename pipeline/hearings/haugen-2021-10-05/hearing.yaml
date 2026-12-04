@@ -100,7 +100,31 @@ people:
     party: R
     state: IN
     role: member
-speakers: {}
+exclude:
+- - 5326
+  - 6734
+questioning_start: 673
+site_notes:
+- "The source video starts during Senator Blackburn's opening statement, so the chair's opening statement is not included."
+speakers:
+  SPEAKER_00: klobuchar
+  SPEAKER_01: wicker
+  SPEAKER_02: sullivan
+  SPEAKER_03: hickenlooper
+  SPEAKER_04: markey
+  SPEAKER_05: cruz
+  SPEAKER_06: young
+  SPEAKER_07: scott_fl
+  SPEAKER_08: thune
+  SPEAKER_09: moran
+  SPEAKER_10: lee
+  SPEAKER_12: cantwell
+  SPEAKER_13: lummis
+  SPEAKER_14: blackburn
+  SPEAKER_15: haugen
+  SPEAKER_16: blumenthal
+  SPEAKER_17: schatz
+  SPEAKER_18: lujan
 official_labels:
   Ms. Haugen: haugen
   Senator Blumenthal: blumenthal

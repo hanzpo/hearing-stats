@@ -129,6 +129,8 @@ people:
     role: member
     party: R
     state: PA
+site_notes:
+- "The voice that starts at 35:20 is matched to Senator Crapo from the chair's call just before it. This has not been checked against the video."
 speakers:
   SPEAKER_00: moreno
   SPEAKER_01: kim

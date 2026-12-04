@@ -1,0 +1,2410 @@
+{
+ "committee": "Senate Select Committee on Intelligence",
+ "date": "2018-09-05",
+ "duration": 9483.73,
+ "exclude": [
+  [
+   4640,
+   5225
+  ]
+ ],
+ "interruptions": [
+  {
+   "by": "warner",
+   "cut_at": 2285.969,
+   "of": "burr",
+   "overlap": 0.489,
+   "t": 2285.48
+  },
+  {
+   "by": "warner",
+   "cut_at": 2357.924,
+   "of": "dorsey",
+   "overlap": 0.472,
+   "t": 2357.452
+  },
+  {
+   "by": "warner",
+   "cut_at": 2647.685,
+   "of": "sandberg",
+   "overlap": 0.557,
+   "t": 2647.128
+  },
+  {
+   "by": "rubio",
+   "cut_at": 3728.14,
+   "of": "wyden",
+   "overlap": 1.113,
+   "t": 3727.027
+  },
+  {
+   "by": "harris",
+   "cut_at": 5899.902,
+   "of": "sandberg",
+   "overlap": 0.928,
+   "t": 5898.974
+  },
+  {
+   "by": "sandberg",
+   "cut_at": 5949.886,
+   "of": "harris",
+   "overlap": 2.093,
+   "t": 5947.793
+  },
+  {
+   "by": "harris",
+   "cut_at": 6073.31,
+   "of": "sandberg",
+   "overlap": 1.333,
+   "t": 6071.977
+  },
+  {
+   "by": "harris",
+   "cut_at": 6102.908,
+   "of": "sandberg",
+   "overlap": 0.59,
+   "t": 6102.318
+  },
+  {
+   "by": "blunt",
+   "cut_at": 6372.841,
+   "of": "dorsey",
+   "overlap": 0.304,
+   "t": 6372.537
+  },
+  {
+   "by": "sandberg",
+   "cut_at": 8079.595,
+   "of": "dorsey",
+   "overlap": 1.248,
+   "t": 8078.347
+  },
+  {
+   "by": "cotton",
+   "cut_at": 8276.257,
+   "of": "dorsey",
+   "overlap": 0.76,
+   "t": 8275.497
+  },
+  {
+   "by": "reed",
+   "cut_at": 8642.157,
+   "of": "dorsey",
+   "overlap": 0.793,
+   "t": 8641.364
+  },
+  {
+   "by": "sandberg",
+   "cut_at": 8882.609,
+   "of": "reed",
+   "overlap": 0.472,
+   "t": 8882.137
+  }
+ ],
+ "manifest": {
+  "audio": {
+   "audio.wav": "34a8d62ce30636f291bc4a83e36f5f2195821760725e1817059b2a7f03a3cce1"
+  },
+  "diarize": {
+   "diarization.json": "04ce19f130c7d1ebb98e19d1051567c90805eca8b4cd5db6e3cfc96b851bf671"
+  },
+  "stats": {
+   "stats.json": "7d68431dca75970fe929414bcf16a035ca3d7a60bc602e76c159de10696cff1e"
+  },
+  "transcribe": {
+   "words.json": "b4050103f425e203253b4485512dbf12e7ed4ed662b3d53eb7bd00c6cabcbeb5"
+  }
+ },
+ "offset": 0,
+ "people": {
+  "blunt": {
+   "interrupted": 0,
+   "interruptions_made": 1,
+   "name": "Roy Blunt",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 1,
+   "round_seconds_own": 207.616,
+   "round_seconds_witness": 299.011,
+   "rounds": 1,
+   "seconds": 207.785,
+   "state": "MO",
+   "words": 584
+  },
+  "burr": {
+   "interrupted": 1,
+   "interruptions_made": 0,
+   "name": "Richard Burr",
+   "party": "R",
+   "role": "chair",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 122.632,
+   "round_seconds_witness": 295.921,
+   "rounds": 1,
+   "seconds": 816.26,
+   "state": "NC",
+   "words": 2309
+  },
+  "collins": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "Susan Collins",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 285.696,
+   "round_seconds_witness": 137.581,
+   "rounds": 1,
+   "seconds": 285.932,
+   "state": "ME",
+   "words": 544
+  },
+  "cotton": {
+   "interrupted": 0,
+   "interruptions_made": 1,
+   "name": "Tom Cotton",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 1,
+   "round_seconds_own": 256.08,
+   "round_seconds_witness": 134.157,
+   "rounds": 1,
+   "seconds": 256.738,
+   "state": "AR",
+   "words": 751
+  },
+  "dorsey": {
+   "interrupted": 5,
+   "interruptions_made": 0,
+   "name": "Jack Dorsey",
+   "role": "witness",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 0.0,
+   "round_seconds_witness": 0.0,
+   "rounds": 0,
+   "seconds": 1677.106,
+   "title": "CEO, Twitter",
+   "words": 4702
+  },
+  "harris": {
+   "interrupted": 1,
+   "interruptions_made": 3,
+   "name": "Kamala Harris",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 1,
+   "round_interruptions_of_witness": 3,
+   "round_seconds_own": 284.348,
+   "round_seconds_witness": 205.065,
+   "rounds": 1,
+   "seconds": 284.365,
+   "state": "CA",
+   "words": 734
+  },
+  "heinrich": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "Martin Heinrich",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 184.379,
+   "round_seconds_witness": 242.802,
+   "rounds": 1,
+   "seconds": 184.396,
+   "state": "NM",
+   "words": 473
+  },
+  "king": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "Angus King",
+   "party": "I",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 334.597,
+   "round_seconds_witness": 188.308,
+   "rounds": 1,
+   "seconds": 336.656,
+   "state": "ME",
+   "words": 953
+  },
+  "lankford": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "James Lankford",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 223.392,
+   "round_seconds_witness": 165.338,
+   "rounds": 1,
+   "seconds": 224.388,
+   "state": "OK",
+   "words": 823
+  },
+  "manchin": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "Joe Manchin",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 219.429,
+   "round_seconds_witness": 152.314,
+   "rounds": 1,
+   "seconds": 219.429,
+   "state": "WV",
+   "words": 697
+  },
+  "reed": {
+   "interrupted": 1,
+   "interruptions_made": 1,
+   "name": "Jack Reed",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 1,
+   "round_interruptions_of_witness": 1,
+   "round_seconds_own": 193.236,
+   "round_seconds_witness": 196.895,
+   "rounds": 1,
+   "seconds": 194.688,
+   "state": "RI",
+   "words": 551
+  },
+  "risch": {
+   "interrupted": 0,
+   "interruptions_made": 0,
+   "name": "Jim Risch",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 234.378,
+   "round_seconds_witness": 209.454,
+   "rounds": 1,
+   "seconds": 234.378,
+   "state": "ID",
+   "words": 622
+  },
+  "rubio": {
+   "interrupted": 0,
+   "interruptions_made": 1,
+   "name": "Marco Rubio",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 313.048,
+   "round_seconds_witness": 91.785,
+   "rounds": 1,
+   "seconds": 313.048,
+   "state": "FL",
+   "words": 1073
+  },
+  "sandberg": {
+   "interrupted": 4,
+   "interruptions_made": 3,
+   "name": "Sheryl Sandberg",
+   "role": "witness",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 0.0,
+   "round_seconds_witness": 0.0,
+   "rounds": 0,
+   "seconds": 1467.079,
+   "title": "COO, Facebook",
+   "words": 4868
+  },
+  "warner": {
+   "interrupted": 0,
+   "interruptions_made": 3,
+   "name": "Mark Warner",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 2,
+   "round_seconds_own": 263.802,
+   "round_seconds_witness": 157.799,
+   "rounds": 1,
+   "seconds": 839.896,
+   "state": "VA",
+   "words": 2667
+  },
+  "wyden": {
+   "interrupted": 1,
+   "interruptions_made": 0,
+   "name": "Ron Wyden",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 361.865,
+   "round_seconds_witness": 101.805,
+   "rounds": 1,
+   "seconds": 362.978,
+   "state": "OR",
+   "words": 856
+  }
+ },
+ "questioning_start": 1470.0,
+ "rounds": [
+  {
+   "e": 2285.48,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "burr",
+   "questioner_seconds": 122.632,
+   "s": 1788.207,
+   "seconds": {
+    "burr": 122.632,
+    "dorsey": 163.941,
+    "king": 0.877,
+    "lankford": 0.185,
+    "sandberg": 131.98
+   },
+   "witness_seconds": 295.921
+  },
+  {
+   "e": 2756.647,
+   "interruptions_by_questioner": 2,
+   "interruptions_of_questioner": 0,
+   "questioner": "warner",
+   "questioner_seconds": 263.802,
+   "s": 2285.48,
+   "seconds": {
+    "burr": 0.489,
+    "dorsey": 87.901,
+    "sandberg": 69.898,
+    "warner": 263.802
+   },
+   "witness_seconds": 157.799
+  },
+  {
+   "e": 3232.589,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "risch",
+   "questioner_seconds": 234.378,
+   "s": 2756.647,
+   "seconds": {
+    "collins": 0.236,
+    "dorsey": 98.044,
+    "king": 0.321,
+    "reed": 0.287,
+    "risch": 234.378,
+    "sandberg": 111.41,
+    "warner": 0.455
+   },
+   "witness_seconds": 209.454
+  },
+  {
+   "e": 3727.027,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "wyden",
+   "questioner_seconds": 361.865,
+   "s": 3232.589,
+   "seconds": {
+    "dorsey": 15.744,
+    "harris": 0.017,
+    "sandberg": 86.061,
+    "wyden": 361.865
+   },
+   "witness_seconds": 101.805
+  },
+  {
+   "e": 4165.473,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "rubio",
+   "questioner_seconds": 313.048,
+   "s": 3727.027,
+   "seconds": {
+    "dorsey": 72.529,
+    "reed": 0.591,
+    "rubio": 313.048,
+    "sandberg": 19.256,
+    "wyden": 1.113
+   },
+   "witness_seconds": 91.785
+  },
+  {
+   "e": 5231.703,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "heinrich",
+   "questioner_seconds": 184.379,
+   "s": 4176.593,
+   "seconds": {
+    "burr": 7.425,
+    "dorsey": 124.337,
+    "heinrich": 184.379,
+    "sandberg": 118.465
+   },
+   "witness_seconds": 242.802
+  },
+  {
+   "e": 5681.32,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "collins",
+   "questioner_seconds": 285.696,
+   "s": 5231.703,
+   "seconds": {
+    "burr": 0.625,
+    "collins": 285.696,
+    "dorsey": 111.476,
+    "sandberg": 26.105
+   },
+   "witness_seconds": 137.581
+  },
+  {
+   "e": 6185.883,
+   "interruptions_by_questioner": 3,
+   "interruptions_of_questioner": 1,
+   "questioner": "harris",
+   "questioner_seconds": 284.348,
+   "s": 5681.32,
+   "seconds": {
+    "harris": 284.348,
+    "sandberg": 205.065
+   },
+   "witness_seconds": 205.065
+  },
+  {
+   "e": 6732.194,
+   "interruptions_by_questioner": 1,
+   "interruptions_of_questioner": 0,
+   "questioner": "blunt",
+   "questioner_seconds": 207.616,
+   "s": 6185.883,
+   "seconds": {
+    "blunt": 207.616,
+    "dorsey": 206.955,
+    "reed": 0.051,
+    "sandberg": 92.056
+   },
+   "witness_seconds": 299.011
+  },
+  {
+   "e": 7281.948,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "king",
+   "questioner_seconds": 334.597,
+   "s": 6732.194,
+   "seconds": {
+    "blunt": 0.152,
+    "burr": 0.236,
+    "dorsey": 108.456,
+    "king": 334.597,
+    "lankford": 0.068,
+    "reed": 0.084,
+    "sandberg": 79.852
+   },
+   "witness_seconds": 188.308
+  },
+  {
+   "e": 7688.517,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "lankford",
+   "questioner_seconds": 223.392,
+   "s": 7281.948,
+   "seconds": {
+    "burr": 0.034,
+    "dorsey": 127.321,
+    "lankford": 223.392,
+    "sandberg": 38.017
+   },
+   "witness_seconds": 165.338
+  },
+  {
+   "e": 8102.461,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "manchin",
+   "questioner_seconds": 219.429,
+   "s": 7688.517,
+   "seconds": {
+    "blunt": 0.017,
+    "burr": 0.574,
+    "dorsey": 64.193,
+    "manchin": 219.429,
+    "reed": 0.439,
+    "sandberg": 88.121
+   },
+   "witness_seconds": 152.314
+  },
+  {
+   "e": 8540.283,
+   "interruptions_by_questioner": 1,
+   "interruptions_of_questioner": 0,
+   "questioner": "cotton",
+   "questioner_seconds": 256.08,
+   "s": 8102.461,
+   "seconds": {
+    "cotton": 256.08,
+    "dorsey": 113.788,
+    "lankford": 0.135,
+    "sandberg": 20.369
+   },
+   "witness_seconds": 134.157
+  },
+  {
+   "e": 8962.343,
+   "interruptions_by_questioner": 1,
+   "interruptions_of_questioner": 1,
+   "questioner": "reed",
+   "questioner_seconds": 193.236,
+   "s": 8540.283,
+   "seconds": {
+    "burr": 0.472,
+    "cotton": 0.658,
+    "dorsey": 148.785,
+    "lankford": 0.237,
+    "reed": 193.236,
+    "sandberg": 48.11
+   },
+   "witness_seconds": 196.895
+  }
+ ],
+ "rules": {
+  "interruption_min_hold_after": 1.0,
+  "interruption_min_lead": 0.5,
+  "interruption_min_overlap": 0.3,
+  "interruption_min_turn": 1.5,
+  "loop_max_phrase": 8,
+  "loop_min_repeats": 4,
+  "loop_min_repeats_single": 6,
+  "round_merge_gap": 2.0,
+  "round_min_turn": 10.0,
+  "round_min_witness": 10.0,
+  "turn_merge_gap": 0.5,
+  "word_snap": 1.0
+ },
+ "slug": "sandberg-dorsey-2018-09-05",
+ "source": {
+  "id": "Tov1AydRhvc",
+  "kind": "youtube",
+  "publisher": "CNBC Television"
+ },
+ "title": "Foreign Influence Operations' Use of Social Media Platforms (Company Witnesses)",
+ "turns": [
+  {
+   "e": 472.3,
+   "p": "burr",
+   "s": 0.0,
+   "text": "that he believed in, John McCain was without equal. This Senate, this deliberative body with its history and its traditions will survive the passing of John McCain, but there can be no denying that the place is a little smaller without him. We will continue to do the important work we do here with passion, resolve, and a sense of purpose born from moral conviction. John would want that. In fact, he would insist on it from each of us. My friends, if I can borrow the phrase, Arizona's loss is our loss, and our loss is America's loss. John McCain will be dearly missed, and as you can see, we have set his spot on the dais today. day. Jack Sherrill is the committee. We've learned more about social media over the last 18 months than I suspect most of us ever thought we would in a lifetime. We've learned about social media's boundless potential for good and its ability to enable thoughtful and engaged interactions on a global scale. But we've also learned about how vulnerable social media is to corruption and misuse. The very worst examples of this are absolutely chilling and a threat to our democracy. The founding ideal of different people from different beliefs and ideas all living peacefully under a single flag. The committee takes this issue very seriously and we appreciate the fact that Facebook and Twitter are represented here this morning with an equivalent and appropriate measure of seriousness. The purpose of today's hearing is to discuss the role that social media plays in the execution of foreign influence operations. In the past, we've used terms like misinformation and divisive content to describe this activity. Now as we go into our fourth and final hearing on this subject, I think it's important that we be precise and candid with our language, because that's what the significance of this threat demands. We need to be precise about the foreign actors we're talking about. We need to be precise about the consequences of not acting. And we need to be candid about where responsibility for solving this problem lies. Two weeks ago, your companies announced a series of successful disruptions that resulted in the removal of 652 Facebook pages, groups, and accounts, and 284 Twitter accounts based based on their violating your company's standards of coordinated manipulation and inauthentic behavior. Google's own internal security teams did commendable work disrupting this influence operation, and we would have valued the opportunity to speak with them at the appropriate level of corporate representation. Nevertheless, their efforts should be acknowledged. In a departure from what we've all gotten a little accustomed to, to, this activity didn't come from Russia, it came from Iran. My instinct is to applaud the diligence of your security teams and credit you with taking the problem very seriously. But I'm not sure your success is the big story here. As I understand it, a third-party security team was crucial to identifying the scope of the Iranian activity. And even more concerning is that more foreign countries are now trying to use your products to shape and manipulate American political sentiment as an instrument of statecraft. Jack, I'm pleased when informed about your efforts to improve conversational health at Twitter. I think that kind of initiative can do a lot to improve the transparency of public discourse on your platform. And foreign influence operations thrive without transparency. Cheryl, I fully support Facebook's hiring of the right security experts, building the necessary technologies, and collaborating across law enforcement, commercial cybersecurity, and social media company lines. I think the observation that no one company can fight this on their own is spot on. Unfortunately, what I described as a national security vulnerability and an unacceptable risk back in November remains unaddressed. That risk and vulnerability was highlighted yet two weeks ago. Without questions, positive things are happening. Without question, positive things are happening. The collaboration, dedication, and resources, and demonstrated willingness to work with us are critical and valued by every member of this committee. It takes courage to call out a state actor, and your companies have done that. But clearly, this problem's not going away. way. I'm not even sure it's trending in the right direction. I'll go back to what I said up front. We need to be candid about responsibility, and by that I mean both the responsibility we have to one another from one side of this dais to the other as participants in this public policy discussion, and more importantly, our shared responsibility to the American people. Technology always moves faster than regulation. And to be frank, the products and services that enable social media don't fit neatly into the consumer safety or regulatory constructs of the past. The old definitions that used to differentiate a content publisher from a content facilitator are just not helpful here. I think that ambiguity has given rise to something of a convenient identity crisis, whereby judgments about what is and isn't allowable on social media are too episodic, too reactive, and too unrestricted. People are affected by the information your platforms channel to them. That channeling isn't passive or random. It's a function of brilliant algorithms and an incentive structure that prizes engagement. None of that is under attack here. What is under attack is the idea that business as usual is good enough. The information your platform disseminates changes minds. It hardens opinions. It helps people make sense of the world. When you control that or you influence that a little of it, you're in a position to win wars without firing a shot. That's how serious this is. We've identified the problem. Now it's time to identify the solution. Cheryl and Jack, I'm glad you decided to appear and your willingness to be part of the solution. I'm disappointed Google decided against sending the right senior level executive to participate in what I truly expect to be a productive discussion. If the answer is regulation, let's have an honest dialogue about what that looks like. If the key is more resources or legislation that facilitates information sharing and government cooperation, let's get it out there. If it's national security policies that punish the kind of information and influence operations we're talking about this morning to the point that they aren't even considered in foreign capitals, then let's acknowledge that. But whatever the answer is, we've got to do this collaboratively, and we've got to do it now. now. That's our responsibility to the American people. I'll offer a closing point. This is for the witnesses and the members alike. There are no unsolvable problems. There's only the will to do what needs to be done or its absence. With that, I turn to the Vice Chairman for any comments."
+  },
+  {
+   "e": 1006.94,
+   "p": "warner",
+   "s": 472.66,
+   "text": "Thank you, Mr. Chairman, and let me first of all comment and echo your comments about our colleague and friend John McCain. I hope we all take his advice to continue to put country first. Welcome to the witnesses. As the Chairman has pointed out, today is an important public discussion. I am pleased that both Facebook and Twitter have sent their companies top leadership to address some of the critical public policy challenges. I look forward to constructive engagement. I would say, though, I am deeply disappointed that Google, one of the most influential digital platforms in the world chose not to send its own top corporate leadership to engage this committee because I know our members have a series of difficult questions about structural vulnerabilities on a number of Google's platforms that we in lead answers for from Google search which continues to have problems surfacing absurd conspiracies to YouTube where Russian back disinformation agents promoted hundreds of divisive videos? Did Gmail, where state-sponsored operatives attempted countless hacking attempts? Google has an immense responsibility in this space. Given its size and influence, I would have thought that leadership at Google would have wanted to demonstrate how seriously it takes these challenges and to actually take a leadership role in this important discussion. Unfortunately, I didn't choose to make that decision. But for the two companies that have chosen to constructively engage and to publicly answer some difficult and challenging questions, again, thank you. Now, it would be an understatement to say that much has changed in the aftermath of the 2016 campaign. With the benefit of hindsight, it's obvious that serious Serious mistakes were made by both Facebook and Twitter. You, like the federal government, were caught flat-footed by the brazen attacks on our election. Even after the election, you were reluctant to admit there was a problem. I think in many ways it was pressure that was brought to bear by this committee that led Facebook, Twitter, and yes, Google, to uncover the malicious activities of the Russian-backed Internet Research Agency activities on each of your platforms. Now, each of you have come a long way with respect to recognizing the threat. We've seen important action by your companies to make political advertising more transparent, and we discussed this yesterday, by complying with the terms Senator Klobuchar and I put forward in the Honest Ads Act. In addition, as the Chairman mentioned, since last September, you have identified and removed some bad actors from your platforms. The bad news, I'm afraid, is that there's still a lot of work to do, and I'm skeptical that ultimately you'll be able to truly address this challenge on your own. I believe Congress is going to have to act. First, on the disinformation front, Russia has not stopped. Russian-linked information warfare exists today. Just recently, we saw the two of you take action to take down suspected Russian operations. We also know Microsoft uncovered Russian attempts to hack political organizations and potentially several political campaigns. The Russians also continue to infiltrate and manipulate American social media to hijack our national conversation. Again, you've gotten better, and I'm pleased to see that you've begun to take action. But also, the Russians are getting better as well. They have now become harder to track. Worse, now that the Russian playbook is out there, other adversaries, as we saw recently, like Iran, have joined the fray. But foreign-based disinformation campaigns represent just a fraction of the challenge before you. In the same way that bots, trolls, fake pages, algorithmic gaming can be used to spread fake news, these same tools can be used to assist financial stock-pumping fraud, to create filter bubbles and alternative realities, to incite ethnic and racial violence, and countless other misuses. Imagine the challenge and damage to the markets if forged communications from the Fed chairman were leaked online. or consider the price of a Fortune 500 company's stock if a dishonest short-seller or it was able to spread false information about the company's CEO or the effects of its products rapidly online. Russian disinformation has revealed a dark underbelly of the entire online ecosystem, and this threatens to cheapen American discourse, weaken privacy, erode truth, and undermine our democracy on a previously unimagined scale. Worse, this is only going to get harder as we move into artificial intelligence, use of deep fake technology. During the 2016 election campaign, the Russians demonstrated how bad actors can effectively marry offensive cyber operations, including hacking, with information operations. I'm afraid that we're on the cusp of a new generation of exploitation, potentially harnessing hacked personal information to enable tailored and targeted disinformation in social engineering efforts. That future should concern us all. As someone who was involved in the tech industry for more than 20 years, I respect what this industry represents, and I don't envy the significant technical and policy challenges you face. But the size and reach of your platforms demand that we, as policymakers, do our job to ensure proper oversight, transparency, and protection for American users in our democratic institutions. The era of the Wild West in social media is coming to an end. Where we go from here, though, is an open question. These are complicated technological challenges, and Congress has at times demonstrated that it still has some homework to do. I do think this committee has done more to understand the threat to our democracy posed by social media than any of the others. And I want to commend my colleagues on this committee for tackling this challenge in a bipartisan way. As has been mentioned, this is our fourth public hearing on the subject, and we've met behind closed doors countless times with third-party researchers, with government officials, and with each of the platforms. We've done the work, and we're positioned to continue to lead in this space. Again, as the Chairman's already indicated, today's hearing is not about gotcha questions or scoring political points. Our goal today is to begin to shape actual policy solutions which will help us tackle this challenge. Now, I've put forth some ideas that I'd like to get your constructive thoughts on. For instance, don't your users have a right to know when they're interacting with bots on your platform? Isn't there a public interest in ensuring more anonymized data is available to help researchers and academics identify potential problems in misuse? Why are your terms of service so difficult to find and nearly impossible to read, much less understand? Why shouldn't we adopt ideas like data portability, data minimization, or first-party consent? sent? And after witnessing numerous episodes of misuse, what further accountability should there be with respect to the flawed advertising model that you utilize? Now, these are just some of our ideas. We've received a lot of positive feedback on some of these ideas from both experts and users. We've also been accused of trying to bring about the death of the internet. I'm anxious to hear your views on our proposals and suggestions your teams can bring to the table on this front. We have to be able to find smart, thoughtful policy solutions that get us somewhere beyond the status quo without applying ham-handed 20th century solutions to 21st century problems. At the same time, we should be mindful to adopt policies that do not simply entrench the existing dominant platforms. These are not just challenges for our politics or our democracy. These threats can affect our economy, our financial system, and other parts of our lives. I'm hopeful that we can get there. I'm confident in American ingenuity, and I'm optimistic that Congress, led by this committee in a bipartisan fashion, can move this conversation forward. I look forward to the discussion and appreciate the hearing being called. Thank you, Mr. Chairman."
+  },
+  {
+   "e": 1039.66,
+   "p": "burr",
+   "s": 1007.06,
+   "text": "I thank the Vice Chairman. At this time, I'd like to swear on our witnesses, if I could ask both of you to stand and raise your right hand. you solemnly swear to give this committee the truth the full truth and nothing but the truth so help you god please be seated ms sandberg i'd like to recognize you first and then mr dorsey for any opening statement you'd like to make the floor is yours thank"
+  },
+  {
+   "e": 1460.92,
+   "p": "sandberg",
+   "s": 1039.66,
+   "text": "you you. Chairman Burr, Vice Chairman Warner, and members of the Select Committee, thank you for giving me the opportunity to speak with you today. My written testimony goes into more detail about the actions we're taking to prevent election interference on Facebook, but I wanted to start by explaining how seriously we take these issues and talk about some of the steps we're taking. Free and fair elections are the foundation of any democracy. As Americans, they are part of our national identity, and that's why it's incumbent upon all of us to do all we can to protect our democratic process. That includes Facebook. At its best, Facebook plays a positive role in our democracy, enabling representatives to connect with their constituents, reminding people to register and to vote, and giving people a place to freely express their opinions about the issues that matter to them. However, we've also seen what can happen when our service is abused. As a bipartisan report from this committee said, Russia used social media as part of, and I quote, a comprehensive and multifaceted campaign to sow discord, undermine democratic institutions, and interfere in U.S. elections and those of our allies. We were too slow to spot this and too slow to act. That is on us. This interference was completely unacceptable. It violated the values of our company and of the country we love. Actions taken show how determined we are to do everything we can do to stop this from happening. The threat we face is not new. America has always confronted attacks from determined, well-funded opponents who want to undermine our democracy. What is new is the tactics they are using. To stay ahead, we all need to work together. As Chairman Burr said, government, law enforcement, industry, and experts from civil society. And that is why I'm grateful for the work this committee is doing. At Facebook, we're investing in security for the long term. As our defenses improve, bad actors learn and improve too, and that's why security is never a finished job. We have more than doubled the number of people we have working in safety and security, and we now have over 20,000 people, and we are able to view reports in 50 languages 24 hours a day. Better machine learning and artificial intelligence have enabled us to be more proactive in finding abuse. In the first three months of 2018 alone, over 85% of the violent content we took down or added warning labels to was identified by our technology before it was reported. These are expensive investments, but that will not stop us because we know they're critical. Our first line of defense is finding and shutting down fake accounts, the source of much of the inauthentic activity we see on Facebook. Authenticity matters because people need to trust that the content they're seeing is valid and they need to trust the connections they make. We are now blocking millions of attempts to register false accounts each and every day. We're making progress on fake news. news, we're getting rid of the economic incentives to create it, and we're limiting the distribution it gets on Facebook. We demote articles rated by third-party fact-checkers as false, we warn people who have shared them or who are about to share them, and we show them related articles to give them more facts. We've also taken strong steps to prevent abuse and increase transparency in advertising. advertising. Today on Facebook, you can go to any page and see all the ads that page is running, even if they wouldn't be shown to you. For political and issue ads, you can also say who paid for the ads, how much was spent, and the demographics of the people who saw them. We're also going to require people running large pages with large audiences in the United States to go through an authorization process and confirm their identity. These steps won't stop everyone who's trying to game the system, but they will make it a lot harder. As these past few weeks and months have shown, this work is starting to pay off. In July, we removed 32 pages and accounts involved in coordinated inauthentic behavior. In August, we removed 650 pages and accounts that originated in Iran, as well as additional pages and accounts from Russia. Russia, and just last week, we took down 58 pages and accounts from Myanmar, many of which were posing as news organizations. We are focused, as I know you are, on the upcoming U.S. midterms and on elections around the world. Our efforts in recent elections from Germany to Italy to Mexico to the Alabama Special Senate election show us that the investments we are making are yielding results. We also know, as Chairman Burr said, that we cannot stop interference by ourselves. We're working with outside experts, industry, partners, and governments, including law enforcement, to share information about threats and prevent abuse. We're getting better at finding and stopping our opponents, from financially motivated troll farms to sophisticated military intelligence operations. We don't have access to the intelligence government have access to, so we don't always know exactly who is behind these attacks or their motives. And that's why we will continue working closely with law enforcement. Chairman Burr, I want to thank you for your leadership. Vice Chairman Warner, I want to thank you for your white paper, which has so many ideas on how we can work together to strengthen our defense. Senators, let me be clear. We are more determined than our opponents and we will keep fighting. When bad actors try to use our site, we will block them. When content violates our policies, we will take it down. And when our opponents use new techniques, we will share them so we can strengthen our collective efforts. efforts. Everyone here today knows that this is an arms race, and that means we need to be ever more vigilant. As Chairman Burr has noted, nothing less than the integrity of our democratic institutions, processes and ideals is at stake. We agree, and we will work with all of you to meet this challenge. Thank you. Thank"
+  },
+  {
+   "e": 1463.62,
+   "p": "burr",
+   "s": 1460.92,
+   "text": "you, Ms. Sandberg. Ms. Dorsey, the floor is yours."
+  },
+  {
+   "e": 1467.04,
+   "p": "dorsey",
+   "s": 1466.64,
+   "text": "Thank"
+  },
+  {
+   "e": 1467.72,
+   "p": "king",
+   "s": 1467.04,
+   "text": "you, Chairman Baer."
+  },
+  {
+   "e": 1786.44,
+   "p": "dorsey",
+   "s": 1470.14,
+   "text": "I have to turn the mic on. Thank you, Chairman Baer, Vice Chairman Warner, and the committee, for the opportunity to speak on behalf of Twitter to the American people. I look forward to our conversation about the work we're doing to help protect the integrity of U.S. elections and elections around the world. I'm someone of very few words and typically pretty shy, and I realize how important it is to speak up now. If it's okay with all of you, I'd like to read you something I personally wrote as I considered these issues. I'm also going to tweet this out now. First, I want to step back and share our view of Twitter's role in the world. We believe many people use Twitter as a digital public square. They gather from all around the world to see what's happening, and have a conversation about what they see. In any public space, you'll find inspired ideas, and you'll find lies and deception. People who want to help others and unify, and people who want to hurt others and themselves and divide. What separates a physical and digital public space is greater accessibility and velocity. We're extremely proud of helping to increase the accessibility and velocity of a simple, free and open exchange. We believe people will learn faster by being exposed to a wide range of opinions and ideas, and it helps make our nation and the world feel a little bit smaller. We are proud of how that free and open exchange has been weaponized and used to distract and divide people and our nation. We found ourselves unprepared and ill-equipped for the immensity of the problems that we've acknowledged. Abuse, harassment, troll armies, propaganda through bots and human coordination, discrimination, misinformation campaigns, and divisive filter bubbles. That's not a healthy public square. Worse, a relatively small number of bad faith actors were able to game Twitter to have an outsized impact. Our interests are aligned with the American people and this committee. If we don't find scalable solutions to the problems we're now seeing, we lose our business and we continue to threaten the original privilege and liberty we were given to create Twitter in the first place. We weren't expecting any of this when we created Twitter over 12 years ago. We acknowledge the real-world negative consequences of what happened and we take the full responsibility to fix it. We can't do this alone and that's why this conversation is important and why I'm here. We've made significant progress recently on tactical solutions like identification of many forms of manipulation intending to artificially amplify information, more transparency around who buys ads and how they are targeted, and challenging suspicious logins and account creation. We've seen positive results from our work. We're now removing over 200% more accounts for violating our policies. We're identifying and challenging 8 to 10 million suspicious accounts every week. And we're thwarting over half a million accounts from logging in to Twitter every single day. We've learned from 2016, and more recently from other nations' elections, how to protect the integrity of elections. Better tools, stronger policy, and new partnerships are already in place. We intend to understand the efficacy of these measures to continue to get better. But we all have to think a lot bigger, and decades pass today. We must ask the question, what is Twitter incentivizing people to do, or not do, and why? The answers will lead to tectonic shifts in Twitter and our industry operates. Required changes won't be fast or easy. Today we're committing to the people and this committee to do that work and do it openly. We're here to contribute to a healthy public square, not compete to have the only one. We know that's the only way our business thrives and helps us all defend against these new threats. In closing, when I think of my work, I think of my mom and dad in St. Louis, a Democrat and a Republican. For them, Twitter has always been a source of joy, a source of learning, and a source of connection to something bigger than themselves. They're proud of me, proud of Twitter, and proud of what made it all possible. What made it possible was the fact that I was born into a nation built by the people for the benefit of the people where I could work hard to make something happen which was bigger than me I treasure that and will do everything in my power to protect it from harm thank you"
+  },
+  {
+   "e": 1835.68,
+   "p": "burr",
+   "s": 1786.44,
+   "text": "Jack thank you very much for that testimony and I might add that the vice chairman and I commented as you grow older you will find a need for a bigger device to go to your notes on than that small one we have a hard time with the small pieces for members we will do seven minute question rounds today for planning purposes we will break it approximately 1045 for five minutes just to let our witnesses stretch and take a breath and we will limit today's hearing to one round we'll try to accommodate any members that might be caught in the Judiciary committee but want to try to get back but I know that they've got their own challenges with that I would recognize myself for seven minutes this question is to both of you"
+  },
+  {
+   "e": 1838.62,
+   "p": "unknown",
+   "s": 1835.68,
+   "text": "how"
+  },
+  {
+   "e": 1848.78,
+   "p": "burr",
+   "s": 1838.62,
+   "text": "would you define social media for this committee and more importantly for the American people and I'll start with you miss amber social"
+  },
+  {
+   "e": 1903.92,
+   "p": "sandberg",
+   "s": 1849.6,
+   "text": "media enables you to share what you want to share when you want to share it without asking permission from anyone. And that's how we meet our mission, which is giving people a voice. And I think what's more important than just the content people share is the connections they make. Social media enables people to celebrate their birthdays. In the last year, people have raised $300 million on Facebook on birthday funders for nonprofits they care about. Safety check. Millions of people in the worst circumstances of their lives have let their loved ones know they're safe and small businesses to grow all around the country I meet with small businesses from a woman making dresses in her living room and selling them on Instagram to a local plumber who are able to find their customers on Facebook and then able to grow and hire people and live their American dream I"
+  },
+  {
+   "e": 1908.04,
+   "p": "lankford",
+   "s": 1903.92,
+   "text": "believe"
+  },
+  {
+   "e": 1947.98,
+   "p": "dorsey",
+   "s": 1908.04,
+   "text": "it's really important to to understand how the people see it and we believe that the people use Twitter as they would a public square and they often have the same expectations that they would have of any public space for our part we see our platform as hosting and serving conversations those conversations are in the public we think there's a lot of benefit to those conversations being in the public public, but there's obviously a lot of risks as well. We see that news and entertainment are actually byproducts of public"
+  },
+  {
+   "e": 1948.44,
+   "p": "king",
+   "s": 1947.98,
+   "text": "conversation,"
+  },
+  {
+   "e": 2005.94,
+   "p": "dorsey",
+   "s": 1948.68,
+   "text": "and we see our role as helping to not only serve that public conversation so that everyone can benefit, even if they don't have a Twitter account, but also to increase the health of that conversation as well. and nor do that in order to do that we need to be able to measure it we need to understand what healthy participation looks like in a public square and we need to amplify that and more importantly we need to question a lot of the fundamentals that we started with 12 years ago in the form of incentives when people use our product every single day when they open our app up what are we we incentivizing them to do? Not telling them what to do, but are we actually incentivizing them to do? And that certainly speaks to the buttons that we have in our service all the way to our business model."
+  },
+  {
+   "e": 2038.34,
+   "p": "burr",
+   "s": 2008.1,
+   "text": "Sandberg, this question is for you. One root problem that we see is that users don't truly understand the types of data that are being collected on and off your platform. How is Is that data shared with advertisers or others to deliver targeted advertising? And what vetting, if any, do you do on targeted advertising to prevent hostile actors from targeting your users for their products?"
+  },
+  {
+   "e": 2065.88,
+   "p": "sandberg",
+   "s": 2039.3,
+   "text": "Senator, it's a really important question because it goes to the heart of our service. We sell ads and we use information that people share with us or share with third-party sites to make those ads relevant to them But privacy and advertising are not at odds. In fact, they go together When people share information with us, we do not give it to advertisers without their permission We never sell data and they have control over the information we use"
+  },
+  {
+   "e": 2081.34,
+   "p": "burr",
+   "s": 2069.98,
+   "text": "Again for both of you and I'll start with you mr. Dorsey What's your company's ability to collaborate with other social media companies in this space?"
+  },
+  {
+   "e": 2151.8,
+   "p": "dorsey",
+   "s": 2082.94,
+   "text": "We have a real openness to this, and we have established a more regular cadence with our industry peers. We do believe that we have an opportunity to not only create more transparency with an eye towards more accountability, but also a more open way of working, a way of working that, for instance, allows for a review period by the public on how we think about our policies, but more so taking some of the lessons that we have learned and benefited from in the open source software space to actually think about developing our policies, our enforcement, and also our products going forward. We've been experimenting a little bit with this recently, but we would like to be a company that is not only hosting an open conversation, but is also participating in that open conversation. So we're more than open to more collaboration, and not just with our industry peers, but with scholars, academics, and also our government partners. Thank"
+  },
+  {
+   "e": 2152.04,
+   "p": "burr",
+   "s": 2151.8,
+   "text": "you."
+  },
+  {
+   "e": 2152.76,
+   "p": "dorsey",
+   "s": 2152.12,
+   "text": "Ms. Sandberg?"
+  },
+  {
+   "e": 2195.08,
+   "p": "sandberg",
+   "s": 2153.98,
+   "text": "I think our collaboration has greatly increased. We've always worked closely with law enforcement, and we continue to do that, and particularly the FBI's new task force. We've always shared information with other companies, but I think we are doing better, and we can continue to do better. Mr. Chairman, you noted in your opening remarks that some of the tips we got came from a private security firm. In our mind, that's the system working. Our opponents are very well funded. they are very organized and we are going to get those tips from law enforcement from each other from private firms and the faster we can collaborate the faster we share those tips with each other the more the stronger our collective defenses will be a"
+  },
+  {
+   "e": 2214.76,
+   "p": "burr",
+   "s": 2195.08,
+   "text": "last question from the chair for again both of you and i'll go in reverse you first miss amber if a foreign influence campaign is detected on your platforms is there a defined process by which which other platforms are alerted to the campaign that you've discovered?"
+  },
+  {
+   "e": 2237.72,
+   "p": "sandberg",
+   "s": 2216.58,
+   "text": "So our security teams have been in close contact. And so right now when we find something, we are reaching out to our companies, other companies to do it, and working more closely together. We've been talking about how I think there's still room for improvement there. I think we can do more to formalize the process. We've had a series of meetings, and I think we're going to continue to work and we can do better."
+  },
+  {
+   "e": 2261.82,
+   "p": "dorsey",
+   "s": 2238.84,
+   "text": "Ms. Dorsey? This is not something we want to compete on. We hosted our peer companies, our offices, just in the past two weeks on this very topic and helping to increase our cadence of meeting and also what we can share. If there were an occurrence, we would immediately look to alert our peer companies and this committee and our government law enforcement partners."
+  },
+  {
+   "e": 2285.26,
+   "p": "burr",
+   "s": 2262.16,
+   "text": "Thank you for that. Let me just say in closing that I hope both of you, if you see impediments that exist in your ability to notify or to collaborate as it relates to nefarious actors, that you'll certainly make this committee aware in cases where we can help with that, Vice Chairman."
+  },
+  {
+   "e": 2317.04,
+   "p": "warner",
+   "s": 2285.46,
+   "text": "Thank you, Mr. Chairman. As I indicated in my opening statement, I hope we can move forward on the policy discussion. So I'd like to get your thoughts on some of the ideas I and others have suggested. And I want to start with you, Mr. Dorsey. I think after some initial false starts, it does really appear that you've committed to a shift in your company's culture with respect to the safety and security on your platform. And obviously, I've been impressed by some of the increasing efforts you've taken. A question I have, though, is that"
+  },
+  {
+   "e": 2319.96,
+   "p": "unknown",
+   "s": 2317.04,
+   "text": "obviously"
+  },
+  {
+   "e": 2345.52,
+   "p": "warner",
+   "s": 2319.96,
+   "text": "on your platform there are a lot of automated accounts or bots, and there is nothing inherently good or bad about an automated account. As a matter of fact, there are certain ways, certain very good things that come out of some of these automated accounts. But do you believe that an individual Twitter user should have the right to know when he or she is being contacted whether that contact is initiated by a human being or a bot?"
+  },
+  {
+   "e": 2357.8,
+   "p": "dorsey",
+   "s": 2346.44,
+   "text": "I do believe that, first and foremost, anyone using Twitter has the right to more context around not only the accounts that they're seeing, but also the information. Would that"
+  },
+  {
+   "e": 2370.98,
+   "p": "warner",
+   "s": 2357.8,
+   "text": "go as far as actually having a policy on your platform indicating, I wouldn't ask you to take down them, but at least allowing the user to know whether that contact was initiated by a human being versus a machine? As"
+  },
+  {
+   "e": 2409.68,
+   "p": "dorsey",
+   "s": 2370.98,
+   "text": "far as we can detect them, we can certainly label and add context to accounts that come through our API. Where it becomes a lot trickier is where automation is actually scripting our website to look like a human actor. So as far as we can label and we can identify these automations, we can label them, and I think that is useful context. And it's an idea that we have been considering over the past few months. It's really a question of the implementation, but we are interested in it, and we are going to do something along those lines."
+  },
+  {
+   "e": 2447.6,
+   "p": "warner",
+   "s": 2409.84,
+   "text": "It's not going to solve the problem, but I do think giving that indication to users would allow them to then perhaps make a little more judgment. Because we had, for example, back in early August, we had a panel of experts, and they were saying that some of the content, in terms of political content, and I'm not talking about total tweets, but total political content was 25 to 30 to 1 on the far left and far right, generated by either foreign actors or automated accounts. And my question is, doesn't that volume on the extremes drown out real conversation and political conversation amongst Americans, regardless of where they fall on the political spectrum?"
+  },
+  {
+   "e": 2490.24,
+   "p": "dorsey",
+   "s": 2448.4,
+   "text": "It does in the shared areas of Twitter. So there's two main categories of usage in Twitter. One is the people you follow, and those tweets end up in your timeline. line. Two are the more common shared spaces like search, trends, and also replies. That's where anyone could interject themselves. And that's where we see the most gaming of our systems. And that's where we've also made the most progress in terms of identifying these patterns and shutting them down before they spread too far. So that is independent of our work on automation because because we're seeing the same patterns through human coordination as well."
+  },
+  {
+   "e": 2556.36,
+   "p": "warner",
+   "s": 2490.42,
+   "text": "Well, that's where I hope, and I appreciate your comments about the willingness to notify a user, whether it's a human being or a machine contacting you. I also think that there's room for improvement on some of the high-volume Twitter accounts to really do a little bit of extra examination. Ms. Sandberg, let me move to you. Obviously, in a digital economy, I think data increasingly represents the single greatest asset you have. obviously it's part of the the advertising model that you've created but I think most users are actually pretty much in the dark about how much data is actually being collected on them what is actually worth and I think as we've seen from other fields like health care the fact that we have such a lack of price transparency really makes health care reform really challenging I I think some of that lack of price transparency and value within social media also exists. So I'd like to first of all ask, does a Facebook user have a right to know what information you are collecting about that user?"
+  },
+  {
+   "e": 2581.68,
+   "p": "sandberg",
+   "s": 2557.04,
+   "text": "Yes. And we really agree with you that people who use Facebook should understand what information is being used, how it's used, and the controls they have. We've worked hard to simplify this. We've put out things like privacy shortcuts, which show you all your settings in one place, and something called download your information, where you can download all of your information in a portable way and be able to take it with you and see what it is. Well,"
+  },
+  {
+   "e": 2599.88,
+   "p": "warner",
+   "s": 2581.74,
+   "text": "wouldn't that, I understand that, and I think you're making progress there, but again, if a user has that information, he or she may not know the value. Wouldn't it be actually helpful to your user to actually be able to then put some valuation on the data you're collecting from the user and publish that in a way so that people actually know what their information is worth?"
+  },
+  {
+   "e": 2617.36,
+   "p": "sandberg",
+   "s": 2600.56,
+   "text": "So, Mr. Vice Chairman, I think this is one of the proposals you laid out in your white paper. And like all of this, you know, we don't think it's a question of weather regulation. We think it's a question of the right regulation that supports users, is transparent, and doesn't squash innovation. And we're happy to work with you on the proposal. Well,"
+  },
+  {
+   "e": 2644.14,
+   "p": "warner",
+   "s": 2617.36,
+   "text": "I just think it's more price transparency is always better. And I think this would be something that would help users sort through. I mean, there is another question that we've talked in the past about. Is there anything, even with a willing user, are there any rights or details about an individual user that they should not be able to give up or consent to having used?"
+  },
+  {
+   "e": 2647.14,
+   "p": "sandberg",
+   "s": 2645.62,
+   "text": "I'm sorry, I don't understand the question."
+  },
+  {
+   "e": 2657.2,
+   "p": "warner",
+   "s": 2647.18,
+   "text": "My question is this. At some point, are there certain pieces of personalized information that a user shouldn't be able to voluntarily give to an enterprise like yours or Twitter?"
+  },
+  {
+   "e": 2674.32,
+   "p": "sandberg",
+   "s": 2659.46,
+   "text": "I think there are, and I think there are many ways users have control over what they do. I also think there are probably corner cases of law enforcement holds or security matters where information is critically important."
+  },
+  {
+   "e": 2723.64,
+   "p": "warner",
+   "s": 2674.58,
+   "text": "I just wonder whether, just a question of whether you can consent away all of your rights ought to be something we ought to have a discussion on. I've only got a few more seconds. Let me just, Samberg, you made mention in your opening testimony. The fact that sometimes political actors are using the platforms really to incent violence. I mean, I think you made at least some mention of Myanmar. We've obviously seen a great tragedy take place there where hundreds of thousands of Rohingya Muslims are fleeing. And in many ways, the UN High Commissioner has said that fake accounts on Facebook has incented that violence. I mean, do you believe that Facebook has both a moral obligation and potentially even a legal obligation to take down accounts that are actually incentivizing violence?"
+  },
+  {
+   "e": 2739.94,
+   "p": "sandberg",
+   "s": 2724.16,
+   "text": "I strongly believe that. In the case of what's happened in Myanmar, it's devastating. And we're taking aggressive steps and we know we need to do more. Probably the most important thing we've done is ramped up our ability to review reports in Burmese. Well,"
+  },
+  {
+   "e": 2756.72,
+   "p": "warner",
+   "s": 2739.96,
+   "text": "I would just, I appreciate your comment that it's, but it is, that Facebook but would have both a moral and legal obligation, so sorting through what that would look like so that if there were other platforms that weren't being as responsible, there ought to be some sanction. So I look forward to working with you on that issue as well. Thank you, Mr. Chairman. Senator"
+  },
+  {
+   "e": 2868.72,
+   "p": "risch",
+   "s": 2756.72,
+   "text": "Risch. Thank you. Thank you both for being here today. This is, I think, the third hearing we've held over the last year or so, fourth. Chairman says the fourth, that we've had on this issue. And I think the problem is really well laid out. We've spent hours and hours and hours talking about this and what the issues are and what the problems I'm I'm still not hearing What? Very specifically how we're getting after this. I know there's some things being done I tend to agree with you that no matter what's done as long as this As long as these platforms are there there's going to be people finding their way into it to do bad things And, obviously, everybody wants to get that reduced as much as possible. And I'm glad to hear that you and the entire industry are trying to do something about this. The entity up here that I serve in, there are lots of people that would love to help you run your organizations through what we call the regulatory process. I hope that isn't all of them, obviously, and hopefully it isn't even a majority of them. But there will be, and you've already seen efforts in that regard, but you're going to have to do things yourselves to try to get around this so that we don't have the horrible things happen that spawn that type of regulation. So I want to drill down a little bit. that in each of your companies, who sets the standards or the description of what a coordinated manipulation or inauthentic behavior is? What entity do you have in each of your companies who make these determinations? Ms. Sandberg, if we start with you."
+  },
+  {
+   "e": 2889.32,
+   "p": "sandberg",
+   "s": 2868.96,
+   "text": "Our policy team is setting those, and our security team is finding them. them. And coordinated inauthentic behavior means behavior on our site that's inauthentic, so people are not representing themselves to be who they are to be. And coordinated means they are coordinating it. And they can be coordinating with authentic actors and coordinating with inauthentic actors. Both are unacceptable."
+  },
+  {
+   "e": 2911.64,
+   "p": "risch",
+   "s": 2890.04,
+   "text": "When the team is sitting there meeting, is there generally unanimity amongst amongst them on something, a fact situation comes in front of them, is this something that is easy to recognize, people are unanimous about it, or do you wind up with debates as to whether or not a certain platform should be shut down?"
+  },
+  {
+   "e": 2924.12,
+   "p": "sandberg",
+   "s": 2912.16,
+   "text": "I think on a lot of issues we face, like hate speech, there's broad debate. When it comes to what is an inauthentic actor, which is a fake account posing as someone, One, they're hard to find, but once we find them, we know what they are."
+  },
+  {
+   "e": 2947.5,
+   "p": "risch",
+   "s": 2925.54,
+   "text": "And what about the chairman referred to standards in his opening statement? Who sets these standards? Same committee? The same group of people. And are they published so that a user can look at that and see what? Well, give me some examples of standards that are unacceptable. acceptable?"
+  },
+  {
+   "e": 2968.48,
+   "p": "sandberg",
+   "s": 2948.16,
+   "text": "In the coordinated inauthentic behavior or in general? In general. Yeah. So we publish our community standards comprehensively. And what that does is define what's permitted on Facebook and what's not permitted on Facebook. So some examples are bullying is not permitted. Hate is not permitted. Language that leads to violence is not permitted. And this is published in detail publicly."
+  },
+  {
+   "e": 2973.46,
+   "p": "risch",
+   "s": 2970.58,
+   "text": "Mr. Dorsey where is your company on these things?"
+  },
+  {
+   "e": 2993.1,
+   "p": "dorsey",
+   "s": 2974.4,
+   "text": "So we have a team called trust and safety who is responsible for designing and writing these policies that reports up to our lead of legal and safety and and our compliance teams which reports directly to me."
+  },
+  {
+   "e": 3013.82,
+   "p": "risch",
+   "s": 2995.42,
+   "text": "I'd like to ask both both of you One of the things this committee wrestles with frequently when it comes to privacy issues and those kinds of things is the difference between a U.S. citizen and a non-U.S. citizen. And under U.S. law, they can be treated differently under different circumstances."
+  },
+  {
+   "e": 3014.94,
+   "p": "collins",
+   "s": 3014.42,
+   "text": "Do"
+  },
+  {
+   "e": 3039.94,
+   "p": "risch",
+   "s": 3014.94,
+   "text": "your companies make any distinction between a U.S. citizen versus a non-U.S. citizen? And I guess now I'm more focusing in on the kind of behavior we saw where elections are attempted to be manipulated and that sort of thing. Ms. Enberg, start with you. Does your company make a distinction as they're weighing the activity of certain actors?"
+  },
+  {
+   "e": 3052.54,
+   "p": "sandberg",
+   "s": 3040.68,
+   "text": "So for political and issue ads, we are now going through a verification process. And in order to run those in the United States, people have to verify that they are legally able to do that. So that's one area where we would distinguish."
+  },
+  {
+   "e": 3070.26,
+   "p": "risch",
+   "s": 3053.44,
+   "text": "And what does that mean, legally able to do that, if a citizen of another country, any other country, decides they want to say something about a U.S. election? Are they disqualified from doing that with your company?"
+  },
+  {
+   "e": 3088.28,
+   "p": "sandberg",
+   "s": 3070.54,
+   "text": "In the free content, so what their posts are to their friends and family or publicly, people are allowed to talk about any issues in any country as long as they're not crossing over into the areas we discussed that aren't allowed, like hate and bullying. In advertising, in U.S. elections, you have to be a U.S. citizen."
+  },
+  {
+   "e": 3090.54,
+   "p": "risch",
+   "s": 3089.64,
+   "text": "Mr. Dorsey?"
+  },
+  {
+   "e": 3126.74,
+   "p": "dorsey",
+   "s": 3091.48,
+   "text": "We have very similar policies, and we do segment them by advertising and also the more organic social creation of content as well. We don't always have an understanding of where an account is located. We have to infer this oftentimes, and this is where we do get a lot of help from our law enforcement partners, is not only to understand where some of these threats are coming from, but also the intent. And the faster that we get that information, the faster that we can act."
+  },
+  {
+   "e": 3153.96,
+   "p": "risch",
+   "s": 3127.42,
+   "text": "One of the concerns that I have, and I appreciate that explanation, But what we've seen on this committee, and actually seen in other contexts, is that in today's world, it is so easy to either employ or even impersonate a U.S. citizen to do something in a given context. Do you have difficulties in that regard?"
+  },
+  {
+   "e": 3186.54,
+   "p": "sandberg",
+   "s": 3156.6,
+   "text": "well finding inauthentic behavior is a challenge and i think you're seeing us put real resources to bear this is why we're investing so heavily in people and technology this is why we're investing in programs like verification i think the other step we're taking here is around transparency so being able to see if people bought political ads where they're located being able to see who's running a page these are steps we think are really important for helping us find what to your point can be very difficult things to find mr dorsey"
+  },
+  {
+   "e": 3186.94,
+   "p": "risch",
+   "s": 3186.54,
+   "text": "briefly"
+  },
+  {
+   "e": 3232.4,
+   "p": "dorsey",
+   "s": 3186.94,
+   "text": "we've we've decided to focus a lot more on the behavioral patterns that we're seeing across the network while we can't always recognize in real time where someone might be coming from or if they were if they are representing someone someone who does not exist, we can see common patterns of behavior and utilizing the network to spread their information. So we have been building a lot of our machine learning and deep learning technology to recognize these patterns and shut them down before they spread too quickly, and then also link them to other accounts that demonstrate similar patterns, and we've gotten a lot more leverage out of that in terms of scalability than working on systems to identify whether it's a fake profile or not."
+  },
+  {
+   "e": 3348.4,
+   "p": "wyden",
+   "s": 3232.4,
+   "text": "Thank you, Mr. Chairman. Senator Wyden. Thank you, Mr. Chairman. Mr. Chairman, I want to thank you and Senator Warner for your kind comments about John McCain. And what is not often remembered is John McCain wrote some of the really important rules of the road for the Internet when he was chairman of the Commerce Committee, and it was always bipartisan. So I very much appreciate both of you mentioning our wonderful friend John McCain. And Ms. Sandberg, Ms. Dorsey, welcome, and I've enjoyed visiting with you. And let me go right to the question that is foremost on my mind, and that is consumer privacy as a national security issue. Technology companies like yours hold vast amounts of very private information about millions of Americans. The prospect of that data being shared with shady businesses, hackers, and foreign governments is a massive privacy and national security concern. Russians keep looking for more sophisticated ways of attacking our democracy. Personal data reveals not just your personal and political leanings, but what you buy, even who you date. My view is personal data is now the weapon of choice for political influence campaigns, and we must not make it easier for our adversaries to seize these weapons and use them against us. So I'd like to see if we could do a yes or no on this, and I wrote it because I think we can. My view is from this point on, beefing up protections and controls on personal privacy must be a national security priority. Like a yes or no, Ms. Sandberg?"
+  },
+  {
+   "e": 3349.0,
+   "p": "sandberg",
+   "s": 3348.58,
+   "text": "Yes."
+  },
+  {
+   "e": 3427.22,
+   "p": "wyden",
+   "s": 3349.16,
+   "text": "Mr. Dorsey? Yes. Okay. Let me turn now to a question based on a lot of analysis my office has done, and you all have talked to us about it. We have reviewed Facebook privacy audits required by the 2011 consent agreement after your company was found to use unfair and deceptive practices. One section of the audits deals with how Facebook shared the personal information of Americans with smartphone manufacturers. These included the Chinese companies Huawei and ZTE. I found portions of this audit very troubling, and the findings could affect many Americans. I believe Ms. Sandberg, the American people deserve to see this information. Will you commit this morning to making public the portion of your audits that relate to Facebook's partnerships with smartphone manufacturers?"
+  },
+  {
+   "e": 3460.66,
+   "p": "sandberg",
+   "s": 3430.06,
+   "text": "Senator, I really appreciate the question and the chance to clarify this issue because it's really important. With regards to the audits, our third-party auditor, PWC, does audits on a rolling basis every two years, but they're continual. They're given to us. We have shared them with the FTC voluntarily, and we will continue to do that. I can't commit right in this moment to making that public because a lot of that has sensitive information, which could help people game the system, but we will certainly work with you to see what disclosures would be prudent. but"
+  },
+  {
+   "e": 3482.98,
+   "p": "wyden",
+   "s": 3460.66,
+   "text": "let's let's do this because that's a constructive answer and i've got other things i've got to cover um i'm just gonna assume you will work with this we understand the question of redaction on sensitive national security matters can you get back to me within a week with respect to how facebook will handle what i think is troubling information"
+  },
+  {
+   "e": 3495.0,
+   "p": "sandberg",
+   "s": 3485.34,
+   "text": "We're going to get back to you as quickly as possible. We can definitely prioritize this request, so we'll do it as fast as we can, depending on the volume of requests everyone has. Thank"
+  },
+  {
+   "e": 3559.0,
+   "p": "wyden",
+   "s": 3495.0,
+   "text": "you. And look, so you all know where I'm going with this. To me, protecting data privacy has to be a higher-tier issue in terms of national security. It's going to be the foundation of the legislation that I've talked to both of you about. it. So that's why I feel strongly, and I think your answer is constructive, and hope we can get that quickly. What I also want to get to with you, Ms. Sandberg, is the issue of micro-targeting to discourage voting. This is one of the most powerful tools in the propaganda arsenal, going after individual Americans with ads and really lasering in on the ability to affect political campaigns? It's certainly been used in the past with the Russians to discourage minority Americans from voting. Would Facebook's current policies prohibit using micro-targeting to discourage voting?"
+  },
+  {
+   "e": 3572.44,
+   "p": "sandberg",
+   "s": 3560.2,
+   "text": "Senator, we feel very strongly about this. There is a long history in this country of trying to suppress civil rights and voting rights, and that activity has no place on Facebook. Discriminatory advertising has no place on Facebook."
+  },
+  {
+   "e": 3612.46,
+   "p": "wyden",
+   "s": 3573.38,
+   "text": "So what are you doing to prohibit this micro-targeting? I mean, what about ads that share false information about the date of the election, or the location of a polling place or ads that tell people they can vote with a text message from their phone. You have said that it's unacceptable to target minorities and others, but I really need to drill down more deeply in knowing, because I think this is a primary we can get bipartisan agreement on, what do you do to deal with micro-targeting?"
+  },
+  {
+   "e": 3626.76,
+   "p": "sandberg",
+   "s": 3612.56,
+   "text": "So with everything, when we're looking for abuse of our systems and things that are against our policies. We have a combination of people reviewing ads, and we have a combination of automated systems and machine learning that help us find things and take them down quickly. Right."
+  },
+  {
+   "e": 3632.88,
+   "p": "wyden",
+   "s": 3626.76,
+   "text": "I'll hold the record open for that. Could I have, say, within a week, a written answer that would get into some of those specifics?"
+  },
+  {
+   "e": 3636.3,
+   "p": "sandberg",
+   "s": 3633.26,
+   "text": "We're going to get you answers to your questions as quickly and thoroughly"
+  },
+  {
+   "e": 3666.96,
+   "p": "wyden",
+   "s": 3636.3,
+   "text": "as we can. Good. Last question deals with foreign governments aiding hoaxes and misinformation. information. And I'd like to get both of you, in fact, why don't you start with this, Mr. Dorsey. Do either of you or your companies have any indication that Iran, Russia, or their agents have supported, coordinated with, or attempted to amplify the reach of hoaxes? Dorsey. Of"
+  },
+  {
+   "e": 3683.18,
+   "p": "dorsey",
+   "s": 3666.96,
+   "text": "hoaxes? Yeah. We certainly have evidence to show that they have utilized our systems and game bar systems to amplify information. I'm not sure in terms of the definition of hoax in this case, but it is likely."
+  },
+  {
+   "e": 3685.38,
+   "p": "wyden",
+   "s": 3683.88,
+   "text": "Okay. Ms. Tandry?"
+  },
+  {
+   "e": 3705.7,
+   "p": "sandberg",
+   "s": 3686.46,
+   "text": "Just two weeks ago, we took down 650 pages and accounts from Iran. Some were tied to state-owned media, and some of them were pretending to be free press that they weren't free press. And so it depends how you define a hoax, but I think we're certainly seeing them use misinformation campaigns. My"
+  },
+  {
+   "e": 3727.04,
+   "p": "wyden",
+   "s": 3705.7,
+   "text": "time is up. The only other area I'm going to want to explore with you is we've got to deal with this back and forth between the private sector and the government. Very often we ask you all about things you're doing and you say we need the government to also help us get to ABC B.C., and then the government says the same thing about you. We'll want to explore that. Thank you, Mr. Chairman, for"
+  },
+  {
+   "e": 3727.5,
+   "p": "rubio",
+   "s": 3727.04,
+   "text": "the extra time."
+  },
+  {
+   "e": 3728.16,
+   "p": "wyden",
+   "s": 3727.84,
+   "text": "I"
+  },
+  {
+   "e": 3995.76,
+   "p": "rubio",
+   "s": 3728.16,
+   "text": "want to thank you both for being here. First of all, there's an empty chair next to you from Google. They're not here today, and maybe it's because they're arrogant, or maybe it's because there's a report that, as of last night, this was posted at 3.36 yesterday. This group went on basically pretending to be Kremlin-linked trolls. They used the details of the Internet Research Agency, which is a Kremlin-linked troll farm, and we're able to buy ads online and place them on sites like CNN, CBS This Morning, HuffPost, Daily Beast. So I'm sure they don't want to be here to answer these questions. But I thank you both for being here. I was happy to read in your opening statements, Ms. Sandberg, that you talk about our democracy, our democratic process. You acknowledge responsibility for protecting our process. And you talked about our adversaries, clearly linking linking the company to the values and the importance of this country, and I think an acknowledgement that your company would not exist were it not for in the United States because of the freedoms that we have. Twitter didn't go as far, but you did describe yourself as a global talent square, but you did say that you want to support free and open democratic debate. You did refer to our democracy, and you did say that Twitter was built on the core tenet of freedom of expression, which is a very important core tenet. Here's why this is relevant, because we're here today because we learned, and we've learned the hard way that social media that was largely seen as a tool for incredible good also what makes it good can be manipulated by bad actors to do harm and that's what's happened we've all learned that the hard way and so what we're asking you to do and I think what you've agreed to do is to use the powers that you have within your platforms to crack down on certain users who are hostile actors who are using disinformation or misinformation or hate speech for the the purposes of sowing discord or interfering in our internal affairs and that's a positive here's a problem though and we have to start thinking about what happens when an authoritarian regime asks you to do that because their definition of disinformation or misinformation could actually be the truth their discord or what they define as discord would be things like defending human rights interfering in their internal affairs they would define as advocating for democracy and the reason why i think that answering that question is so important is because it's going to define what your companies are. Are your companies really built on these core values or are they global companies like all these other companies that come around here who see their number one obligation to make money and therefore market access irrespective of what the price they have to pay to do so? So for example in 2016 the New York Times reported that Facebook was working on a program to restrict stories from showing up in news feeds based on the user's geography. The story implies, and I know it hasn't been implemented, but it implies that that was being used in order to potentially try to get back into China, but any authoritarian government could try to use that tool. Vietnam, by the way, where you do operate, has a new law beginning on 2019, January 1st, that will require you to store user data inside the country and hand over that data to the government of users suspected of anti-state activity, including spreading news that may impede Hanoi or hurt the economy, for example, democracy activists. Twitter has a policy of accommodating countries that have different ideas about the contours of freedom of expression by selectively blocking tweets and accounts. For example, one of the countries you comply with is Pakistan has asked you to block sites for blasphemy. The blasphemy, 647 cases of blasphemy over a 10-year period from 86 to 2007. 50% of those cases were on non-Muslim Pakistanis. In a country, 3% non-Muslim. One high-profile case is Asia Bibi. who has been sentenced to death after a personal dispute over drinking water with a group of women. They accused her of insulting the prophet. She's arrested, imprisoned, sentenced to death. Not relevant to Twitter, but relevant to the blasphemy laws that Pakistan has asked you to comply with. Turkey has requested that you block over 12,000 accounts since 2014. You've blocked over 700. Many of them are journalists. One of them is an NBA player in his canter. Russia blocked almost 80 accounts as of last check. You complied with that. One of them was a pro-Ukrainian account in 2014. And so here's why all this is relevant. I guess the first question for Facebook is how would these principles of our democracy, do you support them only in the United States, or are these principles that you feel obligated to support around the world?"
+  },
+  {
+   "e": 4011.08,
+   "p": "sandberg",
+   "s": 3997.3,
+   "text": "We support these principles around the world. You mentioned Vietnam. We do not have servers in Vietnam, and with very minor exceptions of imminent threats that were happening, We've never turned over information to the Vietnamese government, including political information."
+  },
+  {
+   "e": 4011.74,
+   "p": "rubio",
+   "s": 4011.14,
+   "text": "And you never will?"
+  },
+  {
+   "e": 4014.16,
+   "p": "sandberg",
+   "s": 4013.0,
+   "text": "We would not."
+  },
+  {
+   "e": 4016.24,
+   "p": "rubio",
+   "s": 4014.26,
+   "text": "You would not agree to do so in order to operate?"
+  },
+  {
+   "e": 4020.42,
+   "p": "sandberg",
+   "s": 4016.8,
+   "text": "We would only operate in a country when we can do so in keeping with our values."
+  },
+  {
+   "e": 4022.24,
+   "p": "rubio",
+   "s": 4020.74,
+   "text": "And that would apply to China as well?"
+  },
+  {
+   "e": 4024.38,
+   "p": "sandberg",
+   "s": 4022.96,
+   "text": "That would apply to China as well."
+  },
+  {
+   "e": 4031.52,
+   "p": "rubio",
+   "s": 4024.5,
+   "text": "Thank you. And on Twitter, how does blocking the account of journalists or an NBA player in keeping with a core tenet of freedom of expression?"
+  },
+  {
+   "e": 4090.68,
+   "p": "dorsey",
+   "s": 4032.52,
+   "text": "Well, we enacted a policy some time ago to allow for per-country content takedown, meaning that within the boundaries of that nation, the content would not be able to be seen, but the rest of the world can see it. And that's important because the world can still have a conversation around what's happening in a market like Turkey. And also, we have evidence to show that a lot of citizens within Turkey access that content through proxies and whatnot as as well so we we do believe and we have fought the government the Turkish government consistently around their request and oftentimes one not in every case but oftentimes have made some moves so we would like to fight for every single person being able to speak freely and to see everything but we have to realize that it's going to take some some bridges to get there."
+  },
+  {
+   "e": 4119.38,
+   "p": "rubio",
+   "s": 4090.92,
+   "text": "Well, because a Twitter spokesman in response to BuzzFeed article, I think about two years ago, here's the quote defending this policy, said many countries, including the United States, have laws that may apply to tweets and or Twitter account content. And then you went on to say what you said in our continuing efforts to make services available to users everywhere, et cetera. You would agree that there's no moral equivalency between what we're asking you to do here and what Turkey has asked you to do or other countries have asked you to do in that same realm."
+  },
+  {
+   "e": 4132.72,
+   "p": "dorsey",
+   "s": 4120.72,
+   "text": "We do have to comply with the laws that govern us within each one of these nations, but our ideals are similar and our desires..."
+  },
+  {
+   "e": 4134.32,
+   "p": "rubio",
+   "s": 4132.72,
+   "text": "Whose ideas are similar? I'm sorry."
+  },
+  {
+   "e": 4141.6,
+   "p": "dorsey",
+   "s": 4134.58,
+   "text": "The companies. Are similar to who? Similar to how we were founded and where we were founded in this country."
+  },
+  {
+   "e": 4161.76,
+   "p": "rubio",
+   "s": 4142.44,
+   "text": "I guess my point is, you're not arguing, though, that what we're asking you to do here on this information against foreign efforts to interfere in our elections is the same as what Turkey or other authoritarian regimes have asked you to do abroad against political opponents of theirs. They're not morally equivalent, these two things."
+  },
+  {
+   "e": 4163.14,
+   "p": "dorsey",
+   "s": 4162.62,
+   "text": "Correct."
+  },
+  {
+   "e": 4165.58,
+   "p": "rubio",
+   "s": 4163.68,
+   "text": "Thank you. Chair,"
+  },
+  {
+   "e": 4175.46,
+   "p": "burr",
+   "s": 4165.64,
+   "text": "we'll recognize Senator Heinrich for questions, and then members should know that we will take a short recess, no more than five minutes, and then reconvene. Senator Heinrich."
+  },
+  {
+   "e": 4234.08,
+   "p": "heinrich",
+   "s": 4176.44,
+   "text": "Thank you, Mr. Chair, and thank you both for being here. I think we've learned quite a bit over the course of the last couple of years. I think it would be an understatement to say that we were all caught flat-footed in 2016. Social media platforms, the intelligence community, this committee, government as a whole. Obviously, we want to learn from that. that. And what I'd like to start with is to ask from each of you, since 2016, your platforms have been used throughout the course of a number of subsequent elections, elections in France, in Germany, in other Western allies across Europe. What have you learned from from those consequential elections after 2016, and how has that informed your current posture in terms of how you're gaining transparency into this activity?"
+  },
+  {
+   "e": 4270.62,
+   "p": "sandberg",
+   "s": 4235.82,
+   "text": "Senator, I think we've learned a lot, and I think we're going to have to continue to learn because as we learn, our opponents learn, and we have to keep up. We're working on technology and investments in people, making sure fake news is disseminated less on the platforms, forms, transparency actions and taking down bad actors. And we've seen everywhere from Mexico to Brazil to other places around the world, these same techniques deployed differently. And each time we see it, I think we get smarter. I think we see the new threat, and I think we're able to connect the dots and prevent those threats going forward."
+  },
+  {
+   "e": 4323.98,
+   "p": "dorsey",
+   "s": 4271.56,
+   "text": "Mr. We've also learned a lot from elections around the world. and most recently the Mexican election, we have opened a new portal to cover that election that allows any journalist or government law enforcement to actually report any suspicious behavior very quickly to us so we can take more actions. Otherwise, we have been investing in artificial intelligence and machine learning models to again recognize the patterns of behavior because we believe this is where the greatest leverage will come from recognizing how people artificially amplify information and shutting it down before it spreads into the shared spaces of Twitter and more broadly into someone's replies to a tweet so I want to"
+  },
+  {
+   "e": 4369.32,
+   "p": "heinrich",
+   "s": 4323.98,
+   "text": "get to the basic issue of whether our incentives in this case are aligned to to deal with these challenges. If your users were to lose confidence in your platforms, in the authenticity of what you, Mr. Dorsey, called a public square, I might call it a digital public square, I assume there'd be very serious economic implications for your companies. Do you think the incentives have aligned for platform providers of all types in the digital space to want to get at these issues and have a plan and be able to respond in real time. Ms. Sandberg, and then you, Mr. Dorsey."
+  },
+  {
+   "e": 4391.58,
+   "p": "sandberg",
+   "s": 4369.58,
+   "text": "Absolutely. Trust is the cornerstone of our business. People have to trust that what they see on Facebook is authentic. People have to trust that this is a positive force for democracy and the things they care about. And so this has been a huge issue for us, and that's why we're here today, and that's why we're going to keep working to get ahead of these threats and make sure we can minimize all of this activity."
+  },
+  {
+   "e": 4452.1,
+   "p": "dorsey",
+   "s": 4394.12,
+   "text": "Our incentives are aligned, but I do believe it goes a lot deeper than just the alignment of our company incentives with this committee and the American people. I believe we need to question the fundamental incentives that are in our product today. Every time someone opens up our service, every time someone opens up our app, we are implicitly incentivizing them to do something or not to do something and that extends all the way to our business and those answers that we get from asking that question are going to create massive shifts in how Twitter operates and I also believe how our industry operates so what worked 12 years ago does not work today it hasn't evolved fast enough but I think it's a layer many many many many layers deeper than these surface symptoms that we often find ourselves discussing miss"
+  },
+  {
+   "e": 4496.52,
+   "p": "heinrich",
+   "s": 4452.1,
+   "text": "Sandberg you you mentioned a number of things that if that would violate your standards for example hate speech advocacy of violence what about when we're dealing with real people authentic users intentionally spreading false information and obviously there are huge free speech implications there but for example what What if a real person, a U.S. citizen, says that victims of the mass shootings were actually actors, for example? Would that violate your standards? And if the answer is no, how should we, and by we I mean government and industry, deal with those very real challenges?"
+  },
+  {
+   "e": 4565.42,
+   "p": "sandberg",
+   "s": 4498.1,
+   "text": "Well, let me start by saying I find claims like that personally unbelievably upsetting. If you've been a victim or a parent of a victim, they deserve our full support. And finding the line between what is hate speech and what is mince for information is very, very difficult, especially if you're dedicated to expressing free expression. And sometimes free expression is expressing things you strongly disagree with. In the case of misinformation, what we do is we refer it to third-party fact-checkers. We don't think we should be the arbiter of what's true and what's false, and we think that's really important. Third-party fact-checkers then mark it as false. If it's marked as false, we dramatically decrease the distribution on our site. We warn you if you're about to share it. We warn you if you have shared it. And importantly, we show related articles next to that so people can see alternative facts. The fundamental view is that bad speech can often be countered by good speech. And if someone says something's not true and they say it incorrectly, someone else has the opportunity to say actually you're wrong this is true and that's what we're working on through our systems I"
+  },
+  {
+   "e": 4610.76,
+   "p": "heinrich",
+   "s": 4565.42,
+   "text": "think one of the things we found in 2016 is that we didn't have the transparency and the literacy to do what you just pointed out there to counter false speech with with accurate speech to understand how the speech was propagating in the digital public space what more do you think we should be doing to simply make the public more more literate about the fact that this information warfare is very real. It's going on all the time. It's not fake news. It's not a hoax. It's something we're all going to have to deal with that our kids, even playing platforms like Pokemon Go, may have to deal with as well. Do either of you have a quick opinion on that? And then my time will be expired. I apologize, Mr. Chair. I"
+  },
+  {
+   "e": 4634.54,
+   "p": "dorsey",
+   "s": 4610.76,
+   "text": "believe we need to point to where we see healthy participation and clearly mark what is healthy and what is unhealthy and also realize that not everyone is going to choose healthy participation in the short term, but how do we encourage healthy participation in order to increase their reach and also increase the value of what they're giving to that digital public square?"
+  },
+  {
+   "e": 5230.48,
+   "p": "burr",
+   "s": 4636.08,
+   "text": "This hearing stands in recess, subject to the call of the chair. call hearing back to order. Chair would recognize Senator Collins for questions."
+  },
+  {
+   "e": 5317.94,
+   "p": "collins",
+   "s": 5231.22,
+   "text": "Thank you, Mr. Chairman. First, let me thank you both for being here and also to express my outrage that your counterpart at Google is not at the table as well. Mr. Dorsey, as of January of this year, Twitter has taken down more than 3,800 Russian IRA accounts accounts that, by Twitter's own estimate, reached approximately 1.4 million people. One of those accounts purported to be under the control of the Tennessee GOP, although it was not. It was a Russian IRA account. It had more than 140,000 followers and would sometimes spread conspiracy theories and false claims of voter fraud my question to you is once you have taken down accounts that are linked to Russia these imposter accounts what do you do to notify the followers of those accounts that they have been following or engaged in in accounts that originated in Russia and are not what they appear to be?"
+  },
+  {
+   "e": 5369.94,
+   "p": "dorsey",
+   "s": 5318.36,
+   "text": "Thank you for the question. We simply haven't done enough. So we don't have, in this particular case, we don't have enough communication going out in terms of what was seen and what was tweeted and what people were falling into. We do believe transparency is a big part of where we need the most work and improvement. And it's not just with our external communications. It's actually within the product and the service itself. We need to meet people where they are. And if we determine that people are subject to any falsehoods or manipulation of any sort, we do need to provide them the full context of that. And this is an area of improvement for us and something that we're going to be diligent to fix. I"
+  },
+  {
+   "e": 5425.34,
+   "p": "collins",
+   "s": 5369.94,
+   "text": "think this is critically important. If a follower just gets a message that says this Twitter account is no longer available, that does not alert the individual that he or she has been receiving messages, tweets from a Russian entity whose goal is to undermine public confidence in elected officials. and our democratic institutions so I really think we need something more than even the tombstone or or something else we need to tell people that they were taken in or victims innocent victims of a foreign influence campaign miss Ms. Sandberg, let me ask you the same question. What is Facebook doing?"
+  },
+  {
+   "e": 5453.68,
+   "p": "sandberg",
+   "s": 5427.38,
+   "text": "We agree with you that people need to know. So we've been discussing these publicly as well as in specific cases notifying people. So we notified people directly if they had liked or had liked the original IRA accounts. Most recently when there was an event that was going to be happening in Washington, that inauthentic accounts, We notified all the people who either RSVP'd to that event or who said they were interested in possibly going to that event."
+  },
+  {
+   "e": 5555.32,
+   "p": "collins",
+   "s": 5454.48,
+   "text": "Thank you. That was the night to defeat the right or something like that, as I recall. Mr. Dorsey, back to you. Clemson University researchers and others have shown that these Russian IRA accounts target specific leaders and social movements across the political spectrum. And again, the goal of the Russians, the Iranians, anyone else who's involved in this influence campaign is to undermine the public's confidence in political leaders and weaken our democratic institutions and turn us against one another. Well, I learned not from Twitter but from Clemson University that I was one of those targeted leaders and that there were 279 Russian-generated tweets tweets that targeted me that had gone to as many as 363,000 followers. So why doesn't Twitter notify individuals like me that we have been targeted by foreign adversaries? I shouldn't find out from looking at Clemson University's database and working with their researchers. It seems to me that once you determine that, you should notify the people who are the targets. I"
+  },
+  {
+   "e": 5619.74,
+   "p": "dorsey",
+   "s": 5555.32,
+   "text": "agree. It's unacceptable. And we, as I said earlier, we want to find ways to work more openly, not just with our peer companies, but with researchers and universities and also law enforcement, because they all bring a different perspective to our work and can see our work in a very different light and we are going to do, we're going to do our best to make sure that we catch everything and we inform people when it affects them, but we are not going to catch everything. So it is useful to have external partnership and work with them to make sure that we're delivering a message in a uniform manner where people actually are without requiring them to find a new channel to get that information. So, this is where a lot of our thinking is going and a lot of our work is going, but we recognize we need to communicate more directly where people are on our service, and we also recognize that we're not going to be able to catch everything alone, so we need to develop better partnerships in order to do that."
+  },
+  {
+   "e": 5674.92,
+   "p": "collins",
+   "s": 5620.16,
+   "text": "I would close my questioning by encouraging both of you to work more closely with academia, academia, with our government, the Clemson University researchers have done extraordinary work, but they have said that they've been provided data that it's only within the last three years, which does not allow them to do the kind of analysis that they'd like to do. And that's probably because of the new European Union privacy laws, but the EU has provided provided research exemptions. So I hope that you will commit to providing data that goes beyond that three-year window to researchers who are looking into Russian influence efforts on your platforms. Thank you. Senator"
+  },
+  {
+   "e": 5675.34,
+   "p": "burr",
+   "s": 5674.92,
+   "text": "Harris."
+  },
+  {
+   "e": 5766.62,
+   "p": "harris",
+   "s": 5680.5,
+   "text": "Thank you, Mr. Chairman, for accommodating me. I'm in another hearing, as you know. Good morning, and to the invisible witness, good morning to you. So I have a few questions for Ms. Sandberg. On November 2, 2017, your company's general counsel testified in front of this intelligence committee on Russian interference, and I asked a few questions. I asked, how much money did you make, and this is of the representative from both Facebook and Twitter, both of your general counsels were here. And I asked, how much money did you make from legitimate advertising that ran alongside the Russian propaganda? The Twitter general counsel said, quote, we haven't done the analysis, but we'll follow up with you and work on that. And the Facebook general counsel said the same is true for Facebook. Again, I asked Facebook CEO Mark Zuckerberg on April 10, 2018, and he said the, quote, Internet Research Agency, the Russian firm ran about $100,000 worth of ads. Following the hearing, I asked Facebook the same question in writing. And on June 8, 2018, we received a response that said, quote, we believe the annual revenue that is attributable to inauthentic or false accounts is immaterial. So my question is, what did you mean by immaterial? Because I'm a bit confused about the use of that term in this context."
+  },
+  {
+   "e": 5817.94,
+   "p": "sandberg",
+   "s": 5767.48,
+   "text": "So thank you for the question. So again, we believe the total of the ad spending that we have found is about $100,000. And so the question you're asking is, with the inorganic content, I believe, what is the possible revenue we could have made? So here's the best way I can think of to estimate that, which is that we believe between 2015 and 2017, up to 150 million people may have have seen the IRA ads or organic content in our service. And the way our service works is ads don't run attached to any specific piece of content, but they're scattered throughout the content. This is equivalent to 0.004% of content in News Feed, and that was why they would say it was immaterial to our earnings. But I really want to say that from our point of view, Senator Harris, any amount is too much."
+  },
+  {
+   "e": 5831.48,
+   "p": "harris",
+   "s": 5818.54,
+   "text": "But if I may, just so I'm clear about your response. So are you saying that then the revenue generated was 0.004% of your annual revenue? Because,"
+  },
+  {
+   "e": 5831.62,
+   "p": "sandberg",
+   "s": 5831.48,
+   "text": "of"
+  },
+  {
+   "e": 5833.04,
+   "p": "harris",
+   "s": 5831.62,
+   "text": "course, that would not be immaterial."
+  },
+  {
+   "e": 5834.66,
+   "p": "sandberg",
+   "s": 5834.14,
+   "text": "So,"
+  },
+  {
+   "e": 5835.18,
+   "p": "harris",
+   "s": 5834.66,
+   "text": "again,"
+  },
+  {
+   "e": 5840.06,
+   "p": "sandberg",
+   "s": 5835.42,
+   "text": "the ads are not attached to any piece of content. So what metric"
+  },
+  {
+   "e": 5840.4,
+   "p": "harris",
+   "s": 5840.06,
+   "text": "then,"
+  },
+  {
+   "e": 5840.94,
+   "p": "sandberg",
+   "s": 5840.48,
+   "text": "if you can"
+  },
+  {
+   "e": 5841.12,
+   "p": "harris",
+   "s": 5840.94,
+   "text": "just"
+  },
+  {
+   "e": 5842.1,
+   "p": "sandberg",
+   "s": 5841.12,
+   "text": "help me with that, What"
+  },
+  {
+   "e": 5854.7,
+   "p": "harris",
+   "s": 5842.1,
+   "text": "metric are you using to calculate the revenue that was generated associated with those ads? And what is the dollar amount that is associated then with that metric?"
+  },
+  {
+   "e": 5856.82,
+   "p": "sandberg",
+   "s": 5855.04,
+   "text": "Right. So the reason we can't"
+  },
+  {
+   "e": 5857.04,
+   "p": "harris",
+   "s": 5856.82,
+   "text": "answer"
+  },
+  {
+   "e": 5898.86,
+   "p": "sandberg",
+   "s": 5857.04,
+   "text": "the question to your satisfaction is that ads are not organic content. Ads don't run within organic content on our service. So there is actually no way to firmly ascertain how much ads are attached to how much organic content. It's not how it works. In trying to answer what percentage of the organic content... But what percentage of the content on Facebook is inorganic? I don't have that specific answer, but we can come back to you with that. Would you say it's the majority or an insignificant amount? What percentage? You must know. If you ask what are inauthentic accounts on Facebook, we believe at any point in time it's 3% to 4% of accounts. But that's not the same answer as inorganic"
+  },
+  {
+   "e": 5899.4,
+   "p": "harris",
+   "s": 5898.86,
+   "text": "content"
+  },
+  {
+   "e": 5899.76,
+   "p": "sandberg",
+   "s": 5899.4,
+   "text": "because"
+  },
+  {
+   "e": 5900.58,
+   "p": "harris",
+   "s": 5899.76,
+   "text": "some accounts"
+  },
+  {
+   "e": 5900.94,
+   "p": "sandberg",
+   "s": 5900.58,
+   "text": "generate"
+  },
+  {
+   "e": 5905.82,
+   "p": "harris",
+   "s": 5900.94,
+   "text": "more content than others. I agree. So what percentage of your content is inorganic?"
+  },
+  {
+   "e": 5909.64,
+   "p": "sandberg",
+   "s": 5906.66,
+   "text": "Again, we don't know. I can follow up with the answer to that. Okay,"
+  },
+  {
+   "e": 5932.46,
+   "p": "harris",
+   "s": 5909.7,
+   "text": "please. That'd be great. And then your company's business model is obviously, it's complex, but benefits from increased user engagement, and that results, of course, in an increased revenue. So simply put, the more people that use your platform, platform, the more they are exposed to third-party ads, the more revenue you generate. Would you agree with that?"
+  },
+  {
+   "e": 5937.64,
+   "p": "sandberg",
+   "s": 5935.06,
+   "text": "Can you repeat? I just want to make sure I got it exactly right."
+  },
+  {
+   "e": 5947.88,
+   "p": "harris",
+   "s": 5938.14,
+   "text": "So the more user engagement will result, and the more then that they are exposed to third-party ads, the more that will increase your revenue. So the more users"
+  },
+  {
+   "e": 5948.06,
+   "p": "sandberg",
+   "s": 5947.88,
+   "text": "that"
+  },
+  {
+   "e": 5948.74,
+   "p": "harris",
+   "s": 5948.06,
+   "text": "are on your platform."
+  },
+  {
+   "e": 5963.92,
+   "p": "sandberg",
+   "s": 5949.08,
+   "text": "Yes. But only, I think, when they see really authentic content. Because I think in the the short run and over the long run, it doesn't benefit us to have anything inauthentic on our platform. That makes sense. In fact, in the first quarter"
+  },
+  {
+   "e": 5988.44,
+   "p": "harris",
+   "s": 5963.92,
+   "text": "of 2018, the number of daily active users on Facebook rose 13 percent, I'm told, and corresponding ad revenue grew by half to $11.79 billion. Does that sound correct to you? Sounds correct. And then would you agree, that I think it's an obvious point, that the more people that engage on the platform, the more potential there is for revenue generation for Facebook."
+  },
+  {
+   "e": 5994.06,
+   "p": "sandberg",
+   "s": 5988.8,
+   "text": "Yes, Senator. But again, only when the content is authentic. I appreciate that point. And"
+  },
+  {
+   "e": 6058.02,
+   "p": "harris",
+   "s": 5994.06,
+   "text": "so a concern that many have is how you can reconcile an incentive to create and increase your user engagement when the content that generates a lot of engagement is often inflammatory and hateful. So, for example, Lisa Marie Nordette, a researcher at Oxford Internet Institute, she says, quote, the content that is the most misleading or conspiratorial, that's what's generating the most discussion and the most engagement. And that's what the algorithm is designed to respond to. So my concern is that according to Facebook's community standards, you do not allow hate speech on Facebook. However, contrary to what we've seen, on June 28, 2017, ProPublica report found that Facebook's training materials instructed reviewers to delete hate speech targeting white men, but not against black children, because black children are not a protected class. Do you know anything about that, and can you talk to me about"
+  },
+  {
+   "e": 6072.1,
+   "p": "sandberg",
+   "s": 6058.02,
+   "text": "that? I do, and what that was was, I think, a bad policy that's been changed, but it wasn't saying that black children— it was saying that children—it was saying that different groups weren't looked at the same way, and we fixed it."
+  },
+  {
+   "e": 6072.32,
+   "p": "harris",
+   "s": 6072.24,
+   "text": "But"
+  },
+  {
+   "e": 6073.18,
+   "p": "sandberg",
+   "s": 6072.32,
+   "text": "isn't that the concern"
+  },
+  {
+   "e": 6076.26,
+   "p": "harris",
+   "s": 6073.18,
+   "text": "with hate, period, that not everyone is looked at the same way?"
+  },
+  {
+   "e": 6102.78,
+   "p": "sandberg",
+   "s": 6076.54,
+   "text": "Well, hate speech is against our policies, and we take strong measures to take it down. We also publish publicly what our hate speech standards are. we care tremendously about civil rights we have worked very closely with civil rights groups to find hate speech on our platform and take it down so when did you address that policy I'm glad to hear you have when that addressed when it came out and again that policy was badly written bad example and not a"
+  },
+  {
+   "e": 6112.92,
+   "p": "harris",
+   "s": 6102.78,
+   "text": "real policy the report that I'm aware of was from June of 2017 was the policy changed as after that report or before that report"
+  },
+  {
+   "e": 6122.9,
+   "p": "sandberg",
+   "s": 6112.92,
+   "text": "from ProPublica I can get back to you on the specifics of when that would have happened. You're not aware of when it happened? I don't remember the exact date. Do you remember the year? Well,"
+  },
+  {
+   "e": 6128.54,
+   "p": "harris",
+   "s": 6122.94,
+   "text": "you just said it was 2017. That was of the, so do you believe it was 2017 that the policy changed? Sounds like it was."
+  },
+  {
+   "e": 6129.02,
+   "p": "sandberg",
+   "s": 6128.76,
+   "text": "Okay."
+  },
+  {
+   "e": 6143.42,
+   "p": "harris",
+   "s": 6130.84,
+   "text": "And what is Facebook's official stance on then hate speech regarding so-called and legally defined unprotected classes, such as children? room. So"
+  },
+  {
+   "e": 6163.26,
+   "p": "sandberg",
+   "s": 6143.42,
+   "text": "hate speech is not allowed on our platform and hate speech is, you know, important in every way. And we care a lot that our platform is a safe community. When people come to Facebook to share, they're coming because they want to connect on the issues that matter them. So have you removed the requirement that you will only"
+  },
+  {
+   "e": 6174.1,
+   "p": "harris",
+   "s": 6163.26,
+   "text": "protect with your hate speech policy policy those classes of people that have been designated as protected classes in a legal context? Is that no longer the policy of"
+  },
+  {
+   "e": 6174.22,
+   "p": "sandberg",
+   "s": 6174.1,
+   "text": "Facebook?"
+  },
+  {
+   "e": 6175.6,
+   "p": "harris",
+   "s": 6175.22,
+   "text": "I"
+  },
+  {
+   "e": 6185.08,
+   "p": "sandberg",
+   "s": 6175.6,
+   "text": "know that our hate speech policies go beyond the legal classifications, and they are all public, and we can get back to you on any of that. It's all publicly available. Okay, thank you so much. Thank you,"
+  },
+  {
+   "e": 6185.48,
+   "p": "harris",
+   "s": 6185.08,
+   "text": "Mr. Chairman."
+  },
+  {
+   "e": 6204.78,
+   "p": "blunt",
+   "s": 6185.66,
+   "text": "Senator Blunt. Thank you, Chairman. Mr. Dorsey, in Wired Magazine last week had an article that said that you'd admitted having to rethink fundamental aspects of Twitter. Would that be an accurate reflection of where you've been the last year?"
+  },
+  {
+   "e": 6212.24,
+   "p": "dorsey",
+   "s": 6205.12,
+   "text": "Yes, we are rethinking the incentives that our service is giving to people and"
+  },
+  {
+   "e": 6212.46,
+   "p": "blunt",
+   "s": 6212.24,
+   "text": "what"
+  },
+  {
+   "e": 6213.0,
+   "p": "dorsey",
+   "s": 6212.46,
+   "text": "what"
+  },
+  {
+   "e": 6220.98,
+   "p": "blunt",
+   "s": 6213.0,
+   "text": "would be the biggest area where you're trying to rethink how you thought this was going to work out and the way it's turned out to be"
+  },
+  {
+   "e": 6222.26,
+   "p": "dorsey",
+   "s": 6220.98,
+   "text": "well"
+  },
+  {
+   "e": 6223.44,
+   "p": "reed",
+   "s": 6222.26,
+   "text": "and"
+  },
+  {
+   "e": 6309.18,
+   "p": "dorsey",
+   "s": 6223.44,
+   "text": "and this is pretty far reaching so we're still in the process of doing this work but when we created the service 12 years ago we had this concept of followers and we made the number of followers big and bold and a very simple but noticeable font. And just that decision alone has incentivized people to want to grow that number, to increase that number. And the question we're now asking, is that necessarily the right incentive? Is the number of followers you have really a proxy for how much you contribute to Twitter into this digital public square, and we don't believe it is. But that's just one question. The way we lay out our buttons on the bottom of every tweet in a reply and a retweet in a like, that also implies an incentive and a point of view that we're taking that we want to encourage people to do. So as we think about serving the public conversation, As we think about our singular priority of increasing the health of that public conversation, we are not going to be able to do long-term work unless we are looking at the incentives that our product is telling people to do every single day. All"
+  },
+  {
+   "e": 6351.9,
+   "p": "blunt",
+   "s": 6309.18,
+   "text": "right. That's helpful. Thank you. Senator Collins asked her last question. I didn't really quite get the answer to that question, but I think what she was asking is a question I had also, which was in the interest of transparency and public education and looking at things available to researchers and policymakers. makers um are you willing to archive suspended accounts so that people can look back at those and would that be a period of i think three years was part of the question she asked give me a little better more specific answer you didn't have time to answer that and i'd like you to have time to answer that"
+  },
+  {
+   "e": 6372.8,
+   "p": "dorsey",
+   "s": 6351.9,
+   "text": "we we are looking at um things like a transparency report we we put out a transparency report around terrorism, but we're looking at expanding that transparency report around suspensions of any account. We are still coming up with the details of what this will look like and what it will include. As"
+  },
+  {
+   "e": 6394.3,
+   "p": "blunt",
+   "s": 6372.8,
+   "text": "opposed to just a transparency report, are you willing to archive some of this where you may not be reporting on it at the time, but someone could look three years down the road and try to do an analysis of why that information was out there the way it was and how it fit into your overall policy of taking whatever action you're taking?"
+  },
+  {
+   "e": 6403.64,
+   "p": "dorsey",
+   "s": 6394.58,
+   "text": "I think it's a great idea to show the historical public record. I just need to understand what the legal implications are, and we can get back to you on that."
+  },
+  {
+   "e": 6439.92,
+   "p": "blunt",
+   "s": 6403.78,
+   "text": "I may come back with a question if I have time on legal implications generally. I think for both of your companies, who have been pretty forward-leaning in the last couple of months, as this conversation has moved pretty dramatically, the business implications, the liability implications of what we're asking you to do are pretty great. But let me see if I can get a couple of Facebook questions in first. Ms. Sandberg, does Facebook differentiate between foreign and domestic influence operations when deciding whether to take down a page or remove an account from the platform?"
+  },
+  {
+   "e": 6453.16,
+   "p": "sandberg",
+   "s": 6440.64,
+   "text": "Our focus is on inauthenticity. So if something is inauthentic, whether it's trying to influence domestically or trying to influence on a foreign basis, and actually a lot more of the activity is domestic, we take it down."
+  },
+  {
+   "e": 6458.4,
+   "p": "blunt",
+   "s": 6453.3,
+   "text": "You take it down indiscriminate, whether it's a foreign influencer or a domestic influencer."
+  },
+  {
+   "e": 6475.04,
+   "p": "sandberg",
+   "s": 6458.5,
+   "text": "And you saw that with the IRA. With the IRA accounts, the original ones for our election were targeted at the United States. But then there were another other 270 accounts that were almost all targeted in Russia or were Russian speakers in nearby languages. So a lot of those were domestic and those are down."
+  },
+  {
+   "e": 6524.08,
+   "p": "blunt",
+   "s": 6475.42,
+   "text": "Well, as Ben mentioned several times, and I think appropriately, so Google is not here today, but the two of you are. And Ms. Sandberg, again, just what seems like a long time ago, but only a few months since Mr. Zuckerberg was here testifying before Congress. It seems like to me that Facebook has been pretty active in finding and taking down things that should not have been out there. The recent Iranian takedown, the Russian things that have been taken down. Do you want to talk a little bit? What's the big challenge about being at the forefront of trying to figure this out from a business perspective or a liability perspective, either one, then I'm going to come to Mr. Dorsey with the same question."
+  },
+  {
+   "e": 6570.34,
+   "p": "sandberg",
+   "s": 6525.6,
+   "text": "Well, I really appreciate what you said because we have been investing very heavily in people, in our systems, in decreasing the dissemination of fake news, in transparency, and I think that's what you're seeing pay off. I think we've all said in the private meetings we had as well as this public discussion that tighter coordination really helps us. If you look at our recent takedowns, some of it was information we found ourselves, some of it were hints we got from law enforcement, some of it are information we can share with other companies. And so this is a big threat, and our opponents are going to keep getting better, and we have to get better, and we have to stay ahead. And the more we can all work together, the better off we're going to be, and that's why I really appreciate the spirit with which this hearing this morning is taking place. And"
+  },
+  {
+   "e": 6587.06,
+   "p": "blunt",
+   "s": 6570.34,
+   "text": "how does the how does the takedown practice work where legitimate accounts are sold then maybe and repurposed by others? How do you how do you keep what's your what are you looking at there as a challenge?"
+  },
+  {
+   "e": 6608.86,
+   "p": "sandberg",
+   "s": 6587.58,
+   "text": "So our policy is inauthenticity. If you are an inauthentic account, if you are pretending to be someone you're not, you come down. if you have touched the account of someone who is authentic then we would leave the authentic account up but in cases like i was answering answering with senator collins if you are an authentic person who rsvp'd to an event that's not authentic we would let you know okay"
+  },
+  {
+   "e": 6625.9,
+   "p": "blunt",
+   "s": 6608.86,
+   "text": "thank you for that okay mr darcy back to that other question from a business and legal liability standpoint what what is what's the downside of being out there where you are now trying to that every day implement policies that nobody's ever implemented before?"
+  },
+  {
+   "e": 6726.6,
+   "p": "dorsey",
+   "s": 6629.42,
+   "text": "So I think there are a number of short-term risks, but we believe that the only way that we will grow and thrive as a company is by increasing the health of this digital public square that we're helping to build. um we we also benefit as cheryl mentioned from tighter collaboration and tighter partnership we've really strengthened our partnership with our government agencies since 2016 there are a few areas that we would like to see more strength we would like a more regular cadence of meetings with our law enforcement partnerships we would love to understand the secular trends that they are aware of and seeing in our peer companies or other mediums or more broadly that would inform us about how to act much faster. And we would appreciate as much as we can consolidating to a single point of contact so that we are not bouncing between multiple agencies to do our work. so that is what we found in attempting to do a lot of this new policy and work in terms of partnership but but ultimately it comes back to we need to build our technologies to recognize new patterns of behavior and new patterns of attack and understand what they actually mean and then ideally get some help from our law enforcement partners to understand the intent and to understand the motivations behind it."
+  },
+  {
+   "e": 6730.62,
+   "p": "blunt",
+   "s": 6726.64,
+   "text": "Thank you, Mr. Orsi. I'm sure my time is up. Thank you, Chairman. Senator King."
+  },
+  {
+   "e": 6853.44,
+   "p": "king",
+   "s": 6731.86,
+   "text": "Thank you, Mr. Chairman, and I want to also thank our witnesses, and thank you to your companies and your policymakers for making really great strides in the last year. As many of the people have talked about, we were all on our heels a year ago on this subject, and this has emerged as one of the most important parts of this committee's investigation. It seems to me that we're sort of – I try to focus what we're after here, and we're after the heart of democracy. Ms. Sandberg, you said the heart of democracy was free and fair elections. I would argue that the heart of free and fair elections is information, and that's really what we're talking about is getting information to people in a democratic setting And also on all kinds of other topics, birthdays and everything else. But that's what we're talking about here. There are three ways to defend ourselves, it seems to me. One is better consumer discrimination about what they're seeing. The second is deterrence, which hasn't been mentioned here, that our adversaries need to understand that there's a price to be paid for trying to manipulate our society and our democracy. And the third is technical, and that's mostly what we've been talking about. I had an experience, ironically, a couple of months before the 2016 election meeting here in this building with a group of people from Lithuania, Estonia, and Latvia, who have been experiencing Russian interference with their elections and their propaganda, their information for years. And I said, how do you defend yourself? You can't unplug the Internet. You can't turn off the TV station. The most interesting thing they said was, universally, the best defense is for the people to know it's happening and I would like from each of you a some thoughts and hopefully a commitment to educating your users about the potential for abuse of the very medium that they're putting their trust in miss amber we"
+  },
+  {
+   "e": 6885.2,
+   "p": "sandberg",
+   "s": 6853.44,
+   "text": "really agree with you and we've done this broadly and we're going to continue to do more so we've worked on media literacy programs we've worked on programs and public public service announcements around the world that help people discern this is real news, this is not, and help people be educated. I think one of the most important things we're doing is that once a piece of content has been rated as false by our third-party fact-checkers, if you're about to share it, we warn you right there, hey, this has been rated as false. And so you are educated as you are about to take that critical step."
+  },
+  {
+   "e": 6894.5,
+   "p": "king",
+   "s": 6885.84,
+   "text": "Mr. Dorsey, I hope you're doing the same to educate your users as to the potential that they can be misled on your platform."
+  },
+  {
+   "e": 6944.86,
+   "p": "dorsey",
+   "s": 6895.48,
+   "text": "Yeah, and to be frank, we haven't done a good job at this in the past. And I think the reason why is because we haven't met our customers where they are in terms of actually when they're using the product and adding more context there. We do benefit on Twitter that we have this amazing constituency of journalists globally using our service every single day, and they often, with a high degree of velocity, call out infactual information. We don't do a great job at giving them the best tools and context to do that work, and we think there's a lot of improvements we can make to amplify their content and their messaging so that people can see what is happening with that context."
+  },
+  {
+   "e": 7020.98,
+   "p": "king",
+   "s": 6945.0,
+   "text": "If that can be amplified and underlined, it can become a self-healing process whereby the response immediately responds to false or misleading information. Deterrence I'm not going to spend a lot of time on except to say that many of us believe that one of the great gaps in our defenses against election interference and interference in our democracy is the fact that our adversaries feel no pain if they do so, that we have to develop a doctrine of cyber deterrence just as we have doctrines of military deterrence, and that's a gap, and that's something that we're working on both here in armed services and other places. Let me talk about the technical for a minute. it. How about feedback from users? And Ms. Sandberg, you testify that you have third-party fact-checkers. Also, would it be useful to have more in the way of ratings and, you know, the eBay sellers? You have rating process and number of stars and those kinds of things. Is there more you could do there to alert people as to the validity and the trustworthiness of what they're seeing?"
+  },
+  {
+   "e": 7048.6,
+   "p": "sandberg",
+   "s": 7021.92,
+   "text": "Senator, the most important determinant of what anyone sees on Facebook are decisions they make. So I choose my friends, you choose yours. I choose the news publications I follow, you choose yours. And that's why your newsfeed is so different from mine. And so, yes, if you don't want to follow someone, if you don't want to like a page, we encourage you to do that. We also make it very easy to unfollow on our site. So if I don't believe what you're saying anymore, I don't have to receive it. But"
+  },
+  {
+   "e": 7063.06,
+   "p": "king",
+   "s": 7048.6,
+   "text": "I'm talking about alerting a viewer to or a reader to something that's come across on their news feed that has been found manifestly false or misleading, a banner, a note, a star?"
+  },
+  {
+   "e": 7072.68,
+   "p": "sandberg",
+   "s": 7064.52,
+   "text": "We do that through related articles. We note that this has been rated as false, and here's a related article which would give you other facts that you could consider."
+  },
+  {
+   "e": 7125.1,
+   "p": "king",
+   "s": 7072.88,
+   "text": "One of the things that we've been talking about here, and Senator Rubio has been a leader in discussing this, This is what we call deep fake, as I'm sure you're aware, the ability to manipulate video to the point where it basically conveys a reality that isn't real. Is there a technological way that you can determine that a video has been manipulated in that way and tag it so that people on Facebook, if they see a video, it'll be tagged, warning. This has been manipulated in a way that may be misleading. That's a question you may want to take under advisement, but it seems to me, again, this is an area, this is a new area that's going to get more and more serious, I'm afraid. And again, what I'm trying to do is give the consumer the maximum amount of information."
+  },
+  {
+   "e": 7141.08,
+   "p": "sandberg",
+   "s": 7127.2,
+   "text": "We agree with you. Deepfakes is a new area, and we know people are going to continue to find new ones. And as always, we're going to do a combination of investing in technology and investing in people so that people can see authentic information on our service."
+  },
+  {
+   "e": 7196.66,
+   "p": "king",
+   "s": 7141.34,
+   "text": "As you're thinking about these cures, I hope you'll continuously come back to the idea that what we need to do is give people more information. I must say I'm a little uncomfortable with where the line is between taking down misleading or fake information and taking down what someone else may consider legitimate information in the marketplace of ideas Jefferson said we can tolerate error as long as his truth is left free to combat it we have to be sure that people that we're not censoring but at the same time we're providing our customers our users your users with information that they can the context I think is the word you use they they can have context for what it is that they're seeing. I'd hate to see your platforms become political in the sense that you're censoring one side or the other of any given debate. Mr. Dorsey?"
+  },
+  {
+   "e": 7258.0,
+   "p": "dorsey",
+   "s": 7197.74,
+   "text": "So, yeah, we absolutely agree. We, you know, as we are building a digital public square, we do believe expectations follow that, and that is a default to freedom of expression and opinion and we need to understand when that default interferes with other fundamental human rights such as physical security or privacy and what the adverse impact on those fundamental human rights are and I do believe that context does matter in this case we had a case of voter suppression around 2016 2016 that was tweeted out. And we are happy to say that organically, the number of impressions that were calling it out as fake were eight times that of the reach of the original tweet. That's not to say that we can rely on that, but asking the question how we make that more possible and how we do it at velocity is the right one to ask."
+  },
+  {
+   "e": 7281.98,
+   "p": "king",
+   "s": 7258.14,
+   "text": "That's the self-healing aspect. Thank you both very much and if you have further thoughts as you're flying home about technical ways you can increase the information available to your users through tags ratings stars whatever please share them with us and we'll look forward to working with you on this on this problem that is one that's important to our country thank you very much Senator Lankford hey"
+  },
+  {
+   "e": 7360.24,
+   "p": "lankford",
+   "s": 7281.98,
+   "text": "mr. chairman I want to follow up on a statement that senator King was mentioning as well about deepfakes and that's something I've spoken to both of you about before in the past. It is a challenge for us and I would just reiterate some of the things that he was saying publicly when it's the possibility and now the opportunity to be able to create video that looks strikingly real but none of it is actually real all of its computer generated that is a very different day for video sharing in the days ahead and I know as you all have attacked issues like child pornography and other things on your platforms in the past y'all will aggressively go after these things we're just telling you we're counting on it and because Americans typically can trust what they see and suddenly in video they can no longer trust what they see because the opportunity to be able to create video that's entirely different than anything in reality has now actually come so I appreciate your engagement on that I want to talk to you a little bit that's mr. Dorsey about following up some things that Senator Blunt had mentioned as well about about suspended accounts. When you suspend an account, obviously there's information that's still there. Do you archive all of that information to be able to maintain for a suspended account? This is an account that we determined is either from a foreign actor, hostile actor, or is inappropriate, not an authorized user. Is that something you hold that information so you can maintain it?"
+  },
+  {
+   "e": 7369.14,
+   "p": "dorsey",
+   "s": 7360.58,
+   "text": "I need to follow up with you on the exact details of our policies, but I believe we do, especially in regards to any law enforcement action. Terrific."
+  },
+  {
+   "e": 7375.82,
+   "p": "lankford",
+   "s": 7369.14,
+   "text": "For Facebook, what is the practice when you suspend an account and say this is not an authorized user or we think this is a foreign or hostile user?"
+  },
+  {
+   "e": 7382.94,
+   "p": "sandberg",
+   "s": 7376.36,
+   "text": "If we have any suspicion that it's a foreign or hostile user, we would keep the information to be able to do further investigation."
+  },
+  {
+   "e": 7420.22,
+   "p": "lankford",
+   "s": 7383.46,
+   "text": "So then the question is, is the investigation internal for you all? Or obviously if law enforcement subpoenas that and comes to you and says, I have subpoenaed to come get that information, that's a whole different issue. But is that something you do in your own investigation because as I'm sure you've seen in the past Some users in will create a fake account or some sort of hostile accounts that comes down They'll create another one and then there's some similarities and where they go in directions and relationships Do you maintain that data? To be able to make sure that you're well prepared and educated for when they may come back to be aware of that again For Twitter, what is that mission mr. Storrs? So"
+  },
+  {
+   "e": 7452.12,
+   "p": "dorsey",
+   "s": 7420.22,
+   "text": "we do do our own internal investigations, and we are benefited anytime our peers recognize something, and we do share that data so that we can check our own systems for similar vectors or similar accounts and also work with law enforcement to understand the intent. If there is a request to allow an account to lay dormant by law enforcement, we will allow that to happen and work with them to make sure that we are tracking it accordingly."
+  },
+  {
+   "e": 7479.54,
+   "p": "lankford",
+   "s": 7453.2,
+   "text": "Mr. Dorsey, the main thing I'm trying to identify, though, is let's say it happened in 2017. You identified an account that you suspended and said this is a problem area or an unauthorized user or whatever it may be. You take that count off. Do you maintain that information? And so a year later, if somebody comes back with a similar profile, you can still track it and say this is the same as what we've seen before. and it's going to take additional steps for you to get back on board or ways to be able to track their initial connections?"
+  },
+  {
+   "e": 7492.82,
+   "p": "dorsey",
+   "s": 7479.74,
+   "text": "I'm sorry, yes, we do maintain that information, and we have a ban evasion policy. So if someone is trying to evade a ban or suspension, no matter what the time frame, we can take action on those accounts as well. Okay. Ms. Sandberg?"
+  },
+  {
+   "e": 7505.26,
+   "p": "sandberg",
+   "s": 7493.88,
+   "text": "If we have any suspicion that this would be engaged in foreign or domestic inauthentic activity or we have law enforcement interaction on it, we would keep that information."
+  },
+  {
+   "e": 7554.5,
+   "p": "lankford",
+   "s": 7505.8,
+   "text": "Okay. Ms. Dorsey, you and I have spoken on this as well about data. And the business model for both of you is obviously it's a free platform for everyone to use, but obviously data and advertising and all those things are very helpful just in keeping your business open and keeping employees paid. That's a given, and everyone understands that when they join that platform and that conversation. But for data in particular, how do you make sure that anyone anyone who purchases into data or gets access to that uses it for its stated purpose rather than using it to either sell to a third party or to open up as a shell company and say they're using it for one purpose, but they actually use it for a foreign purpose or direction to be able to track real-time activity of Americans? How do you assure that companies that are purchasing into that opportunity to have that data are actually fulfilling and using it as they stated they would? MR."
+  },
+  {
+   "e": 7623.4,
+   "p": "dorsey",
+   "s": 7554.74,
+   "text": "Well, there's a few things here. First and foremost, we're a little bit different than our peers in that all of our data is public by default. So when we sell data, what we're selling is speed and comprehensiveness. So you're actually purchasing either insights or a real-time streaming product. In order to purchase that, you have to go through a very strict know-your-customer policy that we enact and then we audit every single year. we do we if if we have any indication that there is suspicious activity happening that is an opportunity for us to reach out to law enforcement with the sole purpose of trying to understand the intent that is um that is the thing that we are not always going to be able to infer from us looking at the relationship you mentioned you know setting up companies that potentially are are in front of governments that is not information that we would necessarily have and that is where we are dependent upon the intelligence to inform us so that we can take stronger action"
+  },
+  {
+   "e": 7624.64,
+   "p": "lankford",
+   "s": 7623.4,
+   "text": "so"
+  },
+  {
+   "e": 7625.08,
+   "p": "dorsey",
+   "s": 7624.64,
+   "text": "how"
+  },
+  {
+   "e": 7641.22,
+   "p": "lankford",
+   "s": 7625.08,
+   "text": "do you determine or what relation is an initial relationship but there's not a follow-up after that after after that rapid access as you dictate on that after that is determined is there any way to check in on those companies to be able to make sure they're actually fulfilling your terms of service."
+  },
+  {
+   "e": 7647.48,
+   "p": "dorsey",
+   "s": 7641.54,
+   "text": "Absolutely, and we do it every year on a regular basis, but if we see anything suspicious at any point in time, we'll reach out directly."
+  },
+  {
+   "e": 7658.46,
+   "p": "lankford",
+   "s": 7648.12,
+   "text": "Okay. Ms. Simmer, tell me a little bit about WhatsApp. WhatsApp has been a feature of Facebook for a while. How's the encryption going on that? What's the relationship now with WhatsApp, and what do you anticipate in the days ahead?"
+  },
+  {
+   "e": 7677.52,
+   "p": "sandberg",
+   "s": 7660.02,
+   "text": "We are strong believers in encryption. Encryption helps keep people safe. It secures our banking system. It secures the security of private messages, and consumers rely on it and depend And so we're very committed to encryption in WhatsApp and continuing to protect the data and information of our users."
+  },
+  {
+   "e": 7681.52,
+   "p": "lankford",
+   "s": 7677.86,
+   "text": "So that encryption is end-to-end at this point still on the WhatsApp platform?"
+  },
+  {
+   "e": 7685.12,
+   "p": "sandberg",
+   "s": 7681.96,
+   "text": "We'll get back to you on any technical details, but to my knowledge, it is."
+  },
+  {
+   "e": 7686.96,
+   "p": "lankford",
+   "s": 7685.32,
+   "text": "Okay. Thank you. I'll go back."
+  },
+  {
+   "e": 7689.0,
+   "p": "burr",
+   "s": 7688.24,
+   "text": "Senator Manchin."
+  },
+  {
+   "e": 7850.74,
+   "p": "manchin",
+   "s": 7690.26,
+   "text": "Thank you, Mr. Chairman. And Ms. Sandberg, Mr. Dorsey, I want to thank both of you for being here. And I grew up at an age without computers and social media, so I'm trying to get acclimated the best I can. I have seen how they've been used by my children and grandchildren and how much it helps connect people. I see an awful lot of good. I also have concerns with the Internet and social media, how it's been used against us. And I think you're hearing concerns from all of my fellow colleagues up here. It's an attempt to divide Americans, change our way of life, change our democracy as we know it, and it can be very devastating. My little state of West Virginia, my beautiful little state of West Virginia, with all the wonderful people, has been hit extremely hard by illicit drugs and pharmaceutical opiates. According to the recent Wired article, Aline Carey spent three years regularly reporting accounts illegally selling opiates on Instagram. And the practice was widespread on Facebook and Twitter as well. In many ways, the tools used by opiate dealers are similar to those adopted by other bad actors, including Russia, targets the vulnerable with ads that are easily circumventing the platforms, filters, and oversights, and using hashtags to gain attention of those interested. Last November, Facebook CEO Mark Zuckerberg said learning of the depths of the crisis was the biggest surprise eyes and really saddening to see, but it still took months to take measures to correct the problem while the people are still dying. According to the U.S. Code 230, formerly known as the Communications Decency Act of 1996, online service providers shall not be held civilly liable for content that a third party posts on their platform, and they shall not be treated as a publisher or speaker of the content. If we look at the example of drug overdose deaths, many prosecutors are increasingly treating the deaths as a homicide and looking to hold someone criminally accountable. There are now laws devised to hold drug dealers responsible for the death of victims using drugs they provided. And in some cases, they are charging friends, partners, siblings of the deceased. So my question to both of you would be, I've heard of a report that the details, the way drug dealers continue to use your platforms for illegal drug sales, to what extent do you bear responsibility for the death of a drug user if they overdosed on drugs received through your platform? Either one. I know it's a tough one."
+  },
+  {
+   "e": 7897.34,
+   "p": "sandberg",
+   "s": 7850.84,
+   "text": "I'm happy to go. This is really important to us. the opioid crisis has been devastating and takes the lives of people in our country and around the world. It's firmly against our policies to buy or sell any pharmaceuticals on Facebook and that includes opioid drugs. We rely on a combination of machines and people reporting to take things down and I think we've seen market improvements. We also took an additional step recently which is very important which is we're requiring treatment centers who want to to buy ads to be certified by a respected third party because another one of the problems has been that some treatment centers are actually doing harm and so we're requiring certification before they can purchase ads and they can try to reach people for treatment this"
+  },
+  {
+   "e": 7911.28,
+   "p": "dorsey",
+   "s": 7897.34,
+   "text": "is also prohibited on our service and we do have responsibility to fix it anytime we see it and we are looking deeply at how this information spreads and how the activity spreads so that we can shut it down before it spreads too far."
+  },
+  {
+   "e": 7953.26,
+   "p": "manchin",
+   "s": 7911.44,
+   "text": "I know I asked, the tough question was, do you all feel any responsibility because there has been a lot of people that have been affected and a lot of people have died receiving information on how to obtain drugs through y'all's platform. So I would go another step further. Just like we passed FOSTA and SESTA. FOSTA was the Fight Online Sex Trafficking Act and SESTA was the Stop Enabling Sex Traffickers Act. We passed bills that held you liable and responsible. Don't you think we should do the same with opiate drugs and the way they're being used in your platform? Would you all support us doing that?"
+  },
+  {
+   "e": 7982.84,
+   "p": "dorsey",
+   "s": 7954.1,
+   "text": "We're certainly open to dialogue around CDA and the evolutions of it. We benefit from a lot of the protections it gives and order us for us in the first place to take actions on the content. within our service the only reason we're able to even speculate that we can increase more health in a public square is because of CDA 230 so we need to finally balance what those changes are and what that what that means we"
+  },
+  {
+   "e": 7990.72,
+   "p": "manchin",
+   "s": 7982.84,
+   "text": "did change y'all's approach of how you use your platforms with the changing of the of the 230 go to 30 we"
+  },
+  {
+   "e": 7992.88,
+   "p": "dorsey",
+   "s": 7990.72,
+   "text": "we have to do that independent of changes to 230"
+  },
+  {
+   "e": 7996.28,
+   "p": "unknown",
+   "s": 7992.88,
+   "text": "these"
+  },
+  {
+   "e": 8014.62,
+   "p": "sandberg",
+   "s": 7996.28,
+   "text": "These things are against our policies, and we want them off, and we want to take all measures to get them off. The safe harbor of 230 has been very important in enabling companies like ours to do proactive enforcement, look for things proactively without increasing our liability. And so we'd want to work very closely on how this would be enacted."
+  },
+  {
+   "e": 8022.22,
+   "p": "manchin",
+   "s": 8015.32,
+   "text": "Final question to both of you. Why are you not doing business in China? We"
+  },
+  {
+   "e": 8023.28,
+   "p": "dorsey",
+   "s": 8022.22,
+   "text": "are blocked in China."
+  },
+  {
+   "e": 8025.8,
+   "p": "sandberg",
+   "s": 8023.6,
+   "text": "We are as well. You're blocked?"
+  },
+  {
+   "e": 8026.88,
+   "p": "dorsey",
+   "s": 8026.52,
+   "text": "For"
+  },
+  {
+   "e": 8027.36,
+   "p": "manchin",
+   "s": 8026.88,
+   "text": "what reasons?"
+  },
+  {
+   "e": 8032.68,
+   "p": "sandberg",
+   "s": 8028.0,
+   "text": "The Chinese government has chosen not to allow our service in China. I think it happened on the same day."
+  },
+  {
+   "e": 8059.32,
+   "p": "manchin",
+   "s": 8032.88,
+   "text": "Did you all not accept basically the terms of how you do business in China? Or are you just blocked from coming into it? Or did you not agree? Did they give you a chance? I'm saying other social platforms have seemed to be adapting and going in there. I know a lot of our drugs come from, a lot of the fentanyl and all that is coming from China, and we're trying to shut that down. But I was interested in it was it was to me that you all both have been blocked And I would assume you didn't agree to their terms"
+  },
+  {
+   "e": 8078.7,
+   "p": "dorsey",
+   "s": 8060.14,
+   "text": "You know I mean we I don't know if there's any one particular decision point around understanding what the terms might be in our particular case, but when we When we were blocked we decided that it wasn't a fight worth fighting right now, and we have other priorities is. Are you still"
+  },
+  {
+   "e": 8099.18,
+   "p": "sandberg",
+   "s": 8078.7,
+   "text": "looking to do business there? There was no particular time. You know, we've been open about the fact that our mission is to connect the world. And that means it's hard to do that without connecting the world's largest population. But in order to go into China, we would have to be able to do so in keeping with our values. And those are not, that's not possible right now. Thank"
+  },
+  {
+   "e": 8100.84,
+   "p": "manchin",
+   "s": 8099.18,
+   "text": "you. Thank you, Mr. Chairman. Senator Cotton."
+  },
+  {
+   "e": 8200.92,
+   "p": "cotton",
+   "s": 8102.04,
+   "text": "I want to commend both of you for your appearance here today for what was no doubt going to be some uncomfortable questions, and I want to commend your companies for making you available. I wish I could say the same about Google. I think both of you and your company should wear it as a badge of honor that the Chinese Communist Party has blocked you from operating in their country. Perhaps Google didn't send a senior executive today because they've recently taken actions such such as terminating cooperation they had with the American military on programs like artificial intelligence that are designed not just to protect our troops and help them fight and win our country's wars, but to protect civilians as well. This is at the very same time that they continue to cooperate with the Chinese Communist Party on matters like artificial intelligence or partner with Huawei and other Chinese telecom companies that are effectively arms of the Chinese Communist Party. Party, and credible reports suggest that they are working to develop a new search engine that would satisfy the Chinese Communist Party's censorship standards after having disclaimed any intent to do so eight years ago. Perhaps they didn't send a witness to answer these questions because there is no answer to those questions, and the silence we would hear right now from the Google chair would be reminiscent of the silence that that witness would provide. So I just want to ask both of you, would your companies ever consider taking these kinds of actions that privilege a hostile foreign power over the United States and especially our men and women in uniform? Ms. Sandberg?"
+  },
+  {
+   "e": 8207.34,
+   "p": "sandberg",
+   "s": 8202.16,
+   "text": "I'm not familiar with the specifics of this at all, but based on how you're asking the question, I don't believe so."
+  },
+  {
+   "e": 8210.46,
+   "p": "dorsey",
+   "s": 8209.74,
+   "text": "Also no."
+  },
+  {
+   "e": 8246.72,
+   "p": "cotton",
+   "s": 8211.48,
+   "text": "So thank you for that answer. Mr. Dorsey, let's turn to DataMiner, which is one of the services that provides basically all of Twitter's data. The last time we had an executive from Twitter before this committee in an open setting, I asked about reports that DataMiner had recently ceased its cooperation with the Central Intelligence Agency. At the same time, it continued to cooperate with Russia Today and other proxies of Russian intelligence services. I have since seen reports that data minor no longer cooperates with Russia today or any other proxy of Russian intelligence services Is that correct?"
+  },
+  {
+   "e": 8249.22,
+   "p": "dorsey",
+   "s": 8248.06,
+   "text": "That is correct"
+  },
+  {
+   "e": 8252.56,
+   "p": "cotton",
+   "s": 8250.76,
+   "text": "Did you make that decision personally?"
+  },
+  {
+   "e": 8262.44,
+   "p": "dorsey",
+   "s": 8252.8,
+   "text": "No, we we have a long we have a long standing term against utilizing public Twitter data for ongoing 24-7 surveillance"
+  },
+  {
+   "e": 8271.3,
+   "p": "cotton",
+   "s": 8265.1,
+   "text": "And that's why you decided to cease cooperation with the Russian government or proxies like Russia Today?"
+  },
+  {
+   "e": 8276.22,
+   "p": "dorsey",
+   "s": 8271.74,
+   "text": "No, that is a different matter. This is in regards..."
+  },
+  {
+   "e": 8281.38,
+   "p": "cotton",
+   "s": 8276.22,
+   "text": "Could you explain why you ceased that cooperation then, or that relationship with Russia Today and other Russian intelligence proxies?"
+  },
+  {
+   "e": 8298.96,
+   "p": "dorsey",
+   "s": 8281.74,
+   "text": "When we learned of the link of Russia Today and Sputnik, we ceased to allow them to be an advertiser on the platform. We calculated the amount of advertising they did on the platform as 1.9 million dollars and we donated that to civil liberties nonprofits."
+  },
+  {
+   "e": 8308.74,
+   "p": "cotton",
+   "s": 8301.3,
+   "text": "Would you now reconsider the decision to cease your cooperation with the Central Intelligence Agency or other American intelligence agencies?"
+  },
+  {
+   "e": 8331.0,
+   "p": "dorsey",
+   "s": 8309.04,
+   "text": "We are always open to any legal process that an agency would present us, so we don't believe it necessary. This is a global policy around surveillance in general and real-time surveillance. I will state that all this information, because Twitter is public by default, is available to everyone by just going to our service."
+  },
+  {
+   "e": 8341.36,
+   "p": "cotton",
+   "s": 8334.04,
+   "text": "Do you see a difference between cooperating with the United States government and the the Russian government? Or the Chinese government?"
+  },
+  {
+   "e": 8347.6,
+   "p": "dorsey",
+   "s": 8342.76,
+   "text": "Do I see a difference? I'm not sure what you mean. Is"
+  },
+  {
+   "e": 8348.98,
+   "p": "cotton",
+   "s": 8347.6,
+   "text": "Twitter an American company?"
+  },
+  {
+   "e": 8350.42,
+   "p": "dorsey",
+   "s": 8349.34,
+   "text": "We are an American company."
+  },
+  {
+   "e": 8355.4,
+   "p": "cotton",
+   "s": 8350.92,
+   "text": "Do you prefer to see America remain the world's dominant global superpower?"
+  },
+  {
+   "e": 8393.58,
+   "p": "dorsey",
+   "s": 8356.12,
+   "text": "I prefer that we continue to help everywhere we serve, and we are pushing towards that but we need to be consistent about our terms of service and the reason why and the reason why is we also have a right and a responsibility to protect the privacy of the people on Twitter from constant 24-7 surveillance and we have other methods to enable any issues that an intelligence community might see to subpoena and to give us a proper legal order and we will work with them."
+  },
+  {
+   "e": 8411.9,
+   "p": "cotton",
+   "s": 8395.78,
+   "text": "I have to say I disagree with any imperative to be consistent between the government of China and Russia on the one hand and the government of the United States on the other hand. But would you be consistent or even-handed between the government of China and the government of Taiwan?"
+  },
+  {
+   "e": 8422.86,
+   "p": "dorsey",
+   "s": 8413.56,
+   "text": "What I meant was a consistency of our terms of service. And of course there will always be exceptions, but we want to have those go through due legal legal process."
+  },
+  {
+   "e": 8480.4,
+   "p": "cotton",
+   "s": 8424.64,
+   "text": "Let me turn to the actions you've taken about the 2016 election, both of your platforms, and specifically one action you haven't taken. You have removed several accounts as a result of your own investigations. I think some of this committee's work, and I commend your companies for that. One set of accounts that remain on your platforms are WikiLeaks and Julian Assange. Secretary of State Mike Pompeo, when he was the director of the CIA, characterized WikiLeaks as a non-state hostile intelligence service. This committee has agreed with that assessment now for a couple years in a row, yet both WikiLeaks, which propagated some of the leaked emails in the 2016 election from the Democrats, remain active on both Facebook and Twitter, as does Julian Assange. Ms. Sandberg, could you explain why Facebook continues to allow their their accounts to be active I'm"
+  },
+  {
+   "e": 8497.7,
+   "p": "sandberg",
+   "s": 8480.4,
+   "text": "not going to defend WikiLeaks and I'm not going to defend the actions of any page or actor on our platform WikiLeaks has been public information it's available broadly on on other media and as such it doesn't violate our Terms of Service and it remains up on our site and"
+  },
+  {
+   "e": 8498.24,
+   "p": "cotton",
+   "s": 8497.7,
+   "text": "mr. Dorsey"
+  },
+  {
+   "e": 8511.92,
+   "p": "dorsey",
+   "s": 8499.48,
+   "text": "so we we also have not found any violation of our Terms of Service but But, you know, we are open, as always, to any law enforcement insight that would indicate a violation of our terms."
+  },
+  {
+   "e": 8541.38,
+   "p": "cotton",
+   "s": 8512.74,
+   "text": "Thank you. My time has nearly expired. Again, I want to commend your companies for making you available and both of you for appearing. I would urge both your companies or any company like yours to consider whether or not they want to be partners in the fight against our adversaries in places like Beijing and Moscow and Pyongyang and Tehran, as opposed to even-handed or neutral arbiters. Thank you. Senator"
+  },
+  {
+   "e": 8541.66,
+   "p": "burr",
+   "s": 8541.38,
+   "text": "Reid."
+  },
+  {
+   "e": 8587.64,
+   "p": "reed",
+   "s": 8542.14,
+   "text": "Well, thank you, Mr. Chairman. Mr. Chairman, let me begin by thanking you and the Vice Chairman for recognizing my ex officio colleague, Senator John McCain. We both serve as Academy graduates, so we don't know any Latin. We had various translations of ex officio. The one we liked best was real cool. You were real cool, Mr. Chairman. Thank you. Thank you both for being here. You have been organizing, based on your comments today, very diligently for the 2018 elections and trying to anticipate malign activities that we saw in 2016. Have you seen the same type of coherence, starting with Ms. Sandberg, from the federal government in terms of your ability to contact them, to work with them?"
+  },
+  {
+   "e": 8600.04,
+   "p": "sandberg",
+   "s": 8588.98,
+   "text": "We've long had very good relationships with law enforcement. We've worked closely with DHS and FBI for a long time, and the FBI's new task force on this has been particularly helpful."
+  },
+  {
+   "e": 8602.36,
+   "p": "reed",
+   "s": 8600.64,
+   "text": "Mr. Dorsey, your comments?"
+  },
+  {
+   "e": 8642.24,
+   "p": "dorsey",
+   "s": 8603.12,
+   "text": "We've also had really strong relationships with the government. We're always looking for opportunities to improve our partnership, and I think if I were to list them out, it would be a more regular cadence of meetings. It would be more proactive information about secular trends that they're seeing, not just on our platform, but other platforms and also in other channels and communication methods. And finally, a consolidation of points of contact, more of a single point of contact. And we do have that consolidation for the 2018 elections, which we're really happy with. Very good. One"
+  },
+  {
+   "e": 8666.52,
+   "p": "reed",
+   "s": 8642.24,
+   "text": "of the rules is to follow the money. And you've talked about how you, in terms of political advertising, have identified the citizenship of their advertisers but are you able to trace the monies? It's fairly easy to set up a corporation in the United States and the money could all be coming from overseas even from some pernicious sources. Do you go that far Ms. Sandberg and then Mr. Dorsey?"
+  },
+  {
+   "e": 8678.56,
+   "p": "sandberg",
+   "s": 8668.0,
+   "text": "So you're right that there are a lot of ways to try to game the system and so we are going to keep investing in trying to get ahead of any tactics our opponents would use including that one. Mr."
+  },
+  {
+   "e": 8679.08,
+   "p": "reed",
+   "s": 8678.76,
+   "text": "Dorsey?"
+  },
+  {
+   "e": 8696.52,
+   "p": "dorsey",
+   "s": 8680.26,
+   "text": "We do our best to understand the intent and where people are located and what is behind them, but this is where strong partnership with government comes in because we will not always be able to infer agendas or intent or even location in some cases."
+  },
+  {
+   "e": 8711.82,
+   "p": "reed",
+   "s": 8696.76,
+   "text": "In the dialogue that you have talked about with law enforcement, is this one of those topics where you are asking them for information or they are asking you and and they're trying to follow the money, or have you seen any of that, or has it been sort of one of those issues that's just too hard to think about?"
+  },
+  {
+   "e": 8717.76,
+   "p": "dorsey",
+   "s": 8712.1,
+   "text": "It's both. We have seen proactive outreach from either side. But"
+  },
+  {
+   "e": 8759.38,
+   "p": "reed",
+   "s": 8717.76,
+   "text": "that would be, I think, a critical issue in terms of governing the behavior of campaigns. I would hope that you would continue to work, and we would urge our colleagues in government to work with you on that regard. One of the issues, and I think Senator Warner and several others have brought it up, is the prevalence of bots. I am not a technologist, but it seems to me that you could identify a bot's presence, that you could notify your consumers that 35 percent or 80 percent of these messages of a generator electronically is that feasible and is that something you're doing"
+  },
+  {
+   "e": 8809.76,
+   "p": "dorsey",
+   "s": 8759.38,
+   "text": "it's a mixed answer right now we we are able to identify um automations and activity coming through our api and to senator warner's comments we would be able to label that with context but we are not necessarily as easily able to identify people who might be scripting our website so making it it look like it's an actual human or even the app, make it look like an actual human performing these actions, that becomes much more challenging and unclear. So in consideration of labeling and context, we need to make sure that when people see that bot label, that they're assuming that everything it's not on is human. We need to make sure that there's a precision and accuracy as we label those things."
+  },
+  {
+   "e": 8821.54,
+   "p": "reed",
+   "s": 8809.84,
+   "text": "But wouldn't there be a value and beginning the labeling process, even with the heavy disclaimer that this identifies only a fraction of potential fictitious actors?"
+  },
+  {
+   "e": 8830.5,
+   "p": "dorsey",
+   "s": 8822.08,
+   "text": "Yeah, I mean, it's definitely an idea that we've been considering, especially this past year. It's really up to the implementation at this point."
+  },
+  {
+   "e": 8831.6,
+   "p": "reed",
+   "s": 8830.66,
+   "text": "Ms. Sandberg, your comments?"
+  },
+  {
+   "e": 8840.08,
+   "p": "sandberg",
+   "s": 8831.92,
+   "text": "This is one of the ideas I had an opportunity to discuss with Vice Chairman Warner yesterday in his office and is in his white paper, and we're committed to working with you on it. Thank"
+  },
+  {
+   "e": 8882.18,
+   "p": "reed",
+   "s": 8840.08,
+   "text": "you. Let me just ask you a question. Going forward, I think we're going to come to a major debate within this country, within the whole world, of who owns my data, which rapidly is becoming me. Is it a company like Facebook? Is it a company like Twitter? Which Which raises the question of, do you believe that your users should have the right to control what you do with the data, either selectively on individual occurrence or generically or at, or even simply purge it at some point? Do you believe that should be"
+  },
+  {
+   "e": 8891.9,
+   "p": "sandberg",
+   "s": 8882.18,
+   "text": "the fact? Yes, very strongly. It's your information. You share it with us. If you want to delete it, we delete it. And if you want to take it with you, we enable you to download it and take it with you."
+  },
+  {
+   "e": 8911.08,
+   "p": "reed",
+   "s": 8892.48,
+   "text": "What about for those people, I think many people, who in the hustle and bustle of every day, that's a very cumbersome process. Shouldn't they be allowed to sort of have a check that says every two months deleted or delete it as soon as I put it in?"
+  },
+  {
+   "e": 8922.42,
+   "p": "sandberg",
+   "s": 8912.22,
+   "text": "Yes, and we're working on some of those tools, and we've improved. We've made it easier to understand what information we have, how we're getting it, and how we use it, and we're going to continue to iterate here."
+  },
+  {
+   "e": 8924.02,
+   "p": "reed",
+   "s": 8922.58,
+   "text": "Mr. Dorsey, the same question."
+  },
+  {
+   "e": 8959.04,
+   "p": "dorsey",
+   "s": 8924.38,
+   "text": "We do believe people should have complete control over their data. I think, again, Senator Warner brought up an interesting point earlier, which is I don't believe that there's a real understanding of the exchange being made in terms of people performing activities on these services and services like Twitter and how they can actually see that as an exchange, an exchange of value. And those are things I would love to think a lot more about. How do we make that more clear? And I think that goes back to the incentives conversation."
+  },
+  {
+   "e": 8962.06,
+   "p": "reed",
+   "s": 8960.02,
+   "text": "Thank you. Thank you, Mr. Chairman."
+  },
+  {
+   "e": 8973.24,
+   "p": "burr",
+   "s": 8962.16,
+   "text": "Thank you, Senator Reid. And I thank all the members for their questions and our panelists for their answers. I'm going to turn to the Vice Chairman for any last comments he might have."
+  },
+  {
+   "e": 9123.76,
+   "p": "warner",
+   "s": 8973.86,
+   "text": "One, I want to thank you both. I want to thank you for the spirit you brought to this, some of the suggestions, your responses to some of the suggestions. I wish our members were still here because I think they all performed extraordinarily well. I take away from this three or four quick points. One, I very much appreciate, Mr. Dorsey, your acknowledgement that we ought to move towards, and I guess Ms. Sandberg echoed this as well, some ability to indicate to users whether being contacted by a machine or human being recognizing there's technical difficulties and also acknowledging that just because it's a bot that does not inherently mean it's good or bad it just must be a data point that individual ought to have as they make determinations going forward I also really appreciated Sandberg your notion that not only should users have access to all the information that you or others are collecting but as we work through to this how you monetize that and let users know the value of their data I think that increased price transparency and I was very grateful that your willingness to at least consider that because I think that would go a long way towards making this exchange better understood by individuals I also and I know I didn't get a chance to really get into this at length but you know I've had this conversation in the past around data portability. I don't want to make the complete analogy as an old telecom guy, but when number portability came around, we got a lot more competition in the wireless industry and elsewhere. Data portability, I know you make it available right now, but in a user, easily user format that can move from platform to platform, I think would be extraordinarily important in terms of making sure that we continue to have competition in the space. And then finally, I also appreciated your comment. I think we're going to have more and more of these effort areas where manipulation may take place that actually incents violence. We used, we both cited the horrible example of what's happened with the Rohingya in Miramar, but I appreciate your comment that you said that both Facebook ought to have both a moral and legal obligation if there are sites that are incenting violence to take those down. Getting from that idea into how we spell that all out will be a challenge, but I appreciate your willingness to work with me on that. So, Mr. Chairman, thank you for the fourth hearing on this. I think it's very, very important, and I think our committee will, I hope, will continue to take the lead on these subjects."
+  },
+  {
+   "e": 9399.08,
+   "p": "burr",
+   "s": 9124.02,
+   "text": "I thank the Vice Chairman. I would ask both of you, if there are any rules, such as antitrust, FTC regulations or guidelines, that are obstacles to collaboration between companies, I hope you'll submit for the record where those obstacles are so that we can look at the appropriate steps that we could take as a committee to open those avenues up. I want to thank both of you for appearing today and for your continued efforts to help find a solution to the challenging problem. This hearing represents the capstone of the fourth piece of the committee's investigation into Russian interference in the 2016 elections. So far, we've completed our inquiry into the attempted hack of state elections infrastructure, the intelligence community assessment on Russian activities in recent U.S. elections, the Obama administration's policy response to those operations. With your testimony today at this, the fourth hearing we've held on social media, we heard the top-level perspective on how to address foreign influence operations on your platforms. When this committee began its investigation into Russian interference in the 2016 elections, neither Mark or I fully appreciated how easily foreign actors could use social media to manipulate how Americans form their views. Like most technologies, social media has the capacity to be used for good as intended, but also to advance agendas of those bent on manipulation and destruction. Given the amount of information companies like Google collect on each and every American, it is also too easy for bad actors to craft a message that appears tailored just for you. The Russians undertook a structured influence campaign not against the American government, but against the American people. Moscow saw the issues that talking heads yell about on cable news, race, religion, immigration, and sexual orientation. And they use those to sow discord and to foment chaos. They leveraged our social media to undermine our political system as well. But make no mistake, Russia neither leans left nor right. It simply seeks turmoil. A weak America is good for Russia. I think it's also important to highlight that there is a very human component to all of this. No single algorithm can fix the problem. Social media is part of our daily lives. It serves as the family newsletter, a place to share life's personal joys and sorrows, a way to communicate one's status during a crisis and everything in between. Unfortunately, other states are now using the Russian playbook. As evidenced by the recently uncovered covered Iranian influence operations, we're at a critical inflection point. Will using social media to sow discord become an acceptable tool of statecraft? How many copycats will we see before we take this seriously and find solutions? Your companies must be at the forefront in combating those issues. You know your algorithms, your customers, and your data collection capabilities better than any government entity does or should still the burden is not entirely on your shoulders government civil society and the public will partner with you I'd like to take just a moment to thank our staff they have worked diligently to uncover the scope of the problem their research has been thorough their efforts are seamlessly bipartisan and their drive to defend the public against foreign influence should make Americans Americans watching today proud there's no clear and easy path forward we understand the problem and it's a First Amendment issue we cannot regulate around the First Amendment but we also cannot ignore the challenge I'm confident that working together we can find a solution and a path forward that will only make a stronger more connected acted, more prepared to face down those who seek to weaken our democracy. For your participation in being part of the solution, we thank you immensely today. This hearing is now adjourned."
+  },
+  {
+   "e": 9439.92,
+   "p": "unknown",
+   "s": 9437.24,
+   "text": "Thank you."
+  }
+ ],
+ "unknown": {
+  "interrupted": 0,
+  "interruptions_made": 0,
+  "round_interrupted_by_witness": 0,
+  "round_interruptions_of_witness": 0,
+  "round_seconds_own": 0.0,
+  "round_seconds_witness": 0.0,
+  "rounds": 0,
+  "seconds": 1.755,
+  "words": 5
+ }
+}

@@ -2,6 +2,7 @@
  "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
  "date": "2026-12-03",
  "duration": 11458.46,
+ "exclude": [],
  "interruptions": [
   {
    "by": "scott",
@@ -901,12 +902,15 @@
    "diarization.json": "2256b2ee06b95281bd7f4ea871aa696666269d215a52d1a41e5f6af2f36e52ef"
   },
   "stats": {
-   "stats.json": "3eac3b8fe8529b929eee4877f070564fa50cbc99191a57781c9f5c91b3232b83"
+   "stats.json": "28a7d71e2618d0d692487f53423861cc00bfb0ff6a4fa252d330bbb0f3e18688"
   },
   "transcribe": {
    "words.json": "ce300afcab782bb26daf8c37cac4ea83b336c21d87ac2b19cc134ceae9157701"
   }
  },
+ "notes": [
+  "The voice that starts at 35:20 is matched to Senator Crapo from the chair's call just before it. This has not been checked against the video."
+ ],
  "offset": 0,
  "people": {
   "alsobrooks": {
@@ -1639,6 +1643,9 @@
   "interruption_min_lead": 0.5,
   "interruption_min_overlap": 0.3,
   "interruption_min_turn": 1.5,
+  "loop_max_phrase": 8,
+  "loop_min_repeats": 4,
+  "loop_min_repeats_single": 6,
   "round_merge_gap": 2.0,
   "round_min_turn": 10.0,
   "round_min_witness": 10.0,

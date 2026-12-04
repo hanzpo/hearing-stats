@@ -133,7 +133,36 @@ people:
     party: D
     state: NM
     role: member
-speakers: {}
+exclude:
+- - 7730
+  - 8253
+questioning_start: 2524
+speakers:
+  SPEAKER_00: klobuchar
+  SPEAKER_01: baldwin
+  SPEAKER_02: pichai
+  SPEAKER_03: blumenthal
+  SPEAKER_04: peters
+  SPEAKER_05: markey
+  SPEAKER_06: udall
+  SPEAKER_07: dorsey
+  SPEAKER_08: zuckerberg
+  SPEAKER_09: johnson
+  SPEAKER_10: lee
+  SPEAKER_11: scott_fl
+  SPEAKER_13: gardner
+  SPEAKER_14: cruz
+  SPEAKER_15: moran
+  SPEAKER_16: capito
+  SPEAKER_17: cantwell
+  SPEAKER_18: blackburn
+  SPEAKER_19: wicker
+  SPEAKER_20: thune
+  SPEAKER_21: schatz
+  SPEAKER_22: tester
+  SPEAKER_23: rosen
+  SPEAKER_24: fischer
+  SPEAKER_25: duckworth
 official_labels:
   Mr. Dorsey: dorsey
   Mr. Pichai: pichai

@@ -28,11 +28,6 @@ people:
     party: D
     state: CA
     role: member
-  grassley:
-    name: Chuck Grassley
-    party: R
-    state: IA
-    role: member
   cornyn:
     name: John Cornyn
     party: R
@@ -67,11 +62,6 @@ people:
     name: Joni Ernst
     party: R
     state: IA
-    role: member
-  crapo:
-    name: Mike Crapo
-    party: R
-    state: ID
     role: member
   kennedy:
     name: John Kennedy
@@ -123,9 +113,33 @@ people:
     party: D
     state: NJ
     role: member
-  harris:
-    name: Kamala Harris
-    party: D
-    state: CA
-    role: member
-speakers: {}
+exclude:
+- - 5190
+  - 6825
+- - 11946
+  - 12241
+questioning_start: 1576
+site_notes:
+- "There is no official transcript for this hearing. Voices are matched to names from the chair's calls."
+speakers:
+  SPEAKER_00: klobuchar
+  SPEAKER_01: durbin
+  SPEAKER_02: tillis
+  SPEAKER_03: kennedy
+  SPEAKER_04: booker
+  SPEAKER_05: whitehouse
+  SPEAKER_06: cruz
+  SPEAKER_07: sasse
+  SPEAKER_08: zuckerberg
+  SPEAKER_09: lee
+  SPEAKER_11: blumenthal
+  SPEAKER_12: leahy
+  SPEAKER_13: dorsey
+  SPEAKER_14: hawley
+  SPEAKER_15: ernst
+  SPEAKER_16: blackburn
+  SPEAKER_17: hirono
+  SPEAKER_18: feinstein
+  SPEAKER_19: cornyn
+  SPEAKER_20: coons
+  SPEAKER_21: graham

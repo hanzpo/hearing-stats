@@ -7,6 +7,9 @@ const d = await getJSON(`/data/${slug}.json`);
 const S = summary(d);
 const role = (id) => (d.people[id] ? d.people[id].role : "unknown");
 const isWitness = (id) => role(id) === "witness";
+const many = Object.values(d.people).filter((p) => p.role === "witness").length > 1;
+const W = many ? "the witnesses" : "the witness";
+const Wcap = many ? "Witnesses" : "Witness";
 
 document.title = `${S.wit.map((w) => who(d, w)).join(", ")} · Hearing stats`;
 document.getElementById("title").textContent = S.wit.map((w) => who(d, w)).join(", ");
@@ -17,11 +20,13 @@ document.getElementById("meta").append(
   el("a", { href: `/data/${slug}.json`, download: `${slug}.json` }, "Data"),
 );
 
+for (const n of d.notes || []) document.getElementById("meta").after(el("p", { class: "note" }, n));
+
 document.getElementById("numbers").append(
   ...[
-    [pct(S.share), "of question time was the witness"],
-    [S.byQ, "times senators interrupted the witness"],
-    [S.byW, "times the witness interrupted a senator"],
+    [pct(S.share), `of question time was ${W}`],
+    [S.byQ, `times senators interrupted ${W}`],
+    [S.byW, `times ${W} interrupted a senator`],
     [S.rounds, "questioning rounds"],
   ].map(([n, l]) => el("div", {}, el("b", {}, String(n)), el("span", {}, l))),
 );
@@ -66,7 +71,7 @@ tl.addEventListener("click", (e) => {
   seek(((e.clientX - r.left) / r.width) * d.duration);
 });
 document.getElementById("legend").append(
-  ...[["var(--witness)", "Witness"], ["var(--questioner)", "Senators"], ["var(--chair)", "Chair"], ["var(--mark)", "Interruption"]].map(([c, l]) =>
+  ...[["var(--witness)", Wcap], ["var(--questioner)", "Senators"], ["var(--chair)", "Chair"], ["var(--mark)", "Interruption"]].map(([c, l]) =>
     el("span", {}, el("i", { style: `background:${c}` }), l),
   ),
 );
@@ -76,8 +81,8 @@ const cols = [
   ["Senator talk", (r) => r.questioner_seconds, true],
   ["Witness talk", (r) => r.witness_seconds, true],
   ["Witness share", (r) => r.witness_seconds / (r.witness_seconds + r.questioner_seconds || 1), true],
-  ["Cut off witness", (r) => r.interruptions_by_questioner, true],
-  ["Cut off by witness", (r) => r.interruptions_of_questioner, true],
+  [`Cut off ${many ? "witnesses" : "witness"}`, (r) => r.interruptions_by_questioner, true],
+  [`Cut off by ${many ? "witnesses" : "witness"}`, (r) => r.interruptions_of_questioner, true],
 ];
 let sortKey = -1, sortDir = 1;
 const table = document.getElementById("rounds");
@@ -130,10 +135,10 @@ const asked = d.turns.filter((t) => t.s >= d.questioning_start);
 const longest = (f) => asked.filter(f).sort((a, b) => (b.e - b.s) - (a.e - a.s));
 
 const cards = [
-  ["Interrupted the witness most",
+  [`Interrupted ${W} most`,
     tally(d.interruptions.filter((x) => isWitness(x.of) && !isWitness(x.by)), (x) => x.by)
       .map((x) => [...named(x.id), null, String(x.n), x.t - 4])],
-  ["Interrupted most by the witness",
+  [`Interrupted most by ${W}`,
     tally(d.interruptions.filter((x) => isWitness(x.by)), (x) => x.of)
       .map((x) => [...named(x.id), null, String(x.n), x.t - 4])],
   ["Least witness time in a round",
@@ -178,8 +183,8 @@ function context(x) {
 
 const filters = [
   ["All", () => true],
-  ["Of the witness", (x) => isWitness(x.of)],
-  ["By the witness", (x) => isWitness(x.by)],
+  [`Of ${W}`, (x) => isWitness(x.of)],
+  [`By ${W}`, (x) => isWitness(x.by)],
   ["By the chair", (x) => role(x.by) === "chair"],
 ];
 let fIdx = 0;

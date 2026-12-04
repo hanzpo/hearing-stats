@@ -12,6 +12,9 @@ RULES = {
     "round_merge_gap": 2.0,
     "round_min_witness": 10.0,
     "word_snap": 1.0,
+    "loop_max_phrase": 8,
+    "loop_min_repeats": 4,
+    "loop_min_repeats_single": 6,
 }
 
 
@@ -47,6 +50,32 @@ def talk_seconds(turns, lo=0.0, hi=float("inf")):
         if d > 0:
             acc[t["p"]] = acc.get(t["p"], 0.0) + d
     return acc
+
+
+def drop_loops(words):
+    import re
+
+    keys = [re.sub(r"[^a-z0-9']", "", w["w"].lower()) for w in words]
+    drop = set()
+    i = 0
+    while i < len(words):
+        jumped = False
+        for n in range(1, RULES["loop_max_phrase"] + 1):
+            need = RULES["loop_min_repeats_single"] if n == 1 else RULES["loop_min_repeats"]
+            phrase = keys[i:i + n]
+            if len(phrase) < n or not all(phrase):
+                break
+            k = 1
+            while keys[i + k * n:i + (k + 1) * n] == phrase:
+                k += 1
+            if k >= need:
+                drop.update(range(i + n, i + k * n))
+                i += k * n
+                jumped = True
+                break
+        if not jumped:
+            i += 1
+    return [w for j, w in enumerate(words) if j not in drop]
 
 
 def assign_words(words, exclusive):
@@ -141,16 +170,21 @@ def rounds(exclusive, turns, ints, people, start, end):
     return out
 
 
+def outside(items, ranges):
+    return [x for x in items if not any(a <= (x["s"] + x["e"]) / 2 < b for a, b in ranges)]
+
+
 def compute(h, words, diar):
     people = h["people"]
     spk_map = h.get("speakers", {})
-    segs = relabel(diar["segments"], spk_map)
-    excl = sorted(relabel(diar["exclusive"], spk_map), key=lambda x: (x["s"], x["e"]))
+    skip = [tuple(r) for r in h.get("exclude", [])]
+    segs = outside(relabel(diar["segments"], spk_map), skip)
+    excl = sorted(outside(relabel(diar["exclusive"], spk_map), skip), key=lambda x: (x["s"], x["e"]))
     turns = merge_turns(segs, RULES["turn_merge_gap"])
     end = max((t["e"] for t in turns), default=0.0)
     start = float(h.get("questioning_start", 0.0))
 
-    labeled = assign_words(words["words"], excl)
+    labeled = assign_words(drop_loops(outside(words["words"], skip)), excl)
     tturns = correct(transcript_turns(labeled), h.get("corrections", []))
     ints = [x for x in interruptions(turns) if x["t"] >= start]
     rds = rounds(excl, turns, ints, people, start, end)
@@ -177,6 +211,7 @@ def compute(h, words, diar):
         "rules": RULES,
         "duration": r3(end),
         "questioning_start": r3(start),
+        "exclude": [list(r) for r in skip],
         "people": per,
         "rounds": rds,
         "interruptions": ints,

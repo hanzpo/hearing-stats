@@ -2,6 +2,7 @@
  "committee": "Senate Judiciary Subcommittee on Privacy, Technology, and the Law",
  "date": "2023-07-25",
  "duration": 8167.919,
+ "exclude": [],
  "interruptions": [
   {
    "by": "russell",
@@ -110,7 +111,7 @@
    "diarization.json": "b6c563ef01900f12ae703fd45d813b16ca0e1aa3a4466fcc589b72ed2993af79"
   },
   "stats": {
-   "stats.json": "c015b730a32591868828f3de849acf7befbcc0fb7195f568d91fdfffea95fd9e"
+   "stats.json": "f9d778249d1e480305df9749dc2197f751cd315bcbeb15112930db4248ab0b84"
   },
   "transcribe": {
    "words.json": "c3dda4f508c108c117a37298a6046137e3f4ae324a2da10ad62e1d4ffde485b8"
@@ -369,6 +370,9 @@
   "interruption_min_lead": 0.5,
   "interruption_min_overlap": 0.3,
   "interruption_min_turn": 1.5,
+  "loop_max_phrase": 8,
+  "loop_min_repeats": 4,
+  "loop_min_repeats_single": 6,
   "round_merge_gap": 2.0,
   "round_min_turn": 10.0,
   "round_min_witness": 10.0,

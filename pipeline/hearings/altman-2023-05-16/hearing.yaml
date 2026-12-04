@@ -88,7 +88,24 @@ people:
     party: R
     state: LA
     role: member
-speakers: {}
+questioning_start: 2367
+speakers:
+  SPEAKER_00: durbin
+  SPEAKER_01: hirono
+  SPEAKER_02: coons
+  SPEAKER_03: welch
+  SPEAKER_04: ossoff
+  SPEAKER_05: altman
+  SPEAKER_06: hawley
+  SPEAKER_07: booker
+  SPEAKER_08: blackburn
+  SPEAKER_09: padilla
+  SPEAKER_10: blumenthal
+  SPEAKER_11: kennedy
+  SPEAKER_12: klobuchar
+  SPEAKER_13: montgomery
+  SPEAKER_14: graham
+  SPEAKER_15: marcus
 official_labels:
   Mr. Altman: altman
   Professor Marcus: marcus

@@ -12,20 +12,22 @@ LABEL = re.compile(
 def official_turns(path):
     text = html.unescape(re.sub(r"<[^>]+>", "", path.read_text()))
     lines = text.splitlines()
-    turns, started = [], False
+    turns, started, inserted = [], False, False
     for line in lines:
         if "[Whereupon" in line and "adjourned" in line:
             break
         m = LABEL.match(line)
         if m:
-            started = True
+            started, inserted = True, False
             turns.append([m.group(1), m.group(2)])
-        elif started and turns and not line.strip().startswith("["):
+        elif line.strip().startswith("["):
+            inserted = inserted or "follows" in line
+        elif started and turns and not inserted:
             turns[-1][1] += " " + line.strip()
     return [(who, " ".join(t.split())) for who, t in turns]
 
 
-def compare(slug):
+def accuracy(slug):
     h = load_hearing(slug)
     labels = h["official_labels"]
     name = h["official_transcript"].rsplit("/", 1)[-1]
@@ -34,18 +36,29 @@ def compare(slug):
     for who, t in turns:
         pid = labels.get(who, who)
         off[pid] = off.get(pid, 0) + len(t.split())
-    ours = {k: v["words"] for k, v in read_json(out_dir(slug) / "stats.json")["people"].items() if k != "unknown"}
+    stats = read_json(out_dir(slug) / "stats.json")["people"]
+    ours = {k: v["words"] for k, v in stats.items() if k != "unknown"}
     to, tu = sum(off.values()), sum(ours.values())
     rows = []
     for pid in sorted(set(off) | set(ours), key=lambda k: -off.get(k, 0)):
-        a, b = off.get(pid, 0) / to, ours.get(pid, 0) / tu
-        rows.append((pid, off.get(pid, 0), ours.get(pid, 0), a, b))
+        rows.append((pid, off.get(pid, 0), ours.get(pid, 0), off.get(pid, 0) / to, ours.get(pid, 0) / tu))
+    return {
+        "rows": rows,
+        "official_turns": len(turns),
+        "official_words": to,
+        "our_words": tu,
+        "unidentified_words": stats.get("unknown", {}).get("words", 0),
+        "max_error": max(abs(b - a) for *_, a, b in rows),
+    }
+
+
+def compare(slug):
+    acc = accuracy(slug)
     print(f"{'person':<12}{'official':>10}{'ours':>8}{'off %':>8}{'ours %':>8}{'diff':>7}")
-    for pid, x, y, a, b in rows:
+    for pid, x, y, a, b in acc["rows"]:
         print(f"{pid:<12}{x:>10}{y:>8}{a * 100:>7.1f}%{b * 100:>7.1f}%{(b - a) * 100:>+6.1f}")
-    unk = read_json(out_dir(slug) / "stats.json")["people"].get("unknown", {}).get("words", 0)
-    print(f"official turns {len(turns)}, official words {to}, our words {tu}, unidentified words {unk}")
-    print(f"largest share error: {max(abs(b - a) for *_, a, b in rows) * 100:.1f} points")
+    print(f"official turns {acc['official_turns']}, official words {acc['official_words']}, our words {acc['our_words']}, unidentified words {acc['unidentified_words']}")
+    print(f"largest share error: {acc['max_error'] * 100:.1f} points")
 
 
 def _grams(text, n=3):

@@ -1,0 +1,30 @@
+{
+ "env": {
+  "gpu": null,
+  "machine": "arm64",
+  "packages": {
+   "av": "19.0.2",
+   "ctranslate2": "4.9.1",
+   "faster-whisper": "1.2.1",
+   "numpy": "2.5.5",
+   "pyannote.audio": "4.2.0",
+   "torch": "2.14.1"
+  },
+  "python": "3.12.11",
+  "system": "Darwin"
+ },
+ "stages": {
+  "audio": {
+   "audio.wav": "71a2796897af2f2e1b4f077f96e7adc7c49a49689f354c4def96eca3b54a45ce"
+  },
+  "diarize": {
+   "diarization.json": "329e0c39ee2011954f18e6a2d4cbe520645ef4a2f2b4e53bef441c3f8ff07f2b"
+  },
+  "stats": {
+   "stats.json": "9da9c2eea58a850abe0cb469eb764675e56ef12f3701e0d0e3b494140655444e"
+  },
+  "transcribe": {
+   "words.json": "a5e66f10983e66b354541b48a7c39efdcde26676448a5d47d60b872a23a3f6b4"
+  }
+ }
+}

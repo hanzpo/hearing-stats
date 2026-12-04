@@ -220,7 +220,58 @@ people:
     party: R
     state: KS
     role: member
-speakers: {}
+exclude:
+- - 8500
+  - 9160
+- - 14630
+  - 15160
+- - 19510
+  - 20260
+questioning_start: 3222
+speakers:
+  SPEAKER_33: cornyn
+  SPEAKER_00: hirono
+  SPEAKER_01: fischer
+  SPEAKER_02: nelson
+  SPEAKER_03: tillis
+  SPEAKER_04: cantwell
+  SPEAKER_05: capito
+  SPEAKER_06: graham
+  SPEAKER_07: coons
+  SPEAKER_08: blumenthal
+  SPEAKER_09: flake
+  SPEAKER_10: whitehouse
+  SPEAKER_11: sasse
+  SPEAKER_12: leahy
+  SPEAKER_13: zuckerberg
+  SPEAKER_14: udall
+  SPEAKER_15: peters
+  SPEAKER_16: markey
+  SPEAKER_17: sullivan
+  SPEAKER_18: johnson
+  SPEAKER_19: kennedy
+  SPEAKER_20: moran
+  SPEAKER_21: gardner
+  SPEAKER_22: thune
+  SPEAKER_23: feinstein
+  SPEAKER_24: ignore
+  SPEAKER_25: lee
+  SPEAKER_26: young
+  SPEAKER_27: cruz
+  SPEAKER_28: durbin
+  SPEAKER_29: grassley
+  SPEAKER_30: heller
+  SPEAKER_31: tester
+  SPEAKER_32: hatch
+  SPEAKER_34: wicker
+  SPEAKER_35: blunt
+  SPEAKER_36: klobuchar
+  SPEAKER_37: harris
+  SPEAKER_38: baldwin
+  SPEAKER_39: hassan
+  SPEAKER_40: cortez_masto
+  SPEAKER_41: booker
+  SPEAKER_42: schatz
 official_labels:
   Mr. Zuckerberg: zuckerberg
   Chairman Grassley: grassley

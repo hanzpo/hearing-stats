@@ -1,5 +1,6 @@
 {
  "duration": 8167.919,
+ "exclude": [],
  "interruptions": [
   {
    "by": "russell",
@@ -338,6 +339,9 @@
   "interruption_min_lead": 0.5,
   "interruption_min_overlap": 0.3,
   "interruption_min_turn": 1.5,
+  "loop_max_phrase": 8,
+  "loop_min_repeats": 4,
+  "loop_min_repeats_single": 6,
   "round_merge_gap": 2.0,
   "round_min_turn": 10.0,
   "round_min_witness": 10.0,

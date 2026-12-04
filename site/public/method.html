@@ -19,13 +19,14 @@
 <li>Decode it to 16 kHz mono audio with PyAV.</li>
 <li>Transcribe it with Whisper large-v3 (faster-whisper) with temperature 0.</li>
 <li>Find who speaks when with pyannote speaker-diarization-community-1, with deterministic settings. This step also finds speech where two voices overlap.</li>
-<li>Match each voice to a person by hand, from the chair's words ("Senator Warren, you are recognized") and the video. The mapping is published with the data.</li>
+<li>Match each voice to a person. When an official transcript exists, each voice's words are compared with each speaker's words in it, and every match is checked by reading. Without one, voices are matched from the chair's calls ("Senator Warren, you are recognized"). The mapping is published with the data.</li>
 <li>Calculate the numbers with a short script that has no randomness.</li>
 </ol>
 <p>Steps 2 to 4 run in a pinned Docker image on one NVIDIA L4 GPU. Model versions are fixed to exact commits. Before each run, the same 5 minutes of audio go through every step twice, and the run continues only if both outputs have the same hash.</p>
 
 <h2>Accuracy check</h2>
-<p>The 2023 hearing with Dario Amodei has an official transcript from the Government Publishing Office. For each of the 7 speakers, the share of words in our transcript is within 1.7 percentage points of the share in the official transcript.</p>
+<p>For hearings with an official transcript from the Government Publishing Office, we compare each speaker's share of all words in our transcript with their share in the official one. Written statements that were added to the record and not read aloud are left out of the official count.</p>
+<div class="scroll"><table id="accuracy"></table></div>
 
 <h2>Definitions</h2>
 <dl class="rules">
@@ -36,6 +37,10 @@
 <dd>This excludes short sounds like "mm-hmm", clean handovers, and cases where B talks over A but A keeps the floor.</dd>
 <dt>Questioning round</dt>
 <dd>Questions start when the last witness begins their opening statement. After that, a round starts when a senator (or the chair) talks for 10 s or more. It ends when another senator starts a round. Rounds with less than 10 s of witness speech are left out.</dd>
+<dt>Breaks</dt>
+<dd>When the hearing stops for a recess or a vote, that part of the video is left out. The times are listed in each hearing's file in the repository.</dd>
+<dt>Repeated phrases</dt>
+<dd>Whisper sometimes repeats one phrase many times over noise. When the same phrase of 2 to 8 words repeats 4 or more times in a row, or one word 6 or more times, only the first copy is kept. This changes the transcript and word counts, not talk time.</dd>
 <dt>Witness share</dt>
 <dd>Witness talk time divided by the witness and questioner talk time in that round.</dd>
 </dl>

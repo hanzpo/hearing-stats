@@ -121,27 +121,35 @@ people:
     party: D
     state: VT
     role: member
-  whitehouse:
-    name: Sheldon Whitehouse
-    party: D
-    state: RI
-    role: member
-  booker:
-    name: Cory Booker
-    party: D
-    state: NJ
-    role: member
-  schmitt:
-    name: Eric Schmitt
-    party: R
-    state: MO
-    role: member
-  grassley:
-    name: Chuck Grassley
-    party: R
-    state: IA
-    role: member
-speakers: {}
+exclude:
+- - 8966
+  - 10111
+questioning_start: 2307
+speakers:
+  SPEAKER_01: hirono
+  SPEAKER_02: graham
+  SPEAKER_03: butler
+  SPEAKER_05: blumenthal
+  SPEAKER_06: padilla
+  SPEAKER_07: chew
+  SPEAKER_08: lee
+  SPEAKER_10: kennedy
+  SPEAKER_11: welch
+  SPEAKER_12: blackburn
+  SPEAKER_13: tillis
+  SPEAKER_14: lee
+  SPEAKER_15: ossoff
+  SPEAKER_16: cruz
+  SPEAKER_17: hawley
+  SPEAKER_21: spiegel
+  SPEAKER_22: cotton
+  SPEAKER_23: cornyn
+  SPEAKER_24: zuckerberg
+  SPEAKER_25: durbin
+  SPEAKER_27: klobuchar
+  SPEAKER_28: yaccarino
+  SPEAKER_29: citron
+  SPEAKER_30: coons
 official_labels:
   Mr. Zuckerberg: zuckerberg
   Mr. Chew: chew
@@ -167,7 +175,3 @@ official_labels:
   Senator Padilla: padilla
   Senator Cornyn: cornyn
   Senator Welch: welch
-  Senator Whitehouse: whitehouse
-  Senator Booker: booker
-  Senator Schmitt: schmitt
-  Senator Grassley: grassley

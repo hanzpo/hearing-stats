@@ -1,4 +1,4 @@
-from hearingstats.stats import interruptions, merge_turns, rounds, talk_seconds
+from hearingstats.stats import drop_loops, interruptions, merge_turns, rounds, talk_seconds
 
 
 def T(p, s, e):
@@ -45,3 +45,17 @@ def test_rounds_split_by_questioner():
 
 def test_talk_seconds_clips():
     assert talk_seconds([T("a", 0, 10)], 5, 20) == {"a": 5}
+
+
+def W(text):
+    return [{"s": i, "e": i + 1, "w": " " + x} for i, x in enumerate(text.split())]
+
+
+def test_loop_collapsed():
+    got = "".join(w["w"] for w in drop_loops(W("Senator Blackburn. Senator Blackburn. Senator Blackburn. Senator Blackburn. Thank you")))
+    assert got == " Senator Blackburn. Thank you"
+
+
+def test_short_repeat_kept():
+    text = "no, no, no, no. Thank you. Thank you. Thank you."
+    assert "".join(w["w"] for w in drop_loops(W(text))).strip() == text

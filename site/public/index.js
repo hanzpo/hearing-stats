@@ -1,18 +1,14 @@
-import { getJSON, el, pct, summary } from "./common.js";
+import { getJSON, el, pct } from "./common.js";
 
 const list = document.getElementById("list");
 const idx = await getJSON("/data/index.json");
-for (const h of idx) {
-  const d = await getJSON(`/data/${h.slug}.json`);
-  const s = summary(d);
-  list.append(
-    el("li", {},
-      el("a", { href: `/hearing.html?h=${h.slug}` },
-        el("div", { class: "title" }, h.witnesses.join(", ")),
-        el("div", {}, h.title),
-        el("div", { class: "nums" },
-          `${h.date} · Witness spoke ${pct(s.share)} of question time · ${s.byQ} interruptions by senators · ${s.byW} by the witness`),
-      ),
+list.append(...idx.map((h) =>
+  el("li", {},
+    el("a", { href: `/hearing.html?h=${h.slug}` },
+      el("div", { class: "title" }, h.witnesses.join(", ")),
+      el("div", {}, h.title),
+      el("div", { class: "nums" },
+        `${h.date} · ${h.witnesses.length > 1 ? "Witnesses" : "Witness"} spoke ${pct(h.share)} of question time · ${h.by_questioners} interruptions by senators · ${h.by_witness} by ${h.witnesses.length > 1 ? "witnesses" : "the witness"}`),
     ),
-  );
-}
+  ),
+));

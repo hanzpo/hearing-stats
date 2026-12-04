@@ -1,6 +1,6 @@
 [check-huang-slice] audio
 [check-huang-slice] transcribe
-Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1070.44it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 635.25it/s]
 [check-huang-slice] diarize
 /app/.venv/lib/python3.12/site-packages/pyannote/audio/core/io.py:50: UserWarning: 
 torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
@@ -21,12 +21,12 @@ See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
   std = sequences.std(dim=-1, correction=1)
    Building hearingstats @ file:///app
       Built hearingstats @ file:///app
-Uninstalled 1 package in 0.67ms
+Uninstalled 1 package in 0.68ms
 Installed 1 package in 6ms
 [verify] audio
   audio.wav: same
 [verify] transcribe
-Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 750.23it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 999.22it/s]
   words.json: same
 [verify] diarize
 /app/.venv/lib/python3.12/site-packages/pyannote/audio/core/io.py:50: UserWarning: 
