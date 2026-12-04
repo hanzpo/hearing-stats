@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Method · Hearing stats</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -15,22 +16,26 @@
 <h2>Steps</h2>
 <ol>
 <li>Download the hearing video and check its SHA-256 hash.</li>
-<li>Convert it to 16 kHz mono audio with ffmpeg.</li>
-<li>Transcribe it with Whisper large-v3 (MLX), with temperature 0, so the same audio always gives the same words.</li>
-<li>Find who speaks when with pyannote speaker-diarization-community-1, on the CPU with deterministic settings. This step also finds speech where two voices overlap.</li>
+<li>Decode it to 16 kHz mono audio with PyAV.</li>
+<li>Transcribe it with Whisper large-v3 (faster-whisper) with temperature 0.</li>
+<li>Find who speaks when with pyannote speaker-diarization-community-1, with deterministic settings. This step also finds speech where two voices overlap.</li>
 <li>Match each voice to a person by hand, from the chair's words ("Senator Warren, you are recognized") and the video. The mapping is published with the data.</li>
-<li>Calculate the numbers below with a short script that has no randomness.</li>
+<li>Calculate the numbers with a short script that has no randomness.</li>
 </ol>
+<p>Steps 2 to 4 run in a pinned Docker image on one NVIDIA L4 GPU. Model versions are fixed to exact commits. Before each run, the same 5 minutes of audio go through every step twice, and the run continues only if both outputs have the same hash.</p>
+
+<h2>Accuracy check</h2>
+<p>The 2023 hearing with Dario Amodei has an official transcript from the Government Publishing Office. For each of the 7 speakers, the share of words in our transcript is within 1.7 percentage points of the share in the official transcript.</p>
 
 <h2>Definitions</h2>
 <dl class="rules">
 <dt>Talk time</dt>
 <dd>Seconds during which a person's voice is detected. Pauses shorter than 0.5 s inside one person's speech count as their turn. When two people talk at once, both get the time.</dd>
 <dt>Interruption</dt>
-<dd>Person B interrupts person A when all of these are true: B starts at least 0.5 s after A started, while A is still talking; their voices overlap for at least 0.3 s; A stops before B does; B keeps talking for at least 1 s after A stops; and B's turn is at least 1.5 s long.</dd>
+<dd>Only counted after questions start. Person B interrupts person A when all of these are true: B starts at least 0.5 s after A started, while A is still talking; their voices overlap for at least 0.3 s; A stops before B does; B keeps talking for at least 1 s after A stops; and B's turn is at least 1.5 s long.</dd>
 <dd>This excludes short sounds like "mm-hmm", clean handovers, and cases where B talks over A but A keeps the floor.</dd>
 <dt>Questioning round</dt>
-<dd>A round starts when a senator (or the chair) talks for 10 s or more, after the time set as the start of questions. It ends when another senator starts a round. Rounds with less than 10 s of witness speech are left out.</dd>
+<dd>Questions start when the last witness begins their opening statement. After that, a round starts when a senator (or the chair) talks for 10 s or more. It ends when another senator starts a round. Rounds with less than 10 s of witness speech are left out.</dd>
 <dt>Witness share</dt>
 <dd>Witness talk time divided by the witness and questioner talk time in that round.</dd>
 </dl>

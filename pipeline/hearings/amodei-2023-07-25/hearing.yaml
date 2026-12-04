@@ -1,5 +1,5 @@
 slug: amodei-2023-07-25
-title: "Oversight of A.I.: Principles for Regulation"
+title: 'Oversight of A.I.: Principles for Regulation'
 date: 2023-07-25
 committee: Senate Judiciary Subcommittee on Privacy, Technology, and the Law
 official_transcript: https://www.govinfo.gov/content/pkg/CHRG-118shrg53503/html/CHRG-118shrg53503.htm
@@ -7,18 +7,50 @@ source:
   kind: youtube
   id: 3yorhctVvm4
   publisher: The Independent
-  format: "251"
+  format: '251'
   ext: webm
   sha256: 53c2c4700472c16d6191149a70ddc1c6f2ef42e9cca4dc435477b2e75ada93ac
 people:
-  amodei: {name: Dario Amodei, role: witness, title: "CEO, Anthropic"}
-  bengio: {name: Yoshua Bengio, role: witness, title: "Professor, Université de Montréal"}
-  russell: {name: Stuart Russell, role: witness, title: "Professor, UC Berkeley"}
-  blumenthal: {name: Richard Blumenthal, role: chair, party: D, state: CT}
-  hawley: {name: Josh Hawley, role: member, party: R, state: MO}
-  klobuchar: {name: Amy Klobuchar, role: member, party: D, state: MN}
-  blackburn: {name: Marsha Blackburn, role: member, party: R, state: TN}
-speakers: {}
+  amodei:
+    name: Dario Amodei
+    role: witness
+    title: CEO, Anthropic
+  bengio:
+    name: Yoshua Bengio
+    role: witness
+    title: Professor, Université de Montréal
+  russell:
+    name: Stuart Russell
+    role: witness
+    title: Professor, UC Berkeley
+  blumenthal:
+    name: Richard Blumenthal
+    role: chair
+    party: D
+    state: CT
+  hawley:
+    name: Josh Hawley
+    role: member
+    party: R
+    state: MO
+  klobuchar:
+    name: Amy Klobuchar
+    role: member
+    party: D
+    state: MN
+  blackburn:
+    name: Marsha Blackburn
+    role: member
+    party: R
+    state: TN
+speakers:
+  SPEAKER_00: blackburn
+  SPEAKER_01: amodei
+  SPEAKER_02: hawley
+  SPEAKER_03: klobuchar
+  SPEAKER_04: blumenthal
+  SPEAKER_05: russell
+  SPEAKER_06: bengio
 official_labels:
   Chair Blumenthal: blumenthal
   Senator Hawley: hawley
@@ -27,3 +59,11 @@ official_labels:
   Mr. Amodei: amodei
   Professor Bengio: bengio
   Professor Russell: russell
+questioning_start: 1763
+corrections:
+- - Amadei
+  - Amodei
+- - Ben Joe
+  - Bengio
+- - Ben's you
+  - Bengio

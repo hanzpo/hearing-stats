@@ -1,30 +1,210 @@
 slug: huang-2026-12-03
-title: "Protecting America's AI Advantage: Oversight of U.S. Export Controls"
+title: 'Protecting America''s AI Advantage: Oversight of U.S. Export Controls'
 date: 2026-12-03
 committee: Senate Committee on Banking, Housing, and Urban Affairs
 source:
   kind: youtube
   id: d-jQsrSTNhY
   publisher: Associated Press
-  format: "251"
+  format: '251'
   ext: webm
   sha256: dfb804145052562cd39cfd098382bac3993496668252448cc6a0133d9d6ad6c5
 people:
-  huang: {name: Jensen Huang, role: witness, title: "President and CEO, NVIDIA"}
-  scott: {name: Tim Scott, role: chair, party: R, state: SC}
-  warren: {name: Elizabeth Warren, role: member, party: D, state: MA}
-speakers: {}
+  huang:
+    name: Jensen Huang
+    role: witness
+    title: President and CEO, NVIDIA
+  scott:
+    name: Tim Scott
+    role: chair
+    party: R
+    state: SC
+  warren:
+    name: Elizabeth Warren
+    role: member
+    party: D
+    state: MA
+  crapo:
+    name: Mike Crapo
+    role: member
+    party: R
+    state: ID
+  reed:
+    name: Jack Reed
+    role: member
+    party: D
+    state: RI
+  rounds:
+    name: Mike Rounds
+    role: member
+    party: R
+    state: SD
+  warner:
+    name: Mark Warner
+    role: member
+    party: D
+    state: VA
+  tillis:
+    name: Thom Tillis
+    role: member
+    party: R
+    state: NC
+  van_hollen:
+    name: Chris Van Hollen
+    role: member
+    party: D
+    state: MD
+  kennedy:
+    name: John Kennedy
+    role: member
+    party: R
+    state: LA
+  cortez_masto:
+    name: Catherine Cortez Masto
+    role: member
+    party: D
+    state: NV
+  hagerty:
+    name: Bill Hagerty
+    role: member
+    party: R
+    state: TN
+  warnock:
+    name: Raphael Warnock
+    role: member
+    party: D
+    state: GA
+  lummis:
+    name: Cynthia Lummis
+    role: member
+    party: R
+    state: WY
+  kim:
+    name: Andy Kim
+    role: member
+    party: D
+    state: NJ
+  britt:
+    name: Katie Britt
+    role: member
+    party: R
+    state: AL
+  gallego:
+    name: Ruben Gallego
+    role: member
+    party: D
+    state: AZ
+  ricketts:
+    name: Pete Ricketts
+    role: member
+    party: R
+    state: NE
+  blunt_rochester:
+    name: Lisa Blunt Rochester
+    role: member
+    party: D
+    state: DE
+  banks:
+    name: Jim Banks
+    role: member
+    party: R
+    state: IN
+  alsobrooks:
+    name: Angela Alsobrooks
+    role: member
+    party: D
+    state: MD
+  cramer:
+    name: Kevin Cramer
+    role: member
+    party: R
+    state: ND
+  moreno:
+    name: Bernie Moreno
+    role: member
+    party: R
+    state: OH
+  mccormick:
+    name: Dave McCormick
+    role: member
+    party: R
+    state: PA
+speakers:
+  SPEAKER_00: moreno
+  SPEAKER_01: kim
+  SPEAKER_02: gallego
+  SPEAKER_03: banks
+  SPEAKER_04: ricketts
+  SPEAKER_05: britt
+  SPEAKER_06: blunt_rochester
+  SPEAKER_07: alsobrooks
+  SPEAKER_08: tillis
+  SPEAKER_09: huang
+  SPEAKER_10: reed
+  SPEAKER_11: crapo
+  SPEAKER_12: warnock
+  SPEAKER_13: van_hollen
+  SPEAKER_14: warner
+  SPEAKER_15: rounds
+  SPEAKER_16: kennedy
+  SPEAKER_17: cramer
+  SPEAKER_18: hagerty
+  SPEAKER_19: scott
+  SPEAKER_20: cortez_masto
+  SPEAKER_21: lummis
+  SPEAKER_22: warren
+  SPEAKER_23: mccormick
 corrections:
-  - ["Wong", "Huang"]
-  - ["Mr. Wang lied", "Mr. Huang lied"]
-  - ["Mr. Wang donated", "Mr. Huang donated"]
-  - ["Mr. Wang sure", "Mr. Huang sure"]
-  - ["Mr. Wang, when", "Mr. Huang, when"]
-  - ["Alice Wang", "Alice Huang"]
-  - ["Mr. Wang, I'd", "Mr. Huang, I'd"]
-  - ["Mr. Wang, this", "Mr. Huang, this"]
-  - ["Mr. Wang, do", "Mr. Huang, do"]
-  - ["Mr. Wang, you", "Mr. Huang, you"]
-  - ["Cravel", "Cramer"]
-  - ["Reid", "Reed"]
-  - ["Haggerty", "Hagerty"]
+- - Wong
+  - Huang
+- - Hwang
+  - Huang
+- - HWONG
+  - HUANG
+- - Mr. Hong
+  - Mr. Huang
+- - Alice Kuang
+  - Alice Huang
+- - mr juan
+  - Mr. Huang
+- - mr wrong
+  - Mr. Huang
+- - mr wang you
+  - Mr. Huang, you
+- - Mr. Wang lied
+  - Mr. Huang lied
+- - Mr. Wang sure
+  - Mr. Huang sure
+- - Mr. Wang, when
+  - Mr. Huang, when
+- - Alice Wang
+  - Alice Huang
+- - Mr. Wang, I'd
+  - Mr. Huang, I'd
+- - Mr. Wang, this
+  - Mr. Huang, this
+- - Mr. Wang, do
+  - Mr. Huang, do
+- - Navidia
+  - Nvidia
+- - Grable
+  - Crapo
+- - Rims
+  - Rounds
+- - Cortez Basto
+  - Cortez Masto
+- - Haggerty
+  - Hagerty
+- - Marino
+  - Moreno
+- - Kramer
+  - Cramer
+- - Reid
+  - Reed
+- - Senator, also Brooks
+  - Senator Alsobrooks
+- - bunt rochester
+  - Blunt Rochester
+questioning_start: 736
+notes:
+- SPEAKER_11 is mapped to Crapo because the chair says 'Senator Grable' (a mistranscription) right before the turn. Inferred, not yet confirmed from video.

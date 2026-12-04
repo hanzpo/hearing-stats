@@ -152,7 +152,7 @@ def compute(h, words, diar):
 
     labeled = assign_words(words["words"], excl)
     tturns = correct(transcript_turns(labeled), h.get("corrections", []))
-    ints = interruptions(turns)
+    ints = [x for x in interruptions(turns) if x["t"] >= start]
     rds = rounds(excl, turns, ints, people, start, end)
 
     secs = talk_seconds(turns)

@@ -101,7 +101,6 @@ def export(slug):
     idx = read_json(idx_path) if idx_path.exists() else []
     idx = [x for x in idx if x["slug"] != slug] + [{
         "slug": slug, "title": h["title"], "date": str(h["date"]), "committee": h["committee"],
-        "headline": h.get("headline", ""),
         "witnesses": [v["name"] for v in h["people"].values() if v["role"] == "witness"],
     }]
     write_json(idx_path, sorted(idx, key=lambda x: x["date"], reverse=True))

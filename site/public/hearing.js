@@ -59,34 +59,33 @@ document.getElementById("legend").append(
 
 const cols = [
   ["Senator", (r) => who(d, r.questioner), false],
-  ["Start", (r) => r.s, true],
   ["Senator talk", (r) => r.questioner_seconds, true],
   ["Witness talk", (r) => r.witness_seconds, true],
   ["Witness share", (r) => r.witness_seconds / (r.witness_seconds + r.questioner_seconds || 1), true],
-  ["Interrupted witness", (r) => r.interruptions_by_questioner, true],
-  ["Interrupted by witness", (r) => r.interruptions_of_questioner, true],
+  ["Cut off witness", (r) => r.interruptions_by_questioner, true],
+  ["Cut off by witness", (r) => r.interruptions_of_questioner, true],
 ];
-let sortKey = 1, sortDir = 1;
+let sortKey = -1, sortDir = 1;
 const table = document.getElementById("rounds");
 
 function drawRounds() {
   const rows = [...d.rounds].sort((a, b) => {
-    const x = cols[sortKey][1](a), y = cols[sortKey][1](b);
+    const f = sortKey < 0 ? (r) => r.s : cols[sortKey][1];
+    const x = f(a), y = f(b);
     return (x < y ? -1 : x > y ? 1 : 0) * sortDir;
   });
   table.replaceChildren(
     el("thead", {}, el("tr", {}, cols.map(([h, , num], i) =>
       el("th", {
         class: num ? "num" : "",
-        on: { click: () => { sortDir = sortKey === i ? -sortDir : i === 1 ? 1 : -1; sortKey = i; drawRounds(); } },
+        on: { click: () => { sortDir = sortKey === i ? -sortDir : i === 0 ? 1 : -1; sortKey = i; drawRounds(); } },
       }, h + (sortKey === i ? (sortDir > 0 ? " ↑" : " ↓") : "")),
     ))),
     el("tbody", {}, rows.map((r) => {
       const p = d.people[r.questioner];
-      const share = cols[4][1](r);
+      const share = cols[3][1](r);
       return el("tr", { on: { click: () => seek(r.s) } },
-        el("td", {}, who(d, r.questioner), " ", el("span", { class: "party" }, tagFor(p))),
-        el("td", { class: "num" }, clock(r.s)),
+        el("td", { class: "name" }, who(d, r.questioner), " ", el("span", { class: "party" }, tagFor(p))),
         el("td", { class: "num" }, minutes(r.questioner_seconds)),
         el("td", { class: "num" }, minutes(r.witness_seconds)),
         el("td", {}, el("div", { class: "share" },

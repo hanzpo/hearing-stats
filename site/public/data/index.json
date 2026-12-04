@@ -1,0 +1,22 @@
+[
+ {
+  "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+  "date": "2026-12-03",
+  "slug": "huang-2026-12-03",
+  "title": "Protecting America's AI Advantage: Oversight of U.S. Export Controls",
+  "witnesses": [
+   "Jensen Huang"
+  ]
+ },
+ {
+  "committee": "Senate Judiciary Subcommittee on Privacy, Technology, and the Law",
+  "date": "2023-07-25",
+  "slug": "amodei-2023-07-25",
+  "title": "Oversight of A.I.: Principles for Regulation",
+  "witnesses": [
+   "Dario Amodei",
+   "Yoshua Bengio",
+   "Stuart Russell"
+  ]
+ }
+]

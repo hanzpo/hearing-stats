@@ -36,12 +36,13 @@ export function el(tag, attrs = {}, ...kids) {
 
 export function summary(data) {
   const wit = Object.keys(data.people).filter((k) => data.people[k].role === "witness");
-  let qs = 0, ws = 0, byQ = 0, byW = 0;
+  const isW = (id) => wit.includes(id);
+  let qs = 0, ws = 0;
   for (const r of data.rounds) {
     qs += r.questioner_seconds;
     ws += r.witness_seconds;
-    byQ += r.interruptions_by_questioner;
-    byW += r.interruptions_of_questioner;
   }
+  const byQ = data.interruptions.filter((x) => isW(x.of) && !isW(x.by)).length;
+  const byW = data.interruptions.filter((x) => isW(x.by)).length;
   return { wit, share: ws / (ws + qs || 1), byQ, byW, rounds: data.rounds.length };
 }

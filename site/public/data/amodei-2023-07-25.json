@@ -1,0 +1,1610 @@
+{
+ "committee": "Senate Judiciary Subcommittee on Privacy, Technology, and the Law",
+ "date": "2023-07-25",
+ "duration": 8167.919,
+ "interruptions": [
+  {
+   "by": "russell",
+   "cut_at": 2715.961,
+   "of": "blumenthal",
+   "overlap": 0.928,
+   "t": 2715.033
+  },
+  {
+   "by": "hawley",
+   "cut_at": 2810.714,
+   "of": "amodei",
+   "overlap": 0.422,
+   "t": 2810.292
+  },
+  {
+   "by": "hawley",
+   "cut_at": 3178.555,
+   "of": "amodei",
+   "overlap": 0.759,
+   "t": 3177.796
+  },
+  {
+   "by": "klobuchar",
+   "cut_at": 3474.442,
+   "of": "bengio",
+   "overlap": 0.405,
+   "t": 3474.037
+  },
+  {
+   "by": "russell",
+   "cut_at": 3741.235,
+   "of": "klobuchar",
+   "overlap": 2.514,
+   "t": 3738.721
+  },
+  {
+   "by": "blumenthal",
+   "cut_at": 3895.962,
+   "of": "klobuchar",
+   "overlap": 0.337,
+   "t": 3895.625
+  },
+  {
+   "by": "blackburn",
+   "cut_at": 4062.603,
+   "of": "russell",
+   "overlap": 1.418,
+   "t": 4061.185
+  },
+  {
+   "by": "blackburn",
+   "cut_at": 4068.256,
+   "of": "russell",
+   "overlap": 0.354,
+   "t": 4067.902
+  },
+  {
+   "by": "blackburn",
+   "cut_at": 4187.731,
+   "of": "russell",
+   "overlap": 0.574,
+   "t": 4187.157
+  },
+  {
+   "by": "blackburn",
+   "cut_at": 4417.45,
+   "of": "russell",
+   "overlap": 1.333,
+   "t": 4416.117
+  },
+  {
+   "by": "blumenthal",
+   "cut_at": 6107.228,
+   "of": "russell",
+   "overlap": 0.961,
+   "t": 6106.267
+  },
+  {
+   "by": "bengio",
+   "cut_at": 6188.482,
+   "of": "blumenthal",
+   "overlap": 0.557,
+   "t": 6187.925
+  },
+  {
+   "by": "bengio",
+   "cut_at": 6228.661,
+   "of": "blumenthal",
+   "overlap": 1.519,
+   "t": 6227.142
+  },
+  {
+   "by": "blumenthal",
+   "cut_at": 7134.376,
+   "of": "hawley",
+   "overlap": 0.979,
+   "t": 7133.397
+  }
+ ],
+ "manifest": {
+  "audio": {
+   "audio.wav": "c3f80702872f20fd56574522098ed5c381218e4cd23e6576df5456de9f1cea8e"
+  },
+  "diarize": {
+   "diarization.json": "b6c563ef01900f12ae703fd45d813b16ca0e1aa3a4466fcc589b72ed2993af79"
+  },
+  "stats": {
+   "stats.json": "c015b730a32591868828f3de849acf7befbcc0fb7195f568d91fdfffea95fd9e"
+  },
+  "transcribe": {
+   "words.json": "c3dda4f508c108c117a37298a6046137e3f4ae324a2da10ad62e1d4ffde485b8"
+  }
+ },
+ "offset": 0,
+ "people": {
+  "amodei": {
+   "interrupted": 2,
+   "interruptions_made": 0,
+   "name": "Dario Amodei",
+   "role": "witness",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 0.0,
+   "round_seconds_witness": 0.0,
+   "rounds": 0,
+   "seconds": 1447.13,
+   "title": "CEO, Anthropic",
+   "words": 4439
+  },
+  "bengio": {
+   "interrupted": 1,
+   "interruptions_made": 2,
+   "name": "Yoshua Bengio",
+   "role": "witness",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 0.0,
+   "round_seconds_witness": 0.0,
+   "rounds": 0,
+   "seconds": 1142.717,
+   "title": "Professor, Université de Montréal",
+   "words": 2731
+  },
+  "blackburn": {
+   "interrupted": 0,
+   "interruptions_made": 4,
+   "name": "Marsha Blackburn",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 4,
+   "round_seconds_own": 318.803,
+   "round_seconds_witness": 178.605,
+   "rounds": 1,
+   "seconds": 318.803,
+   "state": "TN",
+   "words": 713
+  },
+  "blumenthal": {
+   "interrupted": 3,
+   "interruptions_made": 3,
+   "name": "Richard Blumenthal",
+   "party": "D",
+   "role": "chair",
+   "round_interrupted_by_witness": 3,
+   "round_interruptions_of_witness": 1,
+   "round_seconds_own": 1239.845,
+   "round_seconds_witness": 1905.587,
+   "rounds": 4,
+   "seconds": 1919.755,
+   "state": "CT",
+   "words": 4402
+  },
+  "hawley": {
+   "interrupted": 1,
+   "interruptions_made": 2,
+   "name": "Josh Hawley",
+   "party": "R",
+   "role": "member",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 2,
+   "round_seconds_own": 691.304,
+   "round_seconds_witness": 704.853,
+   "rounds": 3,
+   "seconds": 920.449,
+   "state": "MO",
+   "words": 2935
+  },
+  "klobuchar": {
+   "interrupted": 2,
+   "interruptions_made": 1,
+   "name": "Amy Klobuchar",
+   "party": "D",
+   "role": "member",
+   "round_interrupted_by_witness": 1,
+   "round_interruptions_of_witness": 1,
+   "round_seconds_own": 247.659,
+   "round_seconds_witness": 362.267,
+   "rounds": 1,
+   "seconds": 367.369,
+   "state": "MN",
+   "words": 1044
+  },
+  "russell": {
+   "interrupted": 5,
+   "interruptions_made": 2,
+   "name": "Stuart Russell",
+   "role": "witness",
+   "round_interrupted_by_witness": 0,
+   "round_interruptions_of_witness": 0,
+   "round_seconds_own": 0.0,
+   "round_seconds_witness": 0.0,
+   "rounds": 0,
+   "seconds": 1421.748,
+   "title": "Professor, UC Berkeley",
+   "words": 3570
+  }
+ },
+ "questioning_start": 1763.0,
+ "rounds": [
+  {
+   "e": 2810.292,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 1,
+   "questioner": "blumenthal",
+   "questioner_seconds": 202.074,
+   "s": 2078.677,
+   "seconds": {
+    "amodei": 74.858,
+    "bengio": 156.904,
+    "blumenthal": 202.074,
+    "hawley": 3.171,
+    "russell": 247.419
+   },
+   "witness_seconds": 479.181
+  },
+  {
+   "e": 3265.023,
+   "interruptions_by_questioner": 2,
+   "interruptions_of_questioner": 0,
+   "questioner": "hawley",
+   "questioner_seconds": 261.008,
+   "s": 2810.292,
+   "seconds": {
+    "amodei": 175.196,
+    "blumenthal": 1.687,
+    "hawley": 261.008
+   },
+   "witness_seconds": 175.196
+  },
+  {
+   "e": 3902.493,
+   "interruptions_by_questioner": 1,
+   "interruptions_of_questioner": 1,
+   "questioner": "klobuchar",
+   "questioner_seconds": 247.659,
+   "s": 3265.023,
+   "seconds": {
+    "amodei": 103.594,
+    "bengio": 84.83,
+    "blumenthal": 7.881,
+    "hawley": 0.473,
+    "klobuchar": 247.659,
+    "russell": 173.843
+   },
+   "witness_seconds": 362.267
+  },
+  {
+   "e": 4426.563,
+   "interruptions_by_questioner": 4,
+   "interruptions_of_questioner": 0,
+   "questioner": "blackburn",
+   "questioner_seconds": 318.803,
+   "s": 3902.493,
+   "seconds": {
+    "blackburn": 318.803,
+    "blumenthal": 0.473,
+    "russell": 178.605
+   },
+   "witness_seconds": 178.605
+  },
+  {
+   "e": 5161.165,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "blumenthal",
+   "questioner_seconds": 213.975,
+   "s": 4426.563,
+   "seconds": {
+    "amodei": 64.8,
+    "bengio": 159.299,
+    "blumenthal": 213.975,
+    "russell": 210.043
+   },
+   "witness_seconds": 434.142
+  },
+  {
+   "e": 5807.815,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "hawley",
+   "questioner_seconds": 342.444,
+   "s": 5161.165,
+   "seconds": {
+    "amodei": 228.167,
+    "blumenthal": 0.557,
+    "hawley": 342.444,
+    "russell": 51.486
+   },
+   "witness_seconds": 279.653
+  },
+  {
+   "e": 6780.085,
+   "interruptions_by_questioner": 1,
+   "interruptions_of_questioner": 2,
+   "questioner": "blumenthal",
+   "questioner_seconds": 401.62,
+   "s": 5807.815,
+   "seconds": {
+    "amodei": 140.348,
+    "bengio": 142.238,
+    "blumenthal": 401.62,
+    "hawley": 0.101,
+    "russell": 180.393
+   },
+   "witness_seconds": 462.979
+  },
+  {
+   "e": 7134.038,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "hawley",
+   "questioner_seconds": 87.852,
+   "s": 6780.085,
+   "seconds": {
+    "amodei": 125.348,
+    "bengio": 67.129,
+    "blumenthal": 1.114,
+    "hawley": 87.852,
+    "russell": 57.527
+   },
+   "witness_seconds": 250.004
+  },
+  {
+   "e": 8167.919,
+   "interruptions_by_questioner": 0,
+   "interruptions_of_questioner": 0,
+   "questioner": "blumenthal",
+   "questioner_seconds": 422.176,
+   "s": 7134.038,
+   "seconds": {
+    "amodei": 239.675,
+    "bengio": 219.274,
+    "blumenthal": 422.176,
+    "hawley": 0.338,
+    "klobuchar": 0.354,
+    "russell": 70.336
+   },
+   "witness_seconds": 529.285
+  }
+ ],
+ "rules": {
+  "interruption_min_hold_after": 1.0,
+  "interruption_min_lead": 0.5,
+  "interruption_min_overlap": 0.3,
+  "interruption_min_turn": 1.5,
+  "round_merge_gap": 2.0,
+  "round_min_turn": 10.0,
+  "round_min_witness": 10.0,
+  "turn_merge_gap": 0.5,
+  "word_snap": 1.0
+ },
+ "slug": "amodei-2023-07-25",
+ "source": {
+  "id": "3yorhctVvm4",
+  "kind": "youtube",
+  "publisher": "The Independent"
+ },
+ "title": "Oversight of A.I.: Principles for Regulation",
+ "turns": [
+  {
+   "e": 20.92,
+   "p": "bengio",
+   "s": 0.0,
+   "text": "Witnesses for being here, I know you've come a long distance, and for being here, I know you've come a long distance, and to the ranking member, Senator Hawley, for being here as well, on a day when many of us are flying back, I think less than an hour ago, so forgive me for being a little bit late, I know many of you have flown in as well, and many of you have flown in as well,"
+  },
+  {
+   "e": 42.14,
+   "p": "blumenthal",
+   "s": 20.92,
+   "text": "and thank you to all of our audience, and many are outside the hearing room. Many are outside the hearing room. It began with a voice, not my voice, although it sounded exactly like mine, because it was taken from four speeches, not my words,"
+  },
+  {
+   "e": 42.62,
+   "p": "bengio",
+   "s": 42.26,
+   "text": "but an"
+  },
+  {
+   "e": 44.38,
+   "p": "blumenthal",
+   "s": 42.62,
+   "text": "introduction, not my words,"
+  },
+  {
+   "e": 45.9,
+   "p": "bengio",
+   "s": 44.4,
+   "text": "but concocted by"
+  },
+  {
+   "e": 46.24,
+   "p": "blumenthal",
+   "s": 45.9,
+   "text": "chat"
+  },
+  {
+   "e": 48.26,
+   "p": "bengio",
+   "s": 46.24,
+   "text": "GPT, that"
+  },
+  {
+   "e": 48.72,
+   "p": "blumenthal",
+   "s": 48.26,
+   "text": "actually"
+  },
+  {
+   "e": 51.06,
+   "p": "bengio",
+   "s": 48.72,
+   "text": "mesmerized"
+  },
+  {
+   "e": 210.72,
+   "p": "blumenthal",
+   "s": 51.06,
+   "text": "and deeply frightened a lot of people who saw and heard it. the opening today my opening at least is not going to be as dramatic but the fears that I heard as I went back to Connecticut and also heard from people around the country were supported by that kind of voice impersonation and content creation and what I have heard again and again and again and the word that has been used so repeatedly is scary scary when it comes to artificial intelligence and as much as I may tell people you know there's enormous good here potential for benefits in curing diseases helping to solve climate change workplace workplace efficiency, what rivets their attention is the science fiction image of an intelligence device out of control, autonomous, self-replicating, potentially creating diseases, pandemic-grade raid viruses or other kinds of evils purposely engineered by people or simply the result of mistakes, not malign intention. And frankly, the nightmares are reinforced in a way by the testimony that I've read from each of you. you. In no way disparagingly do I say that those fears are reinforced because I think you have provided objective, fact-based views on what the dangers are and the risks and potentially even human extension and existential threat, which has been mentioned by many more than just the three of you experts who know firsthand the potential for harm but these fears need to be addressed and i think can be addressed through many of the suggestions that you are making to us and others as well i've come to the conclusion that we need some kind of regulatory agency but not just a reactive proactive body, not just a passive rules-of-the-road-maker"
+  },
+  {
+   "e": 213.66,
+   "p": "unknown",
+   "s": 210.72,
+   "text": "edicts"
+  },
+  {
+   "e": 418.4,
+   "p": "blumenthal",
+   "s": 213.66,
+   "text": "on what guardrails should be, but actually investing proactively in research so that we develop countermeasures against the kind of autonomous, out-of-control scenarios that are potential dangers, an artificial intelligence device that is, in effect, programmed to resist any turning off, a decision by AI to begin nuclear reaction to a non-existent attack. The White House certainly has recognized the urgency with a historic meeting of the seven major companies, which made eight profoundly significant commitments, and I commend and thank the President of the United States for recognizing the need to act. but we all know and you have pointed out in your testimony that these commitments are unspecific and unenforceable a number of them on the most serious issues say that they will give attention to the problem all good but it's only a start and I know the doubters about Congress and about our ability to act but the urgency here demands action the future is not science fiction or fantasy it's not even the future it's here and now and a number of you have put the timeline at two years before we see some of the biological most severe dangers it may be shorter because Because the kinds of pace of development is not only stunningly fast, it is also accelerated at a stunning pace. Because of the quantity of chips, the speed of chips, the effectiveness of algorithms, it is an inexorable flow of development. development. We can condemn it, we can regret it, but it is real. And the White House's principles actually align with a lot of what we have said among us in Congress and notably in the last hearing that we held. We're here now because AI is already having a significant impact on our economy safety and democracy the dangers are not just extinction but loss of jobs one of potentially the worst nightmares that we have each day these issues are more common more serious and more difficult to solve and we can't repeat the mistakes that we made on social media which was to delay and disregard the dangers so the goal for this hearing is to lay the ground for legislation to go from general principles to specific recommendations to use this hearing to write real laws enforceable laws"
+  },
+  {
+   "e": 420.92,
+   "p": "unknown",
+   "s": 418.4,
+   "text": "in"
+  },
+  {
+   "e": 592.1,
+   "p": "blumenthal",
+   "s": 420.92,
+   "text": "our past two hearings we heard from panelists that section 230 the legal shield that protects social media should not apply to AI based on that feedback back. Senator Hawley and I introduced the No Section 230 Immunity for AI Act. Building on our previous hearing, I think there are core standards that we are building bipartisan consensus around. And I welcome hearing from many others on these potential rules, establishing Establishing a licensing regime for companies that are engaged in high-risk AI development, a testing and auditing regimen by objective third parties or by, preferably, the new entity that we will establish. Imposing legal limits on certain uses related to elections. Senator Klobuchar has raised this danger directly. related to nuclear warfare. China apparently agrees that AI should not govern the use of nuclear warfare, requiring transparency about the limits and use of AI models. This includes watermarking, labeling, disclosure when AI is being used, and data access. Data access for researchers. So I appreciate the commitments that have been made by anthropic open AI and others at the White House related to security testing and transparency last week it shows these goals are achievable and that they will not stifle innovation which has to be an objective avoid stifling innovation we need to be creative about the kind of agency or entity the body or administration it can be called administration and office, I think the language is less important than its real enforcement power and the resources invested in it. We are really lucky, very very fortunate to be joined by three true experts today. One of the most distinguished panels I have seen in my time in the United States Congress, which is only about 12 years, one of the leading AI companies which was founded with the the goal of developing AI that is helpful, honest, and harmless, a researcher whose groundbreaking work led him to be recognized as one of the godfathers of AI and a computer science professor whose publications and testimony on the ethics of AI have shaped regulatory efforts like the EU AI Act. So welcome to all of you, and thank you so much for being here. I turn to the ranking member, Senator Hawley."
+  },
+  {
+   "e": 835.56,
+   "p": "hawley",
+   "s": 594.0,
+   "text": "Thank you very much, Mr. Chairman. Thanks to all of our witnesses for being here. I want to start by thanking the Chairman, Senator Blumenthal, for his terrific work on these hearings. It's been a privilege to get to work with him. These have been incredibly substantive hearings. I'm really looking forward to hearing from each of you today. I want to thank his staff for their terrific work. It takes a lot of effort to put together hearings of these substance. and I want to thank Senator Blumenthal for being willing to do something about this problem as he alluded to a moment ago he and I a few weeks ago introduced the first bipartisan bill to put safeguards around AI development the first bill to be introduced in United States Senate which will protect the right of Americans to vindicate their privacy their personal safety and their interests in court against any company that would develop or deploy AI this is is an absolutely critical foundational right. You can give Americans paper rights, parchment rights, as our founder said, all you want. If they can't get into court to enforce them, they don't mean anything. And so I think it's significant that our first bipartisan effort is to guarantee that every American will have the right to vindicate their rights, their interests, their privacy, their data protection, their kids' safety in court. And I look forward to more to come with Senator Blumenthal all, and with other members who I know are interested in this, I think that for my part, I have expressed my own sense of what our priorities ought to be when it comes to legislation. It's very simple. Workers, kids, consumers, and national security. As AI develops, we've got to make sure that we have safeguards in place that will ensure this new technology is actually good for the American people. I'm confident it'll be good for the companies. I have no doubt about that the biggest companies in the world who currently make money hand over fist in this country and benefit from our laws i know they'll they'll be great google microsoft meta many of whom have invested in the companies we're going to talk to today and we'll get into that a little bit more in just a minute but i'm confident they're going to do great what i'm less confident of is that the american people are going to do all right so i'm less interested in the corporation's profitability. In fact, I'm not interested in that at all. I'm interested in protecting the rights of American workers and American families and American consumers against these massive companies that threaten to become a total law unto themselves. Imagine, you want to talk about a dystopia? Imagine a world in which AI is controlled by one or two or three corporations that are basically governments unto themselves and then the United States government and foreign weren't entities. Talk about a massive accretion of power from the people to the powerful. That is the true nightmare. And for my money, that is what this body has got to prevent. We want to see technology developed in a way that actually benefits the people, the workers, the kids, and the families of this country. And I think the real question before Congress is, will Congress actually do anything? As Senator Blumenthal, I think, put his finger on it precisely. I mean, look at what this congress did or did not do with regard to these very same companies these same behemoth companies when it came to social media it's all the same players let's be honest we're talking about the same people and ai as we were in social media it's google again it's microsoft it's meta it's all the same people and what i notice is in my short time in the senate there's a lot of talk about doing something about big tech and absolutely zero movement to actually put put meaningful legislation on the floor of the United States Senate and do something about it. So I think the real question is, will the Senate actually act? Will the leadership in both parties, both parties, will it actually be willing to act? We've had a lot of talk, but now is the time for action. And I think if the urgency of the new generative AI technology does not make that clear to folks, then you'll never be convinced. And to me, that really defines the urgent needs of this moment. Thank you, Mr. Chairman."
+  },
+  {
+   "e": 841.92,
+   "p": "blumenthal",
+   "s": 837.9,
+   "text": "I'm going to turn to Senator Klobuchar in case she has some remarks."
+  },
+  {
+   "e": 844.76,
+   "p": "klobuchar",
+   "s": 842.2,
+   "text": "Thank you. A woman of action, I hope, Senator Hawley."
+  },
+  {
+   "e": 848.6,
+   "p": "blumenthal",
+   "s": 844.94,
+   "text": "Definitely a woman of action and someone who has invested a lot of time."
+  },
+  {
+   "e": 966.62,
+   "p": "klobuchar",
+   "s": 848.74,
+   "text": "Yes. Well, I just want to thank both of you for doing this. I mostly just want to hear from the witnesses. I do agree with both Senator Blumenthal and Senator Hawley. This is the moment. moment, and the fact that this has been bipartisan so far in the work that Senator Schumer, Senator Young are doing, the work that is going on in this subcommittee with the two of you, and the work Senator Hawley and I are also engaged in, and some of the other issues related to this. I actually think that if we don't act soon, we could decay into not just partisanship, but inaction. action and the point that Senator Hawley just made is right we didn't get ahead of the Congress didn't get ahead of with section 230 and the like and some of the things that were done for maybe good reasons at the time and then didn't do anything and now you've got kids getting addicted to fentanyl and you've got off that they get online you've got privacy issues you've got kids being exposed to content they shouldn't see you've got small businesses that have been pushed down search engines and the like and I still think we can fix some of that but this is certainly a moment to engage and I'm actually really excited about what we can get done the potential for good here but what we can do to put in guardrails and have an American way of putting things in place and not just defer to the rest of the world which is what's starting to happen on some of the other topics I raised so I'm particularly interested which is not as much our focus today on the election side and democracy and making sure that we do not have these ads that aren't the real people I don't care what political party people are with that we are give voters the information they need to make a decision and that we are able to protect our democracy and there's some good work being done on that front so thank you let"
+  },
+  {
+   "e": 1120.3,
+   "p": "blumenthal",
+   "s": 966.62,
+   "text": "me introduce the witnesses and seize this moment to let you have the floor. We're gonna be joined by Dario Amodei, who is the CEO of Anthropic, an AI safety and research company. It's a public benefit corporation dedicated to building steerable AI systems that people can rely on and generating research about the opportunities and risks of AI. anthropics AI assistant Claude is based on its research into training helpful honest and harmless AI systems Yashua Bengio is a recognized worldwide recognized leading expert in artificial intelligence he is known for his conceptual and engineering breakthroughs in artificial neural networks and deep learning he pioneered many of the discoveries and advances that have led us to this point today and he's a full professor in the Department of Computer Science and operations research at the University of Montreal and the founder and scientific director of Mila Quebec artificial intelligence Institute one of the largest academic institutes in deep learning and one of the three federally funded centers of excellence in AI research and innovation in Canada. With apologies, I'm not going to repeat all the awards and recognitions that you've received because it would probably take the rest of the afternoon. We're also honored to be joined by Stuart Russell. He received his BA with first-class honors in physics from Oxford University in 1982 and his PhD in computer science from Stanford 1986 he then joined the faculty of the University of California at Berkeley where his professor and formerly chair of electrical engineering and computer sciences and the holder of the Smith's data chair in engineering director of the Center for human compatible AI and director of the Kavli Center for ethics science and the public he's also served as an adjunct professor of neurological surgery at UC San Francisco again many honors and recognitions all of you have received in accordance with the custom of our committee I'm going to ask you to stand and take an oath"
+  },
+  {
+   "e": 1124.34,
+   "p": "unknown",
+   "s": 1120.3,
+   "text": "you"
+  },
+  {
+   "e": 1139.62,
+   "p": "blumenthal",
+   "s": 1124.34,
+   "text": "solemnly swear that the testimony you're about to give is the truth the whole truth and nothing nothing but the truth, it will help you God. Thank you. Mr. Amodei, we'll begin with you."
+  },
+  {
+   "e": 1142.64,
+   "p": "unknown",
+   "s": 1141.76,
+   "text": "Chairman Blumenthal,"
+  },
+  {
+   "e": 1440.72,
+   "p": "amodei",
+   "s": 1142.8,
+   "text": "Ranking Member Hawley, and members of the committee, thank you for the opportunity to discuss the risks and oversight of AI with you. Anthropic is a public benefit corporation that aims to lead by example in developing and publishing techniques to make AI systems safer and more controllable and by deploying these safety techniques in state-of-the-art models research conducted by anthropic includes constitutional AI a method for training AI systems to behave according to an explicit set of principles early work on red teaming or adversarial testing of AI systems to uncover bad behavior and foundational work in AI interpretability, the science of trying to understand why AI systems behave the way they do. This month, after extensive testing, we were proud to launch our AI model, CLAWD2, for US users. CLAWD2 puts many of these safety improvements into practice. While we're the first to admit that our measures are still far from perfect, we believe they're an important step forward in a race to the top on safety. We hope we can inspire other researchers and companies to do even better. AI will help our country accelerate progress in medical research, education, and many other areas. As you said in your open remarks, the benefits are great. I would not have founded Anthropic if I did not believe AI's benefits could outweigh its risks. However, it is very critical that we address the risks. My written testimony covers three categories of risks. Short-term risks that we face right now, such as bias, privacy, misinformation. information, medium-term risks related to misuse of AI systems as they become better at science and engineering tasks, and long-term risks related to whether models might threaten humanity as they become truly autonomous, which you also mentioned in your open testimony. In these short remarks, I want to focus on the medium-term risks, which present an alarming combination of imminence and severity. Specifically, Anthropic is concerned that AI could empower a much larger set of actors to misuse biology. Over the last six months, Anthropic, in collaboration with world-class biosecurity experts, has conducted an intensive study of the potential for AI to contribute to the misuse of biology. Today, certain steps in bioweapons production involve knowledge that can't be found on Google or in textbooks and requires a high level of specialized expertise, this being one of the things that currently keeps us safe from attacks. attacks. We found that today's AI tools can fill in some of these steps, albeit incompletely and unreliably. In other words, they are showing the first nascent signs of danger. However, a straightforward extrapolation of today's systems to those we expect to see in two to three years suggests a substantial risk that AI systems will be able to fill in all the missing pieces, enabling many more actors to carry out large-scale biological attacks. acts. We believe this represents a grave threat to U.S. national security. We have instituted mitigations against these risks in our own deployed models, briefed a number of U.S. government officials, all of whom found the results disquieting, and are piloting a responsible disclosure process with other AI companies to share information on this and similar risks. However, private action is not enough. This risk, and many others like it requires a systemic policy response. We recommend three broad classes of actions. First, the US must secure the AI supply chain in order to maintain its lead while keeping these technologies out of the hands of bad actors. This supply chain runs from semiconductor manufacturing equipment to chips and even the security of AI models stored on the servers of companies like ours. Second, we recommend a testing and auditing regime for new and more powerful models similar to cars or airplanes ai models of the near future will be powerful machines that possess great utility but can be lethal if designed incorrectly or misused new ai models should have to pass a rigorous battery of safety tests before they can be released to the public at all including tests by third parties and national security experts in government third we should recognize the science of testing and auditing for ai systems systems is in its infancy. It is not currently easy to detect all the bad behaviors an AI system is capable of without first broadly deploying it to users, which is what creates the risk. Thus, it is important to fund both measurement and research on measurement to ensure a testing and auditing regime is actually effective. Funding NIST and the National AI Research Resource are two examples of ways to ensure America leads here. The three directions above are synergistic. Responsible supply chain policies help give give America enough breathing room to impose rigorous standards on our own companies without ceding our national lead to adversaries. And funding measurement, in turn, makes these rigorous standards meaningful. The balance between mitigating AI's risks and maximizing its benefits will be a difficult one, but I am confident that our country can rise to the challenge. Thank you."
+  },
+  {
+   "e": 1448.64,
+   "p": "blumenthal",
+   "s": 1442.38,
+   "text": "Thank you very much. Why don't we go to Ms. Bengio?"
+  },
+  {
+   "e": 1757.42,
+   "p": "bengio",
+   "s": 1450.7,
+   "text": "Chairman Blumenthal, Ranking Member Hawley, members of the Judiciary Committee, thank you for the invitation to speak today. The capabilities of AI systems have steadily increased over the last two decades thanks to advances in deep learning that I and others introduced. While this revolution has the potential to enable tremendous progress and and innovation, it also entails a wide range of risks, from immediate ones like discrimination to growing ones like disinformation, and even more concerning ones in the future like loss of control of superhuman AIs. Recently, I and many others have been surprised by the giant leap realized by systems like ChatGPT to the point where it becomes difficult to discern whether one is interacting with another human or a machine. These advancements have led many top AI researchers, including myself, to revise our estimates of when human-level intelligence could be achieved. Previously thought to be decades or even centuries away, we now believe it could be within a few years or decades. The shorter time frame, say five years, is really worrisome because we'll need more time to effectively mitigate the potentially significant threats to democracy, national security, and our collective future. As Sam Altman said here, if this technology goes wrong, it could go terribly wrong. These severe risks could arise either intentionally because of malicious actors using AI systems to achieve harmful goals or unintentionally if an AI system develops strategies that are misaligned with our values and norms. I would like to emphasize four factors that governments can focus on in their regulatory efforts to mitigate all ai harms and risks first access limiting who has access to powerful ai systems structuring the proper protocols duties oversight and incentives for them to act safely second alignment ensuring that ai systems will act as intended in agreement with their values and norms third raw intellectual power which depends on the level of sophistication of the algorithms and the scale of computing resources and of data sets and fourth scope of actions the potential for harm an AI system can affect indirectly for example through human actions or or directly, for example, through the internet. So looking at risks through the lens of each of these four factors, access, alignment, intellectual power, and scope of actions, is critical to designing appropriate government interventions. I firmly believe that urgent efforts, preferably in the coming months, are required in the following three areas. First, the coordination of highly agile national and international regulatory frameworks and liability incentives that bolster safety this would require licenses for people and organizations with standardized duties to evaluate and mitigate potential harm allow independent audits and restrict AI systems with unacceptable levels of risk second because the current methodologies are not demonstrably safe significantly significantly accelerate global research endeavors focused on AI safety, enabling the informed creation of essential regulations, protocols, safe AI methodologies, and governance structures. And third, research on countermeasures to protect society from potential rogue AIs, because no regulation is going to be perfect. This research in AI and international security should be conducted with several highly secure and decentralized labs operating under multilateral oversight to mitigate an AI arms race. Given the significant potential for detrimental consequences, we must therefore allocate substantial additional resources to safeguard our future at least as much as we are collectively globally investing in increasing the capabilities of AI. I believe we have a moral responsibility to mobilize our greatest minds and make major investments in a bold and internationally coordinated effort to fully reap the economic and social benefits of AI while protecting society and our shared future against its potential perils. Thank you for your attention to this pressing matter i look forward to your questions thank"
+  },
+  {
+   "e": 1760.0,
+   "p": "blumenthal",
+   "s": 1757.42,
+   "text": "you very much professor professor russell"
+  },
+  {
+   "e": 1967.4,
+   "p": "russell",
+   "s": 1762.96,
+   "text": "thank you chair blumenthal and ranking member hawley and members of the subcommittee for the invitation to speak today and for your excellent work on this vital issue ai as we all know is the study of how to make machines intelligent its stated goal is general purpose artificial intelligence sometimes called AGI or artificial general intelligence machines that match or exceed human capabilities in every relevant dimension the last 80 years have seen a lot of progress towards that goal for most of that time we created systems whose internal operations we understood drawing on centuries of work in mathematics statistics philosophy and operations research. Over the last decade, that has changed. Beginning with vision and speech recognition and now with language, the dominant approach has been end-to-end training of circuits with billions or trillions of adjustable parameters. The success of these systems is undeniable, but their internal principles of operation remain a mystery. This is particularly true for the large language models, or LLMs, such as ChatGPT. Many researchers now see AGI on the horizon. In my view, LLMs do not constitute AGI, but they are a piece of the puzzle. We're not sure what shape the piece is yet or how it fits into the puzzle, but the field is working hard on those questions and progress is rapid. If we succeed, the the upside could be enormous. I have estimated a cash value of at least $14 quadrillion for this technology, a huge magnet in the future pulling us forward. On the other hand, Alan Turing, the founder of computer science, warned in 1951 that once AI outstrips our feeble powers, we should have to expect the machines to take control. We have pretty much completely ignored this warning. It's as if an alien civilization warned us by email of its impending arrival and we replied humanity is currently out of the office. Fortunately humanity is now back in the office and has read the email from the the aliens. Of course, many of the risks from AI are well-recognized already, including bias, disinformation, manipulation, and impacts on employment. I'm happy to discuss any of these, but most of my work over the last decade has been on the problem of control. How do we maintain power forever over entities more powerful than ourselves? The core problem we have studied comes from AI systems pursuing fixed objectives that are misspecified, the so-called King Midas problem. For example, social media algorithms were trained to maximize clicks and learn to do so by manipulating human users and polarizing societies. But with LLMs, we don't even know what their objectives are. They learn to imitate humans and probably absorb all two human goals in the the process"
+  },
+  {
+   "e": 1970.14,
+   "p": "unknown",
+   "s": 1967.4,
+   "text": "now"
+  },
+  {
+   "e": 1993.6,
+   "p": "russell",
+   "s": 1970.14,
+   "text": "regulation is often said to stifle innovation but there is no real trade-off between safety and innovation an AI system that harms human beings is simply not good AI and I believe analytic predictability is as essential for safe AI as it is for the autopilot on an airplane"
+  },
+  {
+   "e": 1996.56,
+   "p": "unknown",
+   "s": 1993.6,
+   "text": "this"
+  },
+  {
+   "e": 2077.48,
+   "p": "russell",
+   "s": 1996.56,
+   "text": "committee The Committee has discussed ideas such as third-party testing, licensing, national agency, and international coordinating body, all of which I support. Here are some more ways to, as it's said, move fast and fix things. First, an absolute right to know if one is interacting with a person or a machine. Second, no algorithms that can decide to kill human beings, particularly when attached to nuclear weapons. Third, a kill switch that must be activated if systems break into other computers or replicate themselves. Fourth, go beyond the voluntary steps announced last Friday. Systems that break the rules must be recalled from the market for anything from defaming real individuals to helping terrorists build biological weapons. Now, developers may argue that preventing these behaviors is too hard because LLMs have no notion of truth and are just trying to help. This is no excuse. Eventually, and the sooner the better, I would say, we will develop forms of AI that are provably safe and beneficial, which can then be mandated. Until then, we need real regulation and a pervasive culture of safety. Thank you."
+  },
+  {
+   "e": 2240.48,
+   "p": "blumenthal",
+   "s": 2078.08,
+   "text": "Thank you very much. I'll begin the questioning. We're going to have seven-minute rounds. I expect we'll have many more than one, given the challenges and complexity that you all have raised so eloquently. I have to say, Professor Russell, you also, in your testimony, the written testimony, recount a remark of Lord Rutherford, September 11th, 1933, at a conference when he was asked about atomic energy, and he said, quote, anyone who looks for a source of power in the transformation of the atoms is talking moonshine, end quote. The ideas about the limits of human ingenuity have been proven wrong again and again and again, and we've managed to do things that people thought unthinkable, Whether it's the Manhattan Project, under the guidance of Robert Oppenheimer, who now has become a boldface term in popular print, or putting man on the moon, which many thought was impossible to do. So we know how to do big things. this is a big thing that we must do and we have to be back in the office to answer that email that is in fact a siren blaring for everyone to hear and see AI is here and beware of what it will do if we don't do something to to control it. And not just in some distant point in the future, but as all of you have said, with a time horizon that would have been thought unimaginable just a few years ago, unimaginably quick. Let me ask each of you because part of that time horizon is our next election in 2024. 2024, and if there's nothing that focuses the attention of Congress, it is an election. Nothing better than an election to focus the attention of Congress. Let me ask each of you what you see as the immediate threats to the integrity of our election system, whether it's the result of misinformation or manipulation of electoral counts or any of the possible areas where you see an immediate danger as we go into this next election I'll begin with you mr. Amadeo"
+  },
+  {
+   "e": 2312.62,
+   "p": "amodei",
+   "s": 2240.48,
+   "text": "yes so I thanks for this thanks for the question senator you know I think this is a obviously a very timely thing to worry about you know when I think of the risks here my mind goes to misinformation, generation of deep fakes, use of AI systems to manipulate people or produce propaganda or just do anything deceptive. I can speak a little bit about some of the things we're doing. We train our model with this method called constitutional AI, where you can lay out explicit principles. It doesn't mean the model will follow the principles, but there are terms in our constitution which is publicly available that tells the model not to generate misinformation the same is true in our in our in our business terms of use one of the commitments with the White House was to start to watermark content particularly in the audio audio in the audio and visual domain I think that's very helpful but would also benefit from watermarking gives you the technical capability to you know to to to detect that something is AI generated but requiring it on the side of the law to be labeled I think would be something that would be very helpful and timely."
+  },
+  {
+   "e": 2314.68,
+   "p": "blumenthal",
+   "s": 2313.28,
+   "text": "Thank you. Miss Bengio."
+  },
+  {
+   "e": 2317.56,
+   "p": "unknown",
+   "s": 2316.06,
+   "text": "I agree with all of that."
+  },
+  {
+   "e": 2400.18,
+   "p": "bengio",
+   "s": 2320.76,
+   "text": "I will add a few things. One concern I have is that even if companies use use watermarking, and especially because there's now several open source versions to train LLMs or use them, including model weights that have been made available to the global community. We also need to understand how things can go wrong on that front. In other words, people are not all going to obey that law. And one important thing I'm concerned about is one can take a pre-trained model say by a company that made it public and then without huge computing resources so not the hundred million cost that it takes to train them but but something very cheap can tune these systems to a particular task which could be to play the game of being a troll for example there's plenty of example of that to train them on um or uh other uh examples in generating deep fakes in a way that might be more powerful than what we've seen up to now so i don't know how to fix this but i want to bring that to the attention of this committee thank"
+  },
+  {
+   "e": 2411.14,
+   "p": "blumenthal",
+   "s": 2400.18,
+   "text": "you well i on that point and on both of the excellent points that you both have raised i would invite fixes and well"
+  },
+  {
+   "e": 2432.96,
+   "p": "bengio",
+   "s": 2411.14,
+   "text": "I mean one immediate fix is to avoid releasing more of these pre-trained large models that's that's the thing that governments can do because what right now very few companies including you know the seven you you brought last week can do that and so that's a place where government can act professor"
+  },
+  {
+   "e": 2433.34,
+   "p": "blumenthal",
+   "s": 2432.96,
+   "text": "Russell"
+  },
+  {
+   "e": 2679.24,
+   "p": "russell",
+   "s": 2433.34,
+   "text": "yeah I would certainly like to support their remarks of the other two witnesses. And I would say my major concern with respect to elections would be disinformation and particularly external influence campaigns, because with these systems, we can present to the system a great deal of information about an individual, everything they've ever written or published on Twitter or Facebook, their social media presence, their floor speeches, is and train the system and ask it to generate a disinformation campaign particularly for that person and then we can do that for a million people before lunch and that has a far greater effect than you know the sort of spamming and broadcasting of a false information that isn't tailored to the individual I think labeling is important for text it's going to be very difficult to tell whether a short piece of text is machine generated if someone doesn't want you to know that it's machine generated I think an important proposal from the global partnership on AI is actually for a kind of an escrow and encrypted storage where where every output from a model is stored in encrypted form, enabling, for example, a platform to check whether a piece of text that's uploaded is actually machine generated by testing it against the escrow storage without revealing private information, et cetera. So that can be done. Another problem we face is that there are many, many extremely well-intended efforts to create standards around labeling and how platforms should respond to labels in terms of what should be posted and media organizations like the BBC, the New York Times, Wall Street Journal, etc, etc. There are dozens of these coalitions. The effort is very fragmented and you know there are as many standards as as there are coalitions. I think it really needs national and probably international leadership to bring these together to have a pretty much a unified approach and standards that all organizations can sign up to. And thirdly, I think there's a lot of experience in other spheres such as in the equity markets, in in real estate in insurance business where truth is absolutely essential if you take the equity markets if companies can make up their quarterly figures then the equity markets collapse and so we've developed this whole regulated third-party structure of accountants audits so that the information is is reasonably trustworthy in real estate. We have title registries, we have notaries, all kinds of stuff to make it work. We don't really have that structure in the public information sphere. And we see, again, it's very fragmented. There's factcheck.org, there's Snopes, there's I suppose Elon Musk is gonna have his truth GPT and so on. Again, this is something that I think governments can help in terms of licensing and standards for how those organizations should function and again what what platforms do with the information that the third party institutions supply to enable users to have access to high quality information streams so there's I think there's quite a lot we can do but it's pretty urgent thank you"
+  },
+  {
+   "e": 2714.82,
+   "p": "blumenthal",
+   "s": 2679.24,
+   "text": "I I think all of these points argue very very powerfully against fragmentation for some kind of single entity that would establish oversight standards enforcement of rules because as you say malign actors can not only eliminate quarterly report they can also make up numbers for corporations that can disastrously impact the stock of the corporation I'm gonna"
+  },
+  {
+   "e": 2730.9,
+   "p": "russell",
+   "s": 2714.82,
+   "text": "if I just might add one one point we're absolutely not talking about a ministry of truth in some sense it's similar to what happens in the courts the courts have standards for finding out what the truth is but they don't say what the truth is and that's what we need"
+  },
+  {
+   "e": 2740.42,
+   "p": "blumenthal",
+   "s": 2730.9,
+   "text": "but protecting our our election system has to be a priority. I think all of you are very, very emphatically and cogently making that point. Professor Bengio."
+  },
+  {
+   "e": 2799.62,
+   "p": "bengio",
+   "s": 2740.5,
+   "text": "Yeah, I would like to add one suggestion, which may sound drastic, but isn't if you look at other fields like banking. In order to reduce the chances that AI systems will massively influence voters through social media, one thing that should have been done a long time ago is that social media accounts should be restricted to actual human beings that have identified themselves ideally in person right and right now social media companies are spending a lot of money to figure out whether an account is is legitimate or not they will not by themselves force these kinds of regulations because it's going to create friction to recruit more users but if the government says everyone needs to do it they'll be happy well I'm not done but that's what I would if I were them thank you"
+  },
+  {
+   "e": 2806.94,
+   "p": "hawley",
+   "s": 2803.9,
+   "text": "let's let's start if we could by"
+  },
+  {
+   "e": 2810.92,
+   "p": "amodei",
+   "s": 2806.94,
+   "text": "talking about who controls this technology currently and"
+  },
+  {
+   "e": 2821.3,
+   "p": "hawley",
+   "s": 2810.92,
+   "text": "who's who's developing it mr. Amodei if I could just start with with you, just help me understand some of the structure of your company of Anthropic. Google owns a significant stake in your company, doesn't it?"
+  },
+  {
+   "e": 2830.38,
+   "p": "amodei",
+   "s": 2821.62,
+   "text": "Yes, Google was an investor in Anthropic. They don't control any board seats, but yes, Google is an investor in Anthropic."
+  },
+  {
+   "e": 2834.84,
+   "p": "hawley",
+   "s": 2830.62,
+   "text": "Give us a sense of what are we talking about? What kind of stake are we talking about?"
+  },
+  {
+   "e": 2845.88,
+   "p": "amodei",
+   "s": 2835.28,
+   "text": "I don't remember exactly, couldn't give it to you exactly. Exactly. I suspect it's low double digits, but we need to follow up on this. Well,"
+  },
+  {
+   "e": 2852.7,
+   "p": "hawley",
+   "s": 2845.94,
+   "text": "the press has reported it at $300 million in investment with at least a 10% stake in the company. Does that sound broadly correct?"
+  },
+  {
+   "e": 2855.54,
+   "p": "amodei",
+   "s": 2854.2,
+   "text": "Sounds broadly correct."
+  },
+  {
+   "e": 2904.78,
+   "p": "hawley",
+   "s": 2857.14,
+   "text": "That's a pretty big stake. Let's talk about OpenAI, where you used to work, right? Yes. Yes. Open AI, it's been reported, has a very significant chunk of funding that comes from another massive technology company, Microsoft. It's been reported in the press that this was one of the reasons that you left the company, you were concerned about this. I'll let you, you can speak to that if you want to. I don't want to put words in your mouth. But the stake that I believe Microsoft is reported to have in open AI approach is 49%, so it's not controlling, but it's, it's awfully, awfully close. Tell me this. When the Google stake in your company occurred, the Financial Times broke the story on this, but reported that the transaction wasn't publicized when it actually happened. Why was that? Do you know?"
+  },
+  {
+   "e": 2938.96,
+   "p": "amodei",
+   "s": 2905.14,
+   "text": "I couldn't speak to the decisions made by Google here. I do want to make one point, which is our relationship with Google at the present time, it's primarily focused on hardware. hardware. So in order to train these models, you need to purchase chips. And this investment came with a commitment to spend on the cloud. And our relationship with Google has been primarily focused on hardware, hasn't primarily been commercial or involved with governance."
+  },
+  {
+   "e": 2949.18,
+   "p": "hawley",
+   "s": 2939.44,
+   "text": "So there's no plans to integrate your Claude, your equivalent of ChatGPT, there's There's no plans to integrate that with Google Search, for example?"
+  },
+  {
+   "e": 2951.12,
+   "p": "amodei",
+   "s": 2949.42,
+   "text": "That's not occurring at the present time."
+  },
+  {
+   "e": 2956.06,
+   "p": "hawley",
+   "s": 2951.82,
+   "text": "Well, I know it's not occurring, but are there plans to do it, I guess, is my question."
+  },
+  {
+   "e": 2963.62,
+   "p": "amodei",
+   "s": 2956.42,
+   "text": "I mean, I can't speak to what the possibilities are for the future, but that's not something that's occurring at the present."
+  },
+  {
+   "e": 3009.36,
+   "p": "hawley",
+   "s": 2963.78,
+   "text": "Don't you think that that would be frightening? I mean, just to come back to something Professor Russell said a moment ago, he talked about the ability in the election context of AI to fed in the information from let's say one political figure everything about that person the ability to come up with a very convincing misinformation campaign now imagine if that technology also if the same large language model for example also had the information the voter files millions of voters and what knew exactly what would capture those voters attention what would hold it what what arguments they found most persuasive, the ability to weaponize misinformation and to target it toward particular voters would be exceptionally"
+  },
+  {
+   "e": 3010.02,
+   "p": "amodei",
+   "s": 3009.36,
+   "text": "powerful,"
+  },
+  {
+   "e": 3033.42,
+   "p": "hawley",
+   "s": 3010.26,
+   "text": "right? Now, search is all about getting and keeping users' attention. That's how Google makes money. I'm just imagining your technology, a generative AI aligned and integrated and folded into search, the power that that would give Google to get users' attention, keep their attention, push information to them would be extraordinary, wouldn't it?"
+  },
+  {
+   "e": 3093.86,
+   "p": "amodei",
+   "s": 3034.22,
+   "text": "Yes. So, I mean, I think, Senator, I think these are very important issues. And, you know, I want to raise a few points on here. One is some of the things I said in response to Senator Blumenthal's questioning, which is, you know, on misinformation. So we put terms in Claude's Constitution that tell it not to generate misinformation or political bias in any direction. I, again, want to emphasize over and over again that these methods are not yet perfect and the science of producing this is is is not is not exact yet but this is something we work on I you know I think you're also getting at some important privacy issues here about personal information and this is an area where also in our Constitution we discourage our models from from producing personal information we don't train on you know publicly publicly available publicly available information so you know it's it's it's very court or mission you know know, to produce models that, that don't, that, that, that at least try not to have these problems. Well,"
+  },
+  {
+   "e": 3102.72,
+   "p": "hawley",
+   "s": 3093.92,
+   "text": "you say that you tell the model not to produce misinformation. I'm not sure exactly what that, what that means, but do you tell it not to help massive companies make a profit?"
+  },
+  {
+   "e": 3103.92,
+   "p": "amodei",
+   "s": 3103.3,
+   "text": "Uh, well."
+  },
+  {
+   "e": 3129.8,
+   "p": "hawley",
+   "s": 3103.92,
+   "text": "This would be Google's, this would be Google's interest, right, above all profits. The whole reason they want to get users' attention and then keep users' attention and keep us us searching and scrolling so that they can push products to us and make lots and lots of money, which they do. It seems to me that your technology melded with theirs could make them an enormous sum of money, that would be great for them. Would it be so good for the American consumer?"
+  },
+  {
+   "e": 3177.9,
+   "p": "amodei",
+   "s": 3130.2,
+   "text": "Again, I can't speak to decisions made by a different company like Google, But, you know, we are doing the best we can to make our systems ethical. When, you know, in terms of, you know, how do we tell our model not to do things, there's a training process where, you know, we train the model in a loop to tell it for some given output, you know, is your response in line with these principles? And, you know, over the last six months, since we've developed this method of constitutional AI, eye. We've gotten better and better at getting the model to be in line with what the Constitution says. Again, I would still say it's not perfect, but we very much focus on the safety of the model so that it doesn't do the things that you're concerned about, Senator. Well,"
+  },
+  {
+   "e": 3262.12,
+   "p": "hawley",
+   "s": 3178.06,
+   "text": "listen, I think this has surfaced an important point, and I just want to underscore this because I think it's important. I appreciate that you want your models to be ethical and so forth. That's great. But I would just suggest that that is in the eye of the beholder, and the talk of what is ethical or what is appropriate is going to really vary significantly determined by or depending on who controls the technology. So I'm sure that Google or Microsoft, using these generative models, linking it up with their ad-based models, would say, oh, it's perfectly ethical for us to try and get the attention of as many consumers as possible by any means possible and to hold it as long as possible. And they would say, there's no problem with that. that's not misinformation that's business now would that be good for American consumers I doubt it would that be respectful of American consumers privacy and their integrity would it prevent them or would it protect them rather for manipulation I doubt it I mean so I think we've got to give some serious thought here to who controls this technology and how they are using it and this is I appreciate all that you're doing I appreciate your commitments I think it's great I just want to say I just want to underline This is a very serious structural issue here that we're going to have to think hard about and the control of this technology by just a handful of companies and governments is a huge, huge problem. Hopefully we can come back to this. Thanks, Mr. Chairman."
+  },
+  {
+   "e": 3264.7,
+   "p": "blumenthal",
+   "s": 3263.02,
+   "text": "Thanks, Senator Hawley. Senator Klobuchar."
+  },
+  {
+   "e": 3323.22,
+   "p": "klobuchar",
+   "s": 3264.88,
+   "text": "Thank you very much. So I chair the Rules Committee and we're working on a number of pieces of legislation and I've really appreciated working with Senator Hawley on some of this. but one bill is, you know, watermarks and making sure that the election materials say produced by AI. But I don't think that's enough when you look at the fact that someone's going to watch a fake Joe Biden or a fake Donald Trump or a fake Elizabeth Warren, all of this has really happened, and then not know who the person is and not know if it's really them. And it's not going to help just at the very end. it might for some things but to just say at the end oh by the way that was produced by a I hope you saw a little mark at the end that says that so could could you address that professor Russell how within the clear confines of the Constitution for things like satire we're gonna have to do more than just watermarks"
+  },
+  {
+   "e": 3385.1,
+   "p": "russell",
+   "s": 3323.22,
+   "text": "I I do want to be careful not to veer into once again the sort of ministry of truth idea but I think clear labeling I mean if you if you look at what happened with credit cards for example it used to be that credit cards came with 14 pages of tiny tiny print and that allowed companies to rip off the consumer all the time and eventually Congress said no there's got to be disclosure you've got to say this is the interest rate this is the grace period this is the late fee, and a couple of other things. That has to be in big print on the front of the envelope or on the front page. There are very strict rules now about how you direct market credit cards and other lending products. And that's been enormously beneficial because it actually allows competition on those primary features of the product. Yeah,"
+  },
+  {
+   "e": 3394.64,
+   "p": "klobuchar",
+   "s": 3385.1,
+   "text": "you can't really compare a credit card to someone who's telling the United States of America that there's some kind of a nuclear explosion when there isn't but we but"
+  },
+  {
+   "e": 3395.38,
+   "p": "russell",
+   "s": 3394.64,
+   "text": "the"
+  },
+  {
+   "e": 3395.8,
+   "p": "klobuchar",
+   "s": 3395.38,
+   "text": "point"
+  },
+  {
+   "e": 3412.9,
+   "p": "russell",
+   "s": 3395.8,
+   "text": "being we can mandate much clearer labeling than just a little thing in the corner at the end of the 92nd piece right we could say for example there's got to be a big red frame around the outside of the image when it's a machine generated image okay"
+  },
+  {
+   "e": 3415.8,
+   "p": "klobuchar",
+   "s": 3412.9,
+   "text": "I'm just gonna professor Professor Bengio, what do you think?"
+  },
+  {
+   "e": 3441.76,
+   "p": "bengio",
+   "s": 3416.9,
+   "text": "Well, my view on this is we should be very careful with anything, any kind of use of AI for political purposes, political advertising. Whether it's done officially through some agency that does advertising or in a more direct way. but"
+  },
+  {
+   "e": 3457.14,
+   "p": "klobuchar",
+   "s": 3441.76,
+   "text": "it might not be actual advertising it's just put out for circulation that's always what yes confronted because the Federal Election Commission while deadlocking on this has asked for authority including the Republican appointed members to do more but go"
+  },
+  {
+   "e": 3474.26,
+   "p": "bengio",
+   "s": 3457.14,
+   "text": "ahead in in many countries any kind of advertising which would include disseminating such videos is not allowed for some period before the election to try to minimize the potential effect of these things right"
+  },
+  {
+   "e": 3502.16,
+   "p": "klobuchar",
+   "s": 3474.26,
+   "text": "today I'm just mr. Amode one significant concern just switching gears here because I talked to some people in the banking community about those small banks is that they are really worried they're gonna see AI used to scam people you know pretending to be your mom's voice or you're more likely likely granddaughter's voice, actually getting that voice right, making a call for money. How"
+  },
+  {
+   "e": 3502.38,
+   "p": "blumenthal",
+   "s": 3502.16,
+   "text": "can"
+  },
+  {
+   "e": 3513.46,
+   "p": "klobuchar",
+   "s": 3502.38,
+   "text": "Congress ensure that companies that create AI platforms can not be used for those deceptive platforms? What kind of rules should we put in place so that doesn't happen?"
+  },
+  {
+   "e": 3582.44,
+   "p": "amodei",
+   "s": 3513.82,
+   "text": "Yes, Senator. So I think these questions about deception and scams are probably closely related to these questions about misinformation, right? There are a little bit two sides of the same coin so i think on the on the misinformation i wanted to kind of clarify you know there's there's technical measures and there's policy measures um so you know watermarking is a technical measure watermarking makes it possible to take an a to take the output of an ai system run it through some automated process that that will then return an answer that it was generated by ai or not generated by ai that's important and you know we're working on that and others are working on that but I think we also need policy measures so going back to what the other two witnesses said focusing on you know a requirement to label AI systems is not the same as requirement to watermark them one is for the the designer of the AI system to embed something the other is for wherever the AI system ends up yeah in the end someone to be required to label it so I think we need both and and probably you know this this this this this Congress can do more on the second thing and the companies and on the first thing"
+  },
+  {
+   "e": 3593.64,
+   "p": "klobuchar",
+   "s": 3582.44,
+   "text": "okay and so what are you talking about the scams where the granddaughter calls in the grandma goes out and takes all her money out we're just gonna yeah I meant that happen or well"
+  },
+  {
+   "e": 3613.26,
+   "p": "amodei",
+   "s": 3593.64,
+   "text": "I mean certainly certainly it's it's it's already it's already illegal to do that I can think of a number of authorities that use to strengthen that for AI in particular I think you know that's that's kind of up to the Senate and the Congress to figure out what the best the best measure is but you know certainly i'd be in favor of strength and protections there"
+  },
+  {
+   "e": 3641.64,
+   "p": "klobuchar",
+   "s": 3613.8,
+   "text": "well i hope so um about half of the states have laws that give individuals control over the use of their name image and voice but in the other half of the country uh someone who was harmed by a fake recording purporting to be them has little recourse center coons and tillis just did a hearing on this um would you support a federal law mr bingio that gives individuals control over the use of their name image and voice certainly"
+  },
+  {
+   "e": 3660.48,
+   "p": "bengio",
+   "s": 3641.64,
+   "text": "but I would go further if you think about counterfeiting money the criminal penalties are very high and that deters a lot of people and when it comes to counterfeiting humans it should be at least at the same level"
+  },
+  {
+   "e": 3663.02,
+   "p": "unknown",
+   "s": 3660.48,
+   "text": "okay"
+  },
+  {
+   "e": 3715.54,
+   "p": "klobuchar",
+   "s": 3663.02,
+   "text": "one last One last thing I wanted to ask about here is just the ability of researchers to be able to figure out what is going on. And there's a bill that a number of us are supporting, including Senator Blumenthal, that allows for researchers the transparency that we need, including Senator Cassidy, Cornyn, Coons, and Romney. It's called the Platform Accountability and Transparency Act to require social media companies to share data with researchers so we can try to figure out what's happening with the algorithms and the like. Dr. Russell, why is researcher access to social media platform data so important for regulating AI?"
+  },
+  {
+   "e": 3735.86,
+   "p": "russell",
+   "s": 3718.18,
+   "text": "So our experience actually involved three years of negotiating an agreement with one of the large platforms only to be told at the end that actually they didn't want to pursue this collaborative agreement after all. We"
+  },
+  {
+   "e": 3738.82,
+   "p": "klobuchar",
+   "s": 3735.86,
+   "text": "don't really have three years to spare on AI it sounds like. No"
+  },
+  {
+   "e": 3739.18,
+   "p": "russell",
+   "s": 3738.82,
+   "text": "we don't."
+  },
+  {
+   "e": 3741.38,
+   "p": "klobuchar",
+   "s": 3739.34,
+   "text": "And you know"
+  },
+  {
+   "e": 3774.0,
+   "p": "russell",
+   "s": 3741.38,
+   "text": "I then then discussed this with the director of the digital division of OECD and he said I was about the tenth person who had told him the same story so it seems there's a modus operandi of appearing to be open to collaborations with researchers only to terminate that collaboration right before it actually begins there have been claims that they have provided open data sets to researchers to allow this type of research but I've talked to those researchers and it hasn't happened why is it"
+  },
+  {
+   "e": 3774.98,
+   "p": "klobuchar",
+   "s": 3774.0,
+   "text": "important to have"
+  },
+  {
+   "e": 3776.92,
+   "p": "russell",
+   "s": 3774.98,
+   "text": "it to put in place these"
+  },
+  {
+   "e": 3789.94,
+   "p": "klobuchar",
+   "s": 3776.92,
+   "text": "regulations we know will be we can't wait for you to get all the data obviously and we can't let it take three years but putting in place a clear mandates that that data be shared why does that help them because"
+  },
+  {
+   "e": 3840.64,
+   "p": "russell",
+   "s": 3789.94,
+   "text": "the the effects of for example the social media recommender systems can are they're correlated across hundreds of millions of people so those systems can shift public opinion in ways that are not not even necessarily deliberate they're probably not deliberate but they can be massive and polarizing unless we have access to the data which the companies internally certainly do and I think the Facebook revelations are from a few years ago suggested that they are totally aware of what's happening but that information is not available to governments and researchers and I think you know in a democracy we have a right to know if our democracy is being subverted by an algorithm and that seems absolutely crucial all"
+  },
+  {
+   "e": 3843.06,
+   "p": "klobuchar",
+   "s": 3840.64,
+   "text": "right when I add one more thing yes"
+  },
+  {
+   "e": 3866.94,
+   "p": "bengio",
+   "s": 3843.06,
+   "text": "trying to respond to your question from another angle why researchers I would say academic researchers not all of them but many of them don't have any commercial ties they have a reputation to keep in order to continue their career so they're not perfect but I think it's a very good yardstick to judge that something"
+  },
+  {
+   "e": 3873.64,
+   "p": "klobuchar",
+   "s": 3866.94,
+   "text": "except for professor Russell okay very good do you agree with it too then"
+  },
+  {
+   "e": 3890.56,
+   "p": "amodei",
+   "s": 3873.64,
+   "text": "yes I I just wanted to say I think transparency is important even as even as a broader issue you know number of our research efforts go into looking inside to see what happens inside AI systems why they make the decisions that they make okay and yeah"
+  },
+  {
+   "e": 3896.1,
+   "p": "klobuchar",
+   "s": 3890.56,
+   "text": "I'm gonna turn over to my colleagues who've been patiently waiting thank you thank you we'll circle back"
+  },
+  {
+   "e": 3902.56,
+   "p": "blumenthal",
+   "s": 3896.1,
+   "text": "to the black box algorithms which is a major topic of interest senator Blackburn thank"
+  },
+  {
+   "e": 4027.38,
+   "p": "blackburn",
+   "s": 3902.56,
+   "text": "you mr. chairman and thank you all for being here mr. Amodei I think you got a little aggravated trying to answer Senator Hawley's question about something you may create that you think of as an ethical use. But let me tell you why this bothers us, the unethical use. Senator Blumenthal and I have worked together for nearly four years on looking at social media and the harms that have happened to our nation's youth. And hopefully this week our Kids Online Safety Act comes out of committee it wasn't intended social media wasn't intended the intent was not to harm children cause mental health crisis put children in touch with drug dealers and pedophiles but we have heard story after story and have uncovered instance after instance where the technology was used in a way that that nobody ever thought it was. And now we're trying to clean it up because we've not put the right guardrails in place. So as we look at AI, the guardrails are very important. And Professor Russell, I wanna come to you because the US is behind the, we're really behind our colleagues in the EU, the UK, New Zealand, Australia, Canada, when it comes to online consumer privacy and having a way for consumers to protect that name image voice having a way for them to protect their data their writings so that AI is not trained on their data so talk for just a minute about how we keep our position as a global leader in generative AI and at the same time protect consumer privacy. Would a federal privacy standard help? What are your recommendations there?"
+  },
+  {
+   "e": 4061.12,
+   "p": "russell",
+   "s": 4029.3,
+   "text": "I think there needs to be absolutely a requirement to disclose if the system is harvesting the data from individual conversations. And my guess is that immediately people would stop using a system that says, I am taking your conversation, I am folding it into the next version of the model, and anyone in the country can basically listen in on this conversation because they're going to be asking questions about"
+  },
+  {
+   "e": 4065.7,
+   "p": "blackburn",
+   "s": 4061.12,
+   "text": "what I do. Let me ask you this. Do you think the industry is mature enough to self-regulate?"
+  },
+  {
+   "e": 4068.02,
+   "p": "russell",
+   "s": 4066.04,
+   "text": "No. Not?"
+  },
+  {
+   "e": 4075.86,
+   "p": "blackburn",
+   "s": 4068.02,
+   "text": "So therefore, it is going to be necessary for us to mandate a structure?"
+  },
+  {
+   "e": 4174.34,
+   "p": "russell",
+   "s": 4076.98,
+   "text": "Yes. I think there is certainly a change of heart at OpenAI. Initially, they They were harvesting the data produced by individual conversations. And then more recently they said, we're gonna stop doing that. And clearly if you're in a company and even not considering personal conversations, just in a company and you want the system to help you with some internal operation, you're going to be divulging company proprietary information to the chat bot to get it to give you the answers you want. and if that information is then available to your competitors by simply asking chat GPT what's going on over in that company this would be terrible so so having a clear definition of what it is there's a technical term oblivious right which basically says whatever we talk about I am gonna forget completely right that's a guarantee that system should offer I actually believe that that browsers and any other device that interacts with individuals should offer that as a formal guarantee. Let me also make the point about enforcement, which I think Senator Hawley mentioned at the beginning, a right of action. But for example, we have a federal do not call list. So as I understand it, it's a federal crime or a company to do robocalls to people who are on the federal do not call list. My estimate is that there are hundreds of billions or possibly a trillion federal crimes happening every year."
+  },
+  {
+   "e": 4182.92,
+   "p": "blackburn",
+   "s": 4174.42,
+   "text": "Every day. Yes. And we're not really enforcing anything. Right. So you would say existing law is not sufficient for AI."
+  },
+  {
+   "e": 4184.14,
+   "p": "russell",
+   "s": 4183.52,
+   "text": "Correct."
+  },
+  {
+   "e": 4184.92,
+   "p": "blackburn",
+   "s": 4184.34,
+   "text": "And"
+  },
+  {
+   "e": 4185.54,
+   "p": "russell",
+   "s": 4184.92,
+   "text": "existing"
+  },
+  {
+   "e": 4186.38,
+   "p": "blackburn",
+   "s": 4185.54,
+   "text": "enforcement"
+  },
+  {
+   "e": 4187.1,
+   "p": "russell",
+   "s": 4186.38,
+   "text": "patterns"
+  },
+  {
+   "e": 4364.53,
+   "p": "blackburn",
+   "s": 4187.1,
+   "text": "as well. Yes. Let me move on. In Tennessee, AI is important. Our auto industry uses so many AI applications. You know, and we followed this issue for quite a period of time because of the auto industry, because of the health care industry and the health care technology industry that is headquartered in Nashville. And, of course, predictive diagnosis, disease analysis, research, pharmaceutical research benefits tremendously from AI. and then you look at the entertainment industry and the voice cloning and you look at what our entertainers our songwriters our artists our authors our publishers our TV actors our TV producers are facing with AI and to them it is a an absolute way that they're robbing them of their ability to make a living off of their creative work so our creative community has a different set of issues Martina McBride who is no stranger to country music went into Spotify and the playlist or a big thing building your own playlist so she was was going to build a country music playlist out of Spotify she had to refresh that 13 times before a song by a female artist came up 13 times so you look at the power of AI to shape what people are hearing and in Nashville we like to say you can go on lower broad you can go to the one of the honky talks your band can have a great night you can be discovered in YouTube could end up with a record deal but if you've got these algorithmically AI generated playlists that cut out new artists or females or certain sounds then you are are limiting someone's potential. Just as if you allow AI-generated content, like on Jukebox, which OpenAI is experimenting with, then you, and you train it on that artist's sound and their songs to imitate them, then you are robbing them of the ability to be compensated. So how do we ensure that that creative community is still going to have a way to make a living without having AI become a way to steal their creative talents and works?"
+  },
+  {
+   "e": 4417.09,
+   "p": "russell",
+   "s": 4367.73,
+   "text": "I think this is a very important issue. I think it also applies to book authors, some of whom are suing OpenAI. and I believe I'm not really an expert on copyright at all but some of my colleagues are like Pam Samuelson for example and I think she would be a great witness for a future hearing and I think the view is that the law as it's written simply wasn't ready for this kind of thing to be possible so if by accident the system produces a song that has the same melody, then it's going to fall under existing law that you're basically plagiarizing, and there have been cases of human plagiarism that have succeeded."
+  },
+  {
+   "e": 4425.35,
+   "p": "blackburn",
+   "s": 4417.29,
+   "text": "Well, we've explored the fair use issue in this committee, and we'll continue to do so, and my time is expired. Thank you, Mr. Chairman."
+  },
+  {
+   "e": 4587.59,
+   "p": "blumenthal",
+   "s": 4426.13,
+   "text": "Thanks, Senator Blackburn. We'll begin the second round of questions, and I want to begin with um one of the points that senator blackburn was making about private rights of action which i think senator hawley and i have discussed incorporating in legislation in many instances let's be very blunt agencies become captive of the industries they're supposed to regulate and this one is too important to allow it to become captive and one very good check on the captivity of federal entities agencies or offices is in fact private rights of action so I would hope that you would endorse that idea I recognize you're not lawyers you don't you're not in the business of litigating but I'm hoping that you would support that idea I see nodding heads for the record let Let me turn to also to recap the very important comments that you all have made about elections to take action against deep fakes, against impersonation, whether it's by labeling or watermarks, some kind of disclosure. Without censorship, we don't want a ministry of truth. We wanna preserve civil rights and liberties. The free speech rights are fundamental to our democracy, democracy, but the kinds of manipulation that can take place in an election, including interfering with vote counts, misdirection to election officials about what's happening presents a very dangerous specter. Superhuman AI, superhuman AI. I think all of you agree we're not decades away we're perhaps just a couple of years away and you describe it well all of you do in terms of the biologic effects the development of viruses pandemics toxic chemicals but superhuman AI evokes for me artificial intelligence that could on its own develop a pandemic virus, on its own decide Joe Biden shouldn't be our next president,"
+  },
+  {
+   "e": 4589.95,
+   "p": "unknown",
+   "s": 4587.87,
+   "text": "on"
+  },
+  {
+   "e": 4673.13,
+   "p": "blumenthal",
+   "s": 4589.95,
+   "text": "its own decide that the water supply of Washington DC should be contaminated contaminated with some kind of chemical and have the knowledge to do it through public utility systems. And I think that argues for the urgency, and these are not sort of science fiction anymore. You describe them in your testimony. Others have done it as well. well. So I think your warning to us has really graphic content and it ought to give us impetus with that kind of urgency to develop an entity that can not only establish standards and and rules, but also research on countermeasures that detect those misdirections, whether they're the result of malign actors or mistakes by AI or malign operation of AI itself. Do you think those countermeasures are within our reach as human beings and is that a function for an entity like this one to develop"
+  },
+  {
+   "e": 4739.69,
+   "p": "amodei",
+   "s": 4674.73,
+   "text": "yes I mean I think this is yeah this is this is one of the core things that you know whether it's the the bio risks from models that you know I kind of stated in testimony you know are likely to come in two to three years or the risks from truly autonomous models which I think are more than that but might not be a whole whole lot more than that I think this idea of being able to even measure that the risk is there is really the critical thing if we can't measure then you know we can put in place all of these regulatory apparatus but you know it'll all it'll all be a rubber stamp and so funding for the measurement apparatus and the enforcement apparatus working in concert is is really going to be central here I mean our suggestion was you know NIST and the National AI AI research cloud, you know, which can help kind of allow a wider range of researchers to study these risks and develop countermeasures. So I think that that seems like a very important measure. I'm worried about our ability to do this in time, but, you know, we have to try and we have to put in all the effort that we can."
+  },
+  {
+   "e": 4742.25,
+   "p": "blumenthal",
+   "s": 4741.25,
+   "text": "Marc Williams. Marc Williams."
+  },
+  {
+   "e": 4916.07,
+   "p": "bengio",
+   "s": 4742.29,
+   "text": "Yes, I completely agree. About the timeline, there's a lot of insurgency. so as I wrote in my testimony it could be a few years but it could also be a couple of decades because there you know research is impossible to predict but if we follow the trend it's very concerning and regulation liability they will help a lot my calculations is you know we could reduce the probability of a rogue AI showing up by maybe a factor of 100 if we do the right things in terms of regulation so it's really worth it but it's not going to bring those risks to zero and especially for bad actors that don't follow the rules anyways so we we need that investment in countermeasures and AI is going to help us with that but we have to do it carefully so that we don't create the problem that we're trying to solve in the first place another aspect of this is it's not just AI you know it needs to bring expertise and national security in bioweapons chemical weapons and AI people together the organizations are going to do that in my opinion shouldn't be for-profit we shouldn't mix the objective of making money which which you know makes a lot of sense in our economic system with the objective which should be single-minded of defending humanity against a potential rogue AI also I think we should be very careful to do this with with our allies in the world and not do it alone. There is, first, we can have a diverse set of approaches because we don't know how to really do this. We are hoping that as we move forward and we try to solve the problem, we'll find solutions, but we need a diversity of approaches and we also need some kind of robustness against the possibility that one of the governments involved in this kind of research isn't democratic anymore for some reason right this can happen we don't want a country that was democratic and highs and has power over a superhuman AI to be the only country working on this we need a resilient system of partners so that if one of them ends up being a bad actor the others are there thank"
+  },
+  {
+   "e": 4920.67,
+   "p": "blumenthal",
+   "s": 4916.07,
+   "text": "you very much I'll turn to Professor Russell if you have a comment"
+  },
+  {
+   "e": 5154.51,
+   "p": "russell",
+   "s": 4920.67,
+   "text": "yeah so I completely agree that if if there is a body that's set up that it should be enabled to to fund and coordinate this type of research. And I completely agree with the other witnesses that we haven't solved the problem yet. I think there are a number of approaches that are promising. I tend towards approaches that provide mathematical guarantees rather than just sort of best effort guarantees. And we've seen that in the nuclear area where originally the standard, I believe, was you know you could have a core a major core accident every 10,000 years and you had to demonstrate that your system design met that requirement then it was a million years and now it's 10 million years and so that's progress and it comes from actually having a real scientific understanding of the the materials, the designs, redundancy, et cetera. And we are just in the infant stages of a corresponding understanding of the AI systems that we're building. I would also say that no government agency is going to be able to match the resources that are going into the creation of these AI systems. The numbers I've seen are roughly $10 billion a month going into AGI startups and just for comparison that's about ten times the amount of the entire National Science Foundation of the United States which has to cover physics chemistry basic biology etc etc etc so so how do we get that resource flow directed towards safety, I actually believe that the involuntary recall provisions that I mentioned would have that effect. Because if a company puts out a system that violates one of the rules and then is recalled until the company can demonstrate that it will never do that again, then the company can go out of business. So they have have a very strong incentive to actually understand how their systems work. And if they can't, to redesign their systems so that they do understand how they work. That just seems like basic common sense to me. I also want to mention on rogue AI, right, the bad actors. Professor Bengio has mentioned an approach based on AI systems that are developed to try to counteract that possibility but I also feel that we may end up needing a very different kind of digital ecosystem in general what do I mean by that right now to a first approximation a computer runs any piece of binary code that you load into it we put layers on top of that that say okay that looks like a virus I'm not running that we actually need to go the other way around the system should not run any piece of binary code unless it can prove to itself that this is a safe piece of code to run so it's sort of flipping the notion of permission and with that approach I think we could actually have a chance of preventing bad actors from being able to circumvent these controls because for them to develop their own hardware resources is into the tens or So hundreds of billions of dollars. And so that's an approach I would recommend."
+  },
+  {
+   "e": 5159.07,
+   "p": "blumenthal",
+   "s": 5155.33,
+   "text": "I have more questions, but I'm going to turn to Senator Hawley."
+  },
+  {
+   "e": 5191.13,
+   "p": "hawley",
+   "s": 5160.79,
+   "text": "Let's talk a little bit about national security and AI if we could. Mr. Hamadeh, to come back to you, you mentioned in your written testimony in your policy recommendations, your first recommendation, in fact, is the United States must secure the AI supply chain. And then you mentioned immediately, as an example of this, chips used for training AI systems. Where are most of the chips made now? I think your microphone, I think, maybe. That's okay. Everyone's"
+  },
+  {
+   "e": 5191.29,
+   "p": "amodei",
+   "s": 5191.13,
+   "text": "eager"
+  },
+  {
+   "e": 5192.39,
+   "p": "hawley",
+   "s": 5191.29,
+   "text": "to hear what you have to say. Go ahead."
+  },
+  {
+   "e": 5221.55,
+   "p": "amodei",
+   "s": 5192.55,
+   "text": "Yes. What I had in mind here, yes, is that there are certain bottlenecks in the production of AI systems. You know, that ranges from semiconductor manufacturing equipment to chips to the actual, you know, to the actual produced systems, which then have to be stored on a server somewhere and in theory could be stolen or released in an uncontrolled way. So I think, you know, compared to some of the more software elements, those are areas where there are substantially more bottlenecks."
+  },
+  {
+   "e": 5234.47,
+   "p": "hawley",
+   "s": 5221.75,
+   "text": "Well, so, okay, understood. But we've heard a lot about chips, GPUs, about the shortage of them. My question is, and maybe you don't know the answer to this, maybe somebody else does, but do you know where most of them are currently manufactured?"
+  },
+  {
+   "e": 5246.45,
+   "p": "amodei",
+   "s": 5234.69,
+   "text": "Yeah, there are a number of steps in the production process for chips, right? Do you produce the raw chip or the actual GPU? You know, those happen in a number of places."
+  },
+  {
+   "e": 5247.11,
+   "p": "hawley",
+   "s": 5246.81,
+   "text": "For example?"
+  },
+  {
+   "e": 5270.47,
+   "p": "amodei",
+   "s": 5247.97,
+   "text": "So, you know, an important player on the, you know, kind of like making the base fabrication side would be TSMC, which is in Taiwan. And then within, you know, companies like NVIDIA within the United States, you know, then, you know, produce those into GPUs. And I don't know exactly where that process happens. It could be in a large number of places."
+  },
+  {
+   "e": 5282.27,
+   "p": "hawley",
+   "s": 5271.17,
+   "text": "As part of securing our supply chain here in this area, should we consider limitations, if not outright prohibitions, on components that are manufactured in China?"
+  },
+  {
+   "e": 5328.65,
+   "p": "amodei",
+   "s": 5284.07,
+   "text": "I, you know, I think on that, on that particular issue, you know, that's, that's, that's not one where I have a huge amount of, where I have a huge amount of knowledge. I mean, I think we should think a little bit in the other direction of our things that are produced by our supply chain. Do they end up in places that we don't want them to be? So we've worried a lot about that in the context of models. models. We just had a blog post out today about AI models saying, hey, you might have spent a large number of millions of dollars, maybe someday it's going to be billions of dollars to train an AI system. And then you don't want some state actor or criminal or rogue organization to then steal that and use it in some irresponsible way that you don't endorse. Let"
+  },
+  {
+   "e": 5354.97,
+   "p": "hawley",
+   "s": 5328.65,
+   "text": "me get at this problem from a slightly different angle, which is, let's imagine a hypothetical in which the communist government of Beijing decides to launch an invasion of Taiwan. And let's imagine, and sadly it doesn't take very much imagination, let's imagine that they're successful in doing so. Just give me a back of the envelope forecast. What might that do to AI production?"
+  },
+  {
+   "e": 5372.95,
+   "p": "amodei",
+   "s": 5355.49,
+   "text": "Yeah, so I mean, you know, I'm not an economist And it's hard to forecast but a very large fraction of the chips are indeed, you know Somewhere go through the supply chain in Taiwan So I think there's you know, there's no doubt that that is a there's no doubt that that is a hot spot and you know Something that we should be concerned about for sure"
+  },
+  {
+   "e": 5378.61,
+   "p": "hawley",
+   "s": 5372.95,
+   "text": "Does do either of the other panelists want to say anything on this about the professor Russell perhaps?"
+  },
+  {
+   "e": 5432.37,
+   "p": "russell",
+   "s": 5380.29,
+   "text": "Yeah, I mean there are there are studies My colleague Orville Schell, who is a China expert, has been working on a study of these issues. There are already plans to diversify away from Taiwan. TSMC is trying to create a plant in the U.S. Intel is now building some very large plants in the U.S. and in Germany, I believe. But it's taking time. I think if the invasion that you mentioned happened tomorrow, we would be in a huge amount of trouble. As far as I understand it, there are plans to sabotage all the TSMC operations in Taiwan if an invasion were to take place. So it's not that all that capacity would then be taken over by China."
+  },
+  {
+   "e": 5447.35,
+   "p": "hawley",
+   "s": 5434.09,
+   "text": "and that what's sad about that scenario is that would be the best case scenario right i mean if there's an invasion of taiwan the best we could hope for is maybe all of their capacity or most of it gets sabotaged and maybe the whole world has to be in the dark"
+  },
+  {
+   "e": 5447.71,
+   "p": "amodei",
+   "s": 5447.35,
+   "text": "for however"
+  },
+  {
+   "e": 5477.81,
+   "p": "hawley",
+   "s": 5447.71,
+   "text": "long that's the best case scenario the point i'm trying to make is is i think your point mr amade about securing our supply chains is absolutely critical and thinking very seriously about decoupling efforts strategic decoupling efforts I think is absolutely vital at every point of the supply chain that we can I think we don't do that with China soon frankly we should have done a long time ago if we don't do it very very quickly I think we're really trouble and I think we've got to think seriously about what may happen in the event of a Taiwan invasion yeah go ahead yes"
+  },
+  {
+   "e": 5513.61,
+   "p": "amodei",
+   "s": 5477.81,
+   "text": "I just wanted to emphasize professor Russell's point even more strongly that we are trying to move some of the some of the chip fab production capabilities to the US but that needs to be faster right we're talking about you know two to three years for some of these very scary applications and maybe not much longer than that for truly autonomous AI correct me if I'm wrong but I think the timelines for moving these these these production facilities look more like you know five years seven years and we've only started on a small small component of them so so just to just emphasize is I think that is absolutely essential Yeah,"
+  },
+  {
+   "e": 5559.13,
+   "p": "hawley",
+   "s": 5513.73,
+   "text": "good. Let me ask you about a different issue related to labor overseas and labor exploitation. The Wall Street Journal published a piece today entitled Cleaning Up Chat GPT Takes Heavy Toll on Human Workers. Contractors in Kenya say they were traumatized by the effort to screen out descriptions of violence and sexual abuse during the run-up to OpenAI's hit chat pot, namely Chat GPT. The article details the widespread use of labor in Kenya to do this training work on the CHAT-GPT model. I encourage everyone to read it, and I'd like to ask the chairman to be able to enter this into the record. Without"
+  },
+  {
+   "e": 5559.39,
+   "p": "blumenthal",
+   "s": 5559.13,
+   "text": "objection."
+  },
+  {
+   "e": 5655.51,
+   "p": "hawley",
+   "s": 5560.67,
+   "text": "One of the disturbing – a couple of disturbing things. I mean, one is that we're talking about 1,000 or more workers outsourced overseas. We're talking about exploitation of those workers. they work around the clock the material they're exposed to is incredible and I'm sure extremely damaging and that that constitutes the nature of lawsuits that they're now bringing here's another interesting tidbit the workers on the project were paid an average of between one dollar and forty six cents an hour and three dollars and seventy four cents an hour let me say that again the workers on the project were paid on average between one dollar and forty six cents an hour and $3.74 an hour. Now, OpenAI says, oh, we thought that they were being paid over $12 an hour. And so we have the classic, classic corporate outsource maneuver where a company outsources jobs, couldn't be done in the United States, outsources jobs, exploits foreign workers to do it, and then says, oh, we don't know anything about it. We're asking them to engage in in this psychologically harmful activity, we're probably overworking them doing it and we're not paying them. But you know, oops. I guess my question is, how widespread is this in the AI industry? Because it strikes me that we're told that AI is new and it's a whole new kind of industry and it's glittery and it's almost magical and yet it looks like it depends in critical respects on very old-fashioned, disgusting, immoral labor exploitation. So go ahead, Mr. Amodei."
+  },
+  {
+   "e": 5719.59,
+   "p": "amodei",
+   "s": 5655.63,
+   "text": "Yes, so this is actually one area where Anthropic has a substantially different approach from the one that you've described. I can't speak for what other companies are doing, but a couple points. One is this constitutional AI method, which I mentioned, is a way for one copy of the AI system to moderate or help to train another copy of the AI system. system. This is something that reduces – it does not eliminate, but it substantially reduces the need for the kind of human labor that you're describing. Second, in our own contracting practices – and, you know, I would have to talk to you directly for exact numbers, but I believe that the companies we contract out to are something like northwards of 75 percent workers from the U.S. and Canada and all paid above the all paid above the California minimum wage. So I share your concern about these issues, and we're committed to both developing research that kind of obviates the need for some of this kind of moderation and not exploiting these workers."
+  },
+  {
+   "e": 5807.83,
+   "p": "hawley",
+   "s": 5719.91,
+   "text": "Well, it's good because here is, I think, what would be terrible to see is this new technology that is built by foreign workers, not American workers. That seems like the same old story we've heard for 30, 40 years. in this country where we're told, oh, no, American workers, they cost too much. They're American workers. They're just too demanding. American workers, they don't have the skills, so we're going to outsource it. We're going to give it to other foreign workers. Then you mistreat the foreign workers. Then you don't pay the foreign workers. And then who benefits from it at the end of the day? These few companies that we talked about earlier who make all the profit and control of it. That seems like an old, old story that I frankly don't want to see replicated again. end. That seems like a dystopia, not like a new future. So I think it's critical that we find out what the labor practices are of these companies. I'm glad that you're charting a different course, Mr. Amodei, and certainly we want to hold you to that. But I think it's vital that as we continue to look at how this technology is developing, that we actually push for, I mean, what's wrong with having a technology that actually employs people in the United States of America and pays them well i mean why shouldn't american workers and american families protected by our labor laws benefit from this technology i don't think that's too much to ask and frankly i think that we ought to expect that of companies in this country who are with access to our markets who are working on this technology mr"
+  },
+  {
+   "e": 5808.01,
+   "p": "blumenthal",
+   "s": 5807.83,
+   "text": "chairman"
+  },
+  {
+   "e": 5808.71,
+   "p": "hawley",
+   "s": 5808.01,
+   "text": "thank"
+  },
+  {
+   "e": 5940.05,
+   "p": "blumenthal",
+   "s": 5808.71,
+   "text": "you uh i don't think you'll find much disagreement agreement with that proposition, but to have American workers do those jobs, we need to train them, correct? And you all, in some sense, because you're all teachers, you're all professors, are engaged in that enterprise. Mr. Amadeo, I don't know whether you can be called still a professor but probably not I was never a professor but we need to train workers to do these jobs and for those who want to pause and some of the experts have written that we should pause AI development I don't think it's going to happen we right now have a gold rush literally much like the gold rush that we had in the Wild West where in fact there are no rules and everybody's trying to get to the gold without very many law enforcers out there preventing the kinds of crimes that can occur so I am totally in agreement with Senator to Hawley in focusing on keeping it in America made in America when we're talking about AI and I think he is absolutely right that we need to build those kinds of structures provide the training and incentives that enable it and enforce it let me though come back to this issue of national security who Who are our competitors among our adversaries and our allies? Who are closest to the United States in terms of developing AI? Is it China, are there other adversaries out there that could be rogue nations, not just rogue actors, but rogue nations, and whom we need to bring into some international body of cooperation?"
+  },
+  {
+   "e": 6107.03,
+   "p": "russell",
+   "s": 5945.37,
+   "text": "So I think the closest competitor we have is probably the UK in terms of making advances in basic research, both in academia and in DeepMind in particular, which is based in London, now being merged more forcefully into the larger Google organization. But they have a very distinct approach, and they've created an ecosystem in the UK that's that's really quite productive. I've spent a fair amount of time in China. I was there a month ago talking to the major institutions that are working on AGI. And my sense is that we have slightly overstated the level of threat that they currently present. They've mostly been building copycat systems systems that turn out not to be nearly as good as the systems that are coming out from Anthropic and OpenAI and Google. So, but the intent is definitely there. I mean, they publicly stated their goal to be the world leader and they are investing probably larger sums of of public money than we are in the U.S., smaller sums in the private sector. The areas where they are actually most effective, and I was actually on a panel in Tianjin for the top 50 Chinese AI startups, and they were giving out awards, but I think about 40 of those 50, their primary customer was state security. So they are extremely good at voice recognition, face recognition, tracking and recognition of humans based on gait, and similar capabilities that are useful for state security. Other areas like reasoning and so on, planning, they're just not really that close. close. So they have a pretty good academic sector that they are in the process of ruining by forcing them to meet numerical publication targets and things like that. They don't give people the freedom to think hard about the most important problems and they are not producing the basic research breakthroughs that we've seen both in the academic and the private sector in the U.S. It's hard to"
+  },
+  {
+   "e": 6110.39,
+   "p": "blumenthal",
+   "s": 6107.03,
+   "text": "produce a superhuman thinking machine if you don't allow humans to think."
+  },
+  {
+   "e": 6128.71,
+   "p": "russell",
+   "s": 6110.89,
+   "text": "Yep. I've also looked a lot at European countries. I'm working with the French government quite a bit, and I don't think anywhere else is in the same league as those three. Russia, in particular, has been completely denuded of its experts and was already well behind. Mr. Pangeo,"
+  },
+  {
+   "e": 6129.83,
+   "p": "blumenthal",
+   "s": 6128.73,
+   "text": "Professor. on"
+  },
+  {
+   "e": 6181.89,
+   "p": "bengio",
+   "s": 6129.83,
+   "text": "the allied side there are a few countries including Canada from which I come from that have really important concentration of talent in in AI and in you know Canada we've contributed a lot of the principles behind what we're seeing today there is also a lot of really good European researchers in the UK and outside the UK so I think that we would all gain by making sure we work with these countries to develop these countermeasures as well as the improved understanding of the potentially dangerous scenarios and what methodologies in terms of safety can protect us you"
+  },
+  {
+   "e": 6187.95,
+   "p": "blumenthal",
+   "s": 6181.89,
+   "text": "you've added you've advocated decentralized labs yes but under a"
+  },
+  {
+   "e": 6210.01,
+   "p": "bengio",
+   "s": 6187.95,
+   "text": "common umbrella that would be multilateral maybe this could be a good starting place could be five eyes or g7 and that would capture pretty much bulk of the expertise in these very strong AI systems that that could be important here and"
+  },
+  {
+   "e": 6227.59,
+   "p": "blumenthal",
+   "s": 6210.01,
+   "text": "there would probably be some some way for our entity, our national oversight body doing licensing and registration to still cooperate? In fact, I would guess that's one of the reasons to have a single entity to be able to work and collaborate with"
+  },
+  {
+   "e": 6228.01,
+   "p": "bengio",
+   "s": 6227.59,
+   "text": "other"
+  },
+  {
+   "e": 6228.51,
+   "p": "blumenthal",
+   "s": 6228.01,
+   "text": "countries."
+  },
+  {
+   "e": 6312.61,
+   "p": "bengio",
+   "s": 6228.69,
+   "text": "Yes. There's no doubt that individual countries have their own national security organizations and are going to do their own laws, but the more we can coordinate on this the better of course I think some of that research should be classified and and and not shared with anyone only trusted parties so there aspects of what we have to do that have to be really broad at the international level and I think the guidelines or the maybe mandatory rules for safety should should be something we do internationally, like with the UN. We want every country to follow some basic rules, because even if they don't have the technology, some rogue actor, even here in the US, might just go and do it somewhere else, and then viruses, computer or biological viruses don't see any border. So we need to make sure there's an international effort in terms of these safety measures. measures. We need to agree with China on these safety measures as the first interlocutor. And we need to work with our allies on these countermeasures. Mr."
+  },
+  {
+   "e": 6416.45,
+   "p": "blumenthal",
+   "s": 6313.89,
+   "text": "I think that all those observations are extremely timely and important. And a model card for CLAWD that essentially involves evaluation capabilities, your red teaming considered the risk of self-replication or a similar kind of danger. OpenAI engaged in in the same kind of testing. We've been talking a lot about testing and auditing. So apparently you share the concern that these systems may get out of control. Professor Russell recommended an obligation to be able to terminate an AI system. Microsoft called this requirement safety breaks. When we talk about legislation, Would you recommend that we impose that kind of requirement as a condition for testing and auditing the evaluation that goes on when deploying certain AI systems, obviously, again, focusing on risk? I think everybody has talked about systems that are vulnerable, risk systems. systems, an AI model spreading like a virus seems a bit like science fiction, but these safety brakes could be very, very important to stop that kind of danger. Would you agree?"
+  },
+  {
+   "e": 6474.19,
+   "p": "amodei",
+   "s": 6416.91,
+   "text": "Yes. So I think I for one think that makes a lot of sense. I mean, the way I would think about it is, you know, in the testing and auditing regime that we've all discussed, discussed, the best case is if all of these dangers that we're talking about don't happen in the first place, because we run tests that detect the dangers, and there's basically prior restraint. If these things are a concern for public safety and national security, we never want the bad things to happen in the first place. But precisely because we're still getting good at the science of measurement, probably it will happen at least once and unfortunately perhaps repeatedly that we run these tests we think things are safe and then they turn out not to be safe and so I agree we also we also need a mechanism for recalling things at the tower modifying things that the tests ended up being wrong so that that that seems like common sense to me for sure and"
+  },
+  {
+   "e": 6484.75,
+   "p": "blumenthal",
+   "s": 6474.19,
+   "text": "I think there's been some talk about auto GPT maybe you can talk a little bit about how that relates to safety break"
+  },
+  {
+   "e": 6528.23,
+   "p": "amodei",
+   "s": 6484.75,
+   "text": "yes so auto auto GPT refers to use of you know currently deployed AI systems which are which are not designed to be agents right which are just chatbots but kind of commandeering such systems for taking actions on the internet you know To be honest, such systems are not particularly effective at that yet, but they may be a taste of the future, and the kinds of things we're worried about in the future, the long-term risks that I described in the short, medium, and long-term risks. So I don't, as of yet, see a particularly high amount of danger from things like the system you described, but it tells us where we're going, and where we're going is quite concerning to me."
+  },
+  {
+   "e": 6600.69,
+   "p": "blumenthal",
+   "s": 6529.13,
+   "text": "You know, in some of the areas that have been mentioned, like medicines and transportation, there are public reporting requirements. For example, when there's a failure, the FAA's system has an accident and incident report. They collect data about failures in those kinds of machinery, and it serves as a warning to consumers. It creates a deterrence for putting unsafe products on the market, and it adds to oversight of public safety issues. We've discussed this afternoon both short-term and long-term kinds of risks that can cause very significant public harm. It doesn't seem like AI companies have an obligation to report issues right now. In other words, there's no place to report it. They have no obligation to make it known. If they discover the, oh, my God, how did that happen incident, it can be entirely undisclosed. Would you all favor some kind of requirement for that kind of reporting?"
+  },
+  {
+   "e": 6601.47,
+   "p": "bengio",
+   "s": 6601.03,
+   "text": "Absolutely."
+  },
+  {
+   "e": 6615.35,
+   "p": "blumenthal",
+   "s": 6603.37,
+   "text": "And it may be obvious, but let me ask all of you. I see, again, your heads nodding for the record. Would that inhibit creativity or innovation to have that kind of requirement? I don't"
+  },
+  {
+   "e": 6657.01,
+   "p": "amodei",
+   "s": 6615.35,
+   "text": "think. I mean, there are many areas where there's important tradeoffs. I don't think this is one of them. i think i think such requirements make sense i mean to give a little of our experience in you know red teaming for these biological harms you know we've had to work on you know piloting a responsible disclosure process i think that's less about reporting to the public more about making the other companies aware but you know the the two things are similar to each other so you know a lot of this is being done on voluntary terms and you see some of it coming up in the you you know, the commitments that the seven companies make. But, yeah, I think there's a lot of legal and process infrastructure that's missing here and should be filled in."
+  },
+  {
+   "e": 6668.11,
+   "p": "russell",
+   "s": 6658.09,
+   "text": "Yeah, I think to go along with the notion of an involuntary recall, there has to be that reporting step happening first. You"
+  },
+  {
+   "e": 6780.07,
+   "p": "blumenthal",
+   "s": 6668.11,
+   "text": "know, you mentioned recalls. Both Senator Hawley and I were state attorneys general before we got this job, and both of us are familiar with consumer issues. One of the frustrations for me always was that even with a recall, a lot of consumers didn't do anything about it. And so I think the recall as a concept is a good one, but there have to be teeth to it. it. There has to be a cop on the beat, a cop on the AI beat, and I think the enforcement powers here are tremendously important. And the point that you made about the tremendous amount of money is very important. You know, right now it's all private funding or mostly private funding, but the government has an an obligation to invest. I think all of you would agree. Invest in safety, just as it has in other technology and innovation, because we can't rely on private companies to police themselves. That cop on the beat in the AI context has to be not only enforcing rules, but as I said at the very beginning, incentivizing innovation and sometimes funding it. to provide the airbags and the seat belts and the crash proof kinds of safety measures that we have in the automobile industry. I recognize that the analogy is imperfect, but I think the concept is there. Senator"
+  },
+  {
+   "e": 6808.11,
+   "p": "hawley",
+   "s": 6780.07,
+   "text": "Hawley? This has been a tremendously helpful hearing. I just want to thank each of you again for taking the time to be here can i just ask you um if you could give us your one or at most two recommendations for what you think congress ought to do right now what should what should we do right now based on your expertise what we talked about today i would i would be very very curious to hear so maybe we'll start with you professor"
+  },
+  {
+   "e": 6870.65,
+   "p": "russell",
+   "s": 6808.11,
+   "text": "russell and things recommendations in my opening remarks and I I think there's no doubt that we're going to have to have an agency you know if things go as expected AI is going to end up being responsible for the majority of economic output in the United States so it cannot be the case that there's no overall regulatory agency for this technology and the second thing I think would would be just us to focus again on systems that violate a certain set of unacceptable behaviors are removed from the market and I think that will have not only a benefit in terms of protecting the American people and our national security but also stimulating a great deal of research on ensuring that the AI systems are well understood predictable controllable and that's it very"
+  },
+  {
+   "e": 6872.07,
+   "p": "hawley",
+   "s": 6870.65,
+   "text": "good Professor Bengio."
+  },
+  {
+   "e": 6907.59,
+   "p": "bengio",
+   "s": 6873.23,
+   "text": "What I would suggest in addition to what Professor Russell said is to make sure either through incentives to companies but also direct investment in nonprofit organizations that we invest heavily so totally as much as we spend on you know making more capable AIs we invest heavily and in safety whether it's at the level of the hardware or it's a level of cyber security and national security to to protect the public very"
+  },
+  {
+   "e": 6909.01,
+   "p": "hawley",
+   "s": 6907.59,
+   "text": "good mr. Amodei"
+  },
+  {
+   "e": 7035.21,
+   "p": "amodei",
+   "s": 6909.01,
+   "text": "I would again emphasize the testing and auditing regime for all the risks ranging from you know those those we we face today like misinformation came up to the biological risks that I'm worried about in two or three years to the you You know, risks of autonomous replication that are some unspecified period after that, you know, all of those can be tied to different kind of tests that we can run in our model. And so that strikes me as a, you know, as a scaffolding on which we can build lots of different concerns about AI systems, right? If we start by testing for only one thing, we can, in the end, test for a much, much wider range of concerns. And I think without such testing, we're blind. like I give you an AI system another company gives you an AI system you you talk to it it's not straightforward to determine whether this is a safe system or a dangerous system so I would again make the analogy to you know it's it's like we're making these machines you know cars airplanes these are complex machines we need an enforcement mechanism and people who are able to look at these machines and say what are the what are the benefits of these and And what is the danger of this particular machine, as well as machines in general? Once we measure that, I feel it's all going to work out well. But before we've identified and have a process for this, we're, from a regulatory perspective, shooting in the dark. And the final thing I would emphasize is I don't think we have a lot of time. I personally am open to whatever administrative mechanism puts those kinds of tests in place. you know very agnostic to whether it's you know a new agency or extending the authorities of existing agencies um but whatever we do it has to happen fast and i think to focus people's minds on the on the bio risks i would really target 2025 2026 maybe even some chance of 2024 if if we don't have things in place that are that are restraining what can be done with ai systems we're going to to have a really bad time let"
+  },
+  {
+   "e": 7090.97,
+   "p": "hawley",
+   "s": 7035.21,
+   "text": "me just thank you each of you that's that's really helpful let me just um throw an idea out to you while i have you here so to speak which is when we think about protecting individuals and their personal data and making sure that it doesn't end up being used to train one of these generative ai systems without the individual's consent we know that there's just an enormous amount of of personal of our own personal information out there in public like kind of you know I mean it's really without our permission but it's out there on the web everything from our credit histories to social media posts etc etc should we should we in addition to assigning property rights in individual data you know get explicitly giving every American a property right of their data should we also require monetary compensation if AI companies want to use individual data in their model in some way professor joins you go go ahead"
+  },
+  {
+   "e": 7126.41,
+   "p": "bengio",
+   "s": 7090.97,
+   "text": "there it's not always going to be possible to know to attribute the output of a system to a particular piece of data because these systems are not just copying they're integrating information from many many sources and so we need other mechanisms to share to the people who are losing something for example artists but in some cases it could be identified if an output is close enough to something that has been you know as copyright or something I think in that case yes we should do it"
+  },
+  {
+   "e": 7128.67,
+   "p": "unknown",
+   "s": 7126.41,
+   "text": "any"
+  },
+  {
+   "e": 7129.15,
+   "p": "hawley",
+   "s": 7128.67,
+   "text": "other thoughts"
+  },
+  {
+   "e": 7132.01,
+   "p": "unknown",
+   "s": 7129.15,
+   "text": "that's"
+  },
+  {
+   "e": 7133.97,
+   "p": "hawley",
+   "s": 7132.01,
+   "text": "all of my questions I just have a"
+  },
+  {
+   "e": 7228.09,
+   "p": "blumenthal",
+   "s": 7133.97,
+   "text": "couple more questions I promise they will be brief you've been very patient but this panel is such a great resource that I want to to impose on your patience and your wisdom. The point that you were making earlier about the red teaming and the importance of testing and auditing reminded me about your testimony, your prepared testimony, but also a conversation that you and I had about how Anthropic went about testing its large language model, particularly as related to the biological dangers, where you worked with world-class biosecurity experts, I think was your quote, over many months in order to be able to identify and mitigate the risks that CLAW2 might raise. On the other hand, I think you may have mentioned a company that basically used graduate students to do the same task there's an enormous difference in those two testing regimens now right now there's no requirement there's no legal duty but would you recommend that when we write legislation that we impose some kind of qualifications on the testers and the evaluators so as to have that expertise yes"
+  },
+  {
+   "e": 7324.11,
+   "p": "amodei",
+   "s": 7228.09,
+   "text": "so spiritually I'm very aligned with that I mean I want to say clearly like all of us all the companies all the researchers are trying our best to figure this out so you know I don't want to don't want to don't want to call out you know any any any and any any companies here I think we're all trying to figure it out together but I think it is an object lesson in that in testing these models you know you can do something that you might think is a very reliable way of soliciting bad bad behavior from the models or you know a test that you think is truthful and you know you can you can find out later that that really wasn't the case even if you had all the all the good intent in the world in the case of bio the key was you know to have world experts and to zero in on a few things in other areas the key the key might be different and so I think the most important thing maybe not so much the static requirements although I would certainly endorse the level of expertise has to be very high, but making the process have some living element to it so that it can be adjusted. We used to think that this test was okay, this test was not okay. Just imagine we're a few years after the invention of flying and we're looking at these big machines and we're like, well, how do we know if this thing is going to crash? Right now we know very little. Somehow we need to design the regulatory architecture so that we can get to the point where if we learn new things about what makes planes safe and what makes planes crash, they get kind of automatically hooked into whatever architecture we built. I don't know the best way to do that, but I think that should be the goal."
+  },
+  {
+   "e": 7535.09,
+   "p": "blumenthal",
+   "s": 7324.49,
+   "text": "Well, you know, that's a very timely analogy because a lot of the military aircraft we're building now basically fly on computers. and the pilot is in the planes right now but we're moving toward such sophisticated and complicated aircraft which I know a little bit about because I'm on the Armed Services Committee that you know they are a lot smarter than pilots in some of the flying they can do but at the same time they are certainly red team to avoid misdirection and mistakes. And the kinds of specifics that you just mentioned are where the rubber hits the road. These kinds of specifics are where the legislation will be very important. President Biden has enlisted or elicited commitments to security, safety, transparency announced on Friday important step forward but this red teaming is an example of how voluntary non-specific commitments are insufficient that the advantages are in the details not just the devil the the details are tremendously important and And when it comes to economic pressures, companies can cut corners. Again, the gold rush. These decisions have real economic consequences. I wanna just, in the last, maybe the last question I have, on the issue of open source, you each raise the security and safety risk of AI models that are open source or are a leak to the public. The danger, there are some advantages to having open source as well. It's a complicated issue. I appreciate that open source can be an extraordinary resource. But even in the short time that we've had some AI tools and they've been available, they have been abused. For example, I'm aware that a group of people took stable diffusion and created a version for the express purpose of creating non-consensual sexual material so on the one hand access to AI data is a good thing for research but on the other hand the same open models can create risk just because they are open senator Hawley and I as an example of our cooperation wrote to meta about an AI model that they released to the public you're familiar with it I'm sure Lama they put the first version of Lama out there with not much consideration of risk and it was leaked or was somehow made known the second version had more documentation of its safety work but it seems like meta or Facebook's business decisions may have been driving its agenda. So let me ask you about that phenomenon. I think you have commented on it, Dr. Bengio, so let me hear from you first."
+  },
+  {
+   "e": 7620.31,
+   "p": "bengio",
+   "s": 7535.35,
+   "text": "Yes, I think it's really important because when we put open source out there for something that could be dangerous, which is a tiny minority of all the code that's open source, essentially we're opening the door to all the bad actors and as these systems become more capable bad actors don't need to have very strong expertise whether it's in my weapons or cybersecurity in order to take advantage of systems like this and they don't even need to have huge amounts of compute either to take advantage of systems like this now I believe that the different companies that committed to these measures last week probably have a different interpretation of what is a dangerous system and I think it's really important that the government comes up with some definition which is going to keep moving but make sure that if future releases are going to be very carefully evaluated for that potential before they are released I've been a staunch advocate of open source for all my scientific carrier open source is great for scientific progress but as Jeff hinted my colleague was saying if nuclear bombs were software would you you know allow open source of nuclear bombs right"
+  },
+  {
+   "e": 7623.89,
+   "p": "unknown",
+   "s": 7620.31,
+   "text": "and"
+  },
+  {
+   "e": 7651.23,
+   "p": "blumenthal",
+   "s": 7623.89,
+   "text": "I think the comparison is apt you know I've I've been reading the most recent biography of Robert Oppenheimer and every time I think about AI the the specter of quantum physics nuclear bombs but also atomic energy both peaceful and military purposes is inescapable so"
+  },
+  {
+   "e": 7716.05,
+   "p": "bengio",
+   "s": 7651.23,
+   "text": "I have another thing to add on open source some of it is coming coming from companies like Meta, but there's also a lot of open source coming out of universities. Now, usually these universities don't have the means of training the kind of large systems that we're seeing in industry. But the code could be then, you know, used by a rich bad actor and turned into something something dangerous. So, I believe that we need ethics review boards in universities for AI, just like we have for biology and medicine. Right now, there's no such thing. I mean, there are ethics. In principle, they could do that, but they're not set up for that. They don't have the expertise. They don't have the kind of protocols. We need to move into a culture where universities across the world, but, you know, in developed nations in particular adopt these ethics reviews with the same principles what we're doing for other sciences where there is dangerous output but in the case of AI"
+  },
+  {
+   "e": 7718.71,
+   "p": "unknown",
+   "s": 7716.05,
+   "text": "yeah"
+  },
+  {
+   "e": 7861.75,
+   "p": "amodei",
+   "s": 7718.71,
+   "text": "I strongly share professor Bengio's view here I want to make sure I'm kind of precise in my views because I think there's you know there's there is nuance to it you know in line with professor Bengio I think in most scientific fields open source is a good thing it accelerates progress and And I think even within AI, there's room for models on the smaller and medium side. I don't think anyone thinks those models are seriously dangerous. They have some risks, but the benefits may outweigh the costs. And I think to be fair, even up to the level of open source models that have been released so far, the risks are relatively limited. So construed very narrowly, I'm not sure I have an objection, but I'm very concerned about where things are going. If we talk about two to three years for the frontier models for the bio risks and probably less than that for things like misinformation where that we're there now I think the path that things are going in terms of the scaling of open source models I think it's going down a very dangerous path and if they if again if the path continues I think we could get to a very dangerous place I think it's worth saying some things on open source models that are clear to all the experts but I want to make sure is is understood by by this committee which is when when you control a model and you're deploying that you have the ability to monitor its usage it might be misused at one point but then you can alter the model you can revoke a user's access you can change what the model is willing to do when a model is released in an uncontrolled manner there's no ability to do that it's it's entirely out of your hands and so I think that should be attended to carefully there may There may be ways to release models open source so that it's harder to circumvent the guardrails, but that's a much harder problem, and we should confront the advocates of this with that problem and challenge them to solve it. Finally, I'd say open source is a little bit of a misnomer here, right? Open source normally refers to smaller developers who are iterating quickly, and I think that's a good thing. But I think here we're talking about something a little bit different, which is a more uncontrolled release of larger models by, you know, getting to your point, Senator Hawley, like much larger entities that pay tens or even hundreds of millions of dollars to train them. I think we should think of that in a little bit of a different category and their obligations in a little bit of a different category."
+  },
+  {
+   "e": 7941.37,
+   "p": "russell",
+   "s": 7864.43,
+   "text": "So I'd just like to add a couple of points. I agree with everything the other witness has said. So one issue is being able to trace the provenance of from the the output that is problematic through to which model was used to create it through to where did that model come from and a second point is is about liability and it's not completely clear where exactly the liability should lie but if to continue the nuclear analogy if if a corporation decided they wanted to sell a lot of enriched uranium in supermarkets and someone decided to take that enriched uranium and buy several pounds of it and make a bomb wouldn't we say that some liability should reside with the company that decided to sell the enriched uranium they could put a vice on it saying do not use more than you know three ounces of this in one place or something but no one's going to say that that absolves them from liability so so So I think those two are really important. And the open source community has got to start thinking about whether they should be liable for putting stuff out there that is ripe for misuse."
+  },
+  {
+   "e": 7951.37,
+   "p": "blumenthal",
+   "s": 7942.69,
+   "text": "I want to invite any of you who have closing comments or thoughts that you haven't had an opportunity to express."
+  },
+  {
+   "e": 8032.65,
+   "p": "bengio",
+   "s": 7952.11,
+   "text": "So I would like to add a point about international international or multilateral collaboration on these things, and how it's related to having maybe a single agency here in the United States. If there are ten different agencies trying to regulate AI in its various forms, that could be useful. But as Stuart Russell was saying, this is going to be very big in terms of this, you know, the space it takes in the economy, but also we need to have a single voice that that coordinates with with the other countries and having one agency that does that is going to be very important also we need an agency in the first place because we can't predict we can't put in a law every protection that that is needed every regulation that is needed we don't know yet what the regulation should be in one year, two years, three years from now. So we need to build something that's going to be very agile. And I know it's difficult for governments to do that. Maybe we can do research to improve on that front, agility and doing the right thing. But having an agency is at least a tool towards that goal."
+  },
+  {
+   "e": 8126.85,
+   "p": "blumenthal",
+   "s": 8033.81,
+   "text": "I would just close by saying that is exactly why we're here today, to develop an entity or a body that will be agile nimble and fast because we have no time to waste I don't know who the Prometheus is on AI but I know we have a lot of work to make sure that the fire here is used productively and there are enormously productive uses we haven't really talked about them much whether it is curing cancer treating diseases some of them mundane by screening x-rays or developing new technology that can help stop climate change there are a vast variety of potentially productive uses and it should be done with American workers I think very much in agreement here and the last point I would make on on agreement what you've seen here is not all that common which is bipartisan unanimity that we need guidance from the federal government we can't depend on private industry we can't depend on academia the federal government has a a role that is not only reactive and regulatory, it is also proactive"
+  },
+  {
+   "e": 8128.07,
+   "p": "klobuchar",
+   "s": 8126.85,
+   "text": "in"
+  },
+  {
+   "e": 8167.79,
+   "p": "blumenthal",
+   "s": 8128.07,
+   "text": "investing in research and development of the tools that are needed to make this fire work for all of us. So I want to thank every one of you for being here today. We look forward to continuing this conversation with you. Our record is going to remain open for two weeks in case any of my colleagues have written questions for you i may have some too if you have additional thoughts feel free to submit them i've read a number of your writings and i'm sure i will continue reading them and uh look forward to talking again uh with that this hearing is adjourned"
+  }
+ ],
+ "unknown": {
+  "interrupted": 0,
+  "interruptions_made": 0,
+  "round_interrupted_by_witness": 0,
+  "round_interruptions_of_witness": 0,
+  "round_seconds_own": 0.0,
+  "round_seconds_witness": 0.0,
+  "rounds": 0,
+  "seconds": 0.0,
+  "words": 19
+ }
+}
