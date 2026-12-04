@@ -136,6 +136,10 @@ def verify(slug):
     with tempfile.TemporaryDirectory() as tmp:
         od = Path(tmp)
         bad = 0
+        missing = [s for s in STAGES[:3] if s not in m["stages"]]
+        if missing:
+            print(f"missing stages: {missing}")
+            raise SystemExit(1)
         for st in [s for s in STAGES if s in m["stages"]]:
             if st == "stats":
                 for f in ("words.json", "diarization.json"):

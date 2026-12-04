@@ -8,7 +8,12 @@ snapshot_download(WHISPER_REPO, revision=WHISPER_REV)"
 export HF_HUB_OFFLINE=1
 mkdir -p /app/hearings/check-huang-slice/out
 hs run check-huang-slice --stages audio,transcribe,diarize > /app/hearings/check-huang-slice/out/run.log 2>&1
-if hs verify check-huang-slice >> /app/hearings/check-huang-slice/out/run.log 2>&1; then echo same; else echo different; fi > /app/hearings/check-huang-slice/out/verify.txt
+if hs verify check-huang-slice >> /app/hearings/check-huang-slice/out/run.log 2>&1; then
+  echo same > /app/hearings/check-huang-slice/out/verify.txt
+else
+  echo different > /app/hearings/check-huang-slice/out/verify.txt
+  exit 1
+fi
 for slug in "$@"; do
   mkdir -p "/app/hearings/$slug/out"
   hs run "$slug" --stages audio,transcribe,diarize > "/app/hearings/$slug/out/run.log" 2>&1

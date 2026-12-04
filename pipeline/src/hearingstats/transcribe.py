@@ -23,7 +23,10 @@ def run(wav):
         snapshot_download(WHISPER_REPO, revision=WHISPER_REV),
         device=device, compute_type=compute, cpu_threads=THREADS, num_workers=1,
     )
-    segments, _ = model.transcribe(str(wav), **SETTINGS)
+    import soundfile as sf
+
+    audio, _ = sf.read(str(wav), dtype="float32")
+    segments, _ = model.transcribe(audio, **SETTINGS)
     words = []
     for seg in segments:
         for w in seg.words or []:
