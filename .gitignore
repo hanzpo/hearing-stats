@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+node_modules/
+.wrangler/
+pipeline/data/raw/
+pipeline/data/work/
+*.wav
+*.mp4
+*.m4a
+.env
