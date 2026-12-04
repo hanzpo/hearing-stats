@@ -95,6 +95,16 @@ td.name { white-space: nowrap; }
 .share .bar i { background: var(--witness); }
 .share span { width: 36px; text-align: right; }
 
+.highlights { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.card { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+.card h3 { font-size: 13px; font-weight: 500; color: var(--muted); margin: 0 0 6px; }
+.card ol { list-style: none; padding: 0; margin: 0; }
+.card li { display: flex; gap: 8px; align-items: baseline; padding: 4px 0; cursor: pointer; }
+.card li:hover .label { text-decoration: underline; }
+.card li .label { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card li .party { color: var(--muted); font-size: 13px; }
+.card li .val { font-variant-numeric: tabular-nums; font-weight: 600; }
+
 .events { list-style: none; padding: 0; margin: 0; }
 .events li { display: flex; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); }
 .events button, .time {

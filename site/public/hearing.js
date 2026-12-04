@@ -99,6 +99,47 @@ function drawRounds() {
 }
 drawRounds();
 
+const tally = (list, key) => {
+  const m = new Map();
+  for (const x of list) {
+    const k = key(x);
+    if (!m.has(k)) m.set(k, { id: k, n: 0, t: x.t });
+    m.get(k).n++;
+  }
+  return [...m.values()].sort((a, b) => b.n - a.n || who(d, a.id).localeCompare(who(d, b.id)));
+};
+const named = (id) => [who(d, id), tagFor(d.people[id])];
+const roundShare = (r) => r.witness_seconds / (r.witness_seconds + r.questioner_seconds || 1);
+const asked = d.turns.filter((t) => t.s >= d.questioning_start);
+const longest = (f) => asked.filter(f).sort((a, b) => (b.e - b.s) - (a.e - a.s));
+
+const cards = [
+  ["Interrupted the witness most",
+    tally(d.interruptions.filter((x) => isWitness(x.of) && !isWitness(x.by)), (x) => x.by)
+      .map((x) => [...named(x.id), String(x.n), x.t - 4])],
+  ["Interrupted most by the witness",
+    tally(d.interruptions.filter((x) => isWitness(x.by)), (x) => x.of)
+      .map((x) => [...named(x.id), String(x.n), x.t - 4])],
+  ["Least witness time in a round",
+    [...d.rounds].sort((a, b) => roundShare(a) - roundShare(b))
+      .map((r) => [...named(r.questioner), pct(roundShare(r)), r.s])],
+  ["Most witness time in a round",
+    [...d.rounds].sort((a, b) => roundShare(b) - roundShare(a))
+      .map((r) => [...named(r.questioner), pct(roundShare(r)), r.s])],
+  ["Longest witness answers",
+    longest((t) => isWitness(t.p)).map((t) => [`${who(d, t.p)} at ${clock(t.s)}`, "", minutes(t.e - t.s), t.s])],
+  ["Longest senator turns",
+    longest((t) => !isWitness(t.p) && d.people[t.p]).map((t) => [...named(t.p), minutes(t.e - t.s), t.s])],
+];
+
+document.getElementById("highlights").append(...cards.filter(([, rows]) => rows.length).map(([title, rows]) =>
+  el("div", { class: "card" },
+    el("h3", {}, title),
+    el("ol", {}, rows.slice(0, 3).map(([label, party, val, t]) =>
+      el("li", { on: { click: () => seek(t) } },
+        el("span", { class: "label" }, label, party ? " " : null, party ? el("span", { class: "party" }, party) : null),
+        el("span", { class: "val" }, val)))))));
+
 const filters = [
   ["All", () => true],
   ["Of the witness", (x) => isWitness(x.of)],
