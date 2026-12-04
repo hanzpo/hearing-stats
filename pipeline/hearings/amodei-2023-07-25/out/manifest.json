@@ -1,0 +1,27 @@
+{
+ "env": {
+  "gpu": "NVIDIA L4",
+  "machine": "x86_64",
+  "packages": {
+   "av": "19.0.2",
+   "ctranslate2": "4.9.1",
+   "faster-whisper": "1.2.1",
+   "numpy": "2.5.5",
+   "pyannote.audio": "4.2.0",
+   "torch": "2.14.1+cu126"
+  },
+  "python": "3.12.16",
+  "system": "Linux"
+ },
+ "stages": {
+  "audio": {
+   "audio.wav": "c3f80702872f20fd56574522098ed5c381218e4cd23e6576df5456de9f1cea8e"
+  },
+  "diarize": {
+   "diarization.json": "b6c563ef01900f12ae703fd45d813b16ca0e1aa3a4466fcc589b72ed2993af79"
+  },
+  "transcribe": {
+   "words.json": "c3dda4f508c108c117a37298a6046137e3f4ae324a2da10ad62e1d4ffde485b8"
+  }
+ }
+}
