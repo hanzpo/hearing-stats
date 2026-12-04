@@ -19,7 +19,7 @@ cd /work
 aws s3 cp "s3://$B/runs/$RUN/code.tgz" . && tar xzf code.tgz
 mkdir -p pipeline/data/raw
 aws s3 cp "s3://$B/raw/" pipeline/data/raw/ --recursive
-aws s3 cp "s3://$B/hf/pyannote.tgz" - | tar xz -C /hf
+aws s3 cp "s3://$B/hf/pyannote-__PYREV__.tgz" - | tar xz -C /hf
 nvidia-smi
 systemctl start docker
 cd pipeline

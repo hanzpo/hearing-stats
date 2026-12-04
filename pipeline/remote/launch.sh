@@ -35,12 +35,13 @@ aws iam put-role-policy --role-name "$ROLE" --policy-name bucket --policy-docume
 tar czf "$TMP/code.tgz" -C "$HERE/.." --exclude=.venv --exclude=data --exclude=out pipeline
 aws s3 cp "$TMP/code.tgz" "s3://$BUCKET/runs/$RUN/code.tgz" --only-show-errors
 aws s3 sync "$HERE/data/raw" "s3://$BUCKET/raw" --exclude "official/*" --only-show-errors
-if ! aws s3api head-object --bucket "$BUCKET" --key hf/pyannote.tgz >/dev/null 2>&1; then
-  tar czf "$TMP/pyannote.tgz" -C "$HOME/.cache/huggingface" hub/models--pyannote--speaker-diarization-community-1
-  aws s3 cp "$TMP/pyannote.tgz" "s3://$BUCKET/hf/pyannote.tgz" --only-show-errors
+PYREV=$(sed -n 's/^PYANNOTE_REV = "\(.*\)"/\1/p' "$HERE/src/hearingstats/common.py")
+if ! aws s3api head-object --bucket "$BUCKET" --key "hf/pyannote-$PYREV.tgz" >/dev/null 2>&1; then
+  tar czhf "$TMP/pyannote.tgz" -C "$HOME/.cache/huggingface" hub/models--pyannote--speaker-diarization-community-1
+  aws s3 cp "$TMP/pyannote.tgz" "s3://$BUCKET/hf/pyannote-$PYREV.tgz" --only-show-errors
 fi
 
-sed -e "s|__BUCKET__|$BUCKET|" -e "s|__RUN__|$RUN|" -e "s|__SLUGS__|$SLUGS|" -e "s|__REGION__|$REGION|" \
+sed -e "s|__BUCKET__|$BUCKET|" -e "s|__RUN__|$RUN|" -e "s|__SLUGS__|$SLUGS|" -e "s|__REGION__|$REGION|" -e "s|__PYREV__|$PYREV|" \
   "$HERE/remote/userdata.sh" > "$TMP/userdata.sh"
 AMI=$(aws ssm get-parameter --name /aws/service/deeplearning/ami/x86_64/base-oss-nvidia-driver-gpu-amazon-linux-2023/latest/ami-id --query Parameter.Value --output text)
 VPC=$(aws ec2 describe-vpcs --filters Name=isDefault,Values=true --query 'Vpcs[0].VpcId' --output text)
