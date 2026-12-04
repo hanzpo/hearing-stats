@@ -1,11 +1,12 @@
 import subprocess
 
+import numpy as np
+
 from .common import RAW, SAMPLE_RATE, sha256
 
 
 def raw_path(h):
-    src = h["source"]
-    return RAW / f"{h['slug']}.{src['ext']}"
+    return RAW / f"{h['source']['id']}.{h['source']['ext']}"
 
 
 def fetch(h):
@@ -23,20 +24,20 @@ def fetch(h):
     return path, got
 
 
-def ffmpeg_version():
-    out = subprocess.run(["ffmpeg", "-version"], capture_output=True, text=True, check=True).stdout
-    return out.splitlines()[0]
-
-
 def extract(h, wav):
+    import av
+    import soundfile as sf
+
     path, _ = fetch(h)
+    chunks = []
+    with av.open(str(path)) as c:
+        rs = av.AudioResampler(format="s16", layout="mono", rate=SAMPLE_RATE)
+        for frame in c.decode(c.streams.audio[0]):
+            chunks += [f.to_ndarray().reshape(-1) for f in rs.resample(frame)]
+        chunks += [f.to_ndarray().reshape(-1) for f in rs.resample(None)]
+    audio = np.concatenate(chunks)
     trim = h.get("trim", {})
-    cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(path)]
-    if trim.get("start"):
-        cmd += ["-ss", str(trim["start"])]
-    if trim.get("end"):
-        cmd += ["-t", str(trim["end"] - trim.get("start", 0))]
-    cmd += ["-map_metadata", "-1", "-fflags", "+bitexact", "-flags:a", "+bitexact",
-            "-ac", "1", "-ar", str(SAMPLE_RATE), "-c:a", "pcm_s16le", str(wav)]
-    subprocess.run(cmd, check=True)
+    lo = int(trim.get("start", 0) * SAMPLE_RATE)
+    hi = int(trim["end"] * SAMPLE_RATE) if trim.get("end") else len(audio)
+    sf.write(str(wav), audio[lo:hi], SAMPLE_RATE, subtype="PCM_16", format="WAV")
     return wav

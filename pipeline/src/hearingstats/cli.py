@@ -9,7 +9,7 @@ from pathlib import Path
 from . import media
 from .common import SITE_DATA, load_hearing, out_dir, r3, read_json, sha256, write_json
 
-PACKAGES = ["mlx", "mlx-whisper", "torch", "pyannote.audio", "numpy", "yt-dlp"]
+PACKAGES = ["faster-whisper", "ctranslate2", "av", "torch", "pyannote.audio", "numpy"]
 STAGES = ["audio", "transcribe", "diarize", "stats"]
 
 
@@ -18,9 +18,14 @@ def env_info():
         "python": platform.python_version(),
         "machine": platform.machine(),
         "system": platform.system(),
-        "ffmpeg": media.ffmpeg_version(),
         "packages": {p: version(p) for p in PACKAGES},
+        "gpu": gpu_name(),
     }
+
+
+def gpu_name():
+    import torch
+    return torch.cuda.get_device_name(0) if torch.cuda.is_available() else None
 
 
 def manifest_path(slug):
@@ -131,7 +136,7 @@ def verify(slug):
     with tempfile.TemporaryDirectory() as tmp:
         od = Path(tmp)
         bad = 0
-        for st in STAGES:
+        for st in [s for s in STAGES if s in m["stages"]]:
             if st == "stats":
                 for f in ("words.json", "diarization.json"):
                     if not (od / f).exists():

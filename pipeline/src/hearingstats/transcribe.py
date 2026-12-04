@@ -1,24 +1,33 @@
 from huggingface_hub import snapshot_download
 
-from .common import WHISPER_REPO, WHISPER_REV, r3
+from .common import THREADS, WHISPER_REPO, WHISPER_REV, r3
 
 SETTINGS = {
     "language": "en",
+    "beam_size": 5,
     "temperature": 0.0,
     "condition_on_previous_text": False,
     "word_timestamps": True,
     "hallucination_silence_threshold": 2.0,
+    "vad_filter": False,
 }
 
 
 def run(wav):
-    import mlx_whisper
+    import ctranslate2
+    from faster_whisper import WhisperModel
 
-    model = snapshot_download(WHISPER_REPO, revision=WHISPER_REV)
-    res = mlx_whisper.transcribe(str(wav), path_or_hf_repo=model, **SETTINGS)
+    device = "cuda" if ctranslate2.get_cuda_device_count() else "cpu"
+    compute = "float16" if device == "cuda" else "int8"
+    model = WhisperModel(
+        snapshot_download(WHISPER_REPO, revision=WHISPER_REV),
+        device=device, compute_type=compute, cpu_threads=THREADS, num_workers=1,
+    )
+    segments, _ = model.transcribe(str(wav), **SETTINGS)
     words = []
-    for seg in res["segments"]:
-        for w in seg.get("words", []):
-            if w["word"].strip():
-                words.append({"s": r3(w["start"]), "e": r3(w["end"]), "w": w["word"], "p": r3(w["probability"])})
-    return {"model": WHISPER_REPO, "revision": WHISPER_REV, "settings": SETTINGS, "words": words}
+    for seg in segments:
+        for w in seg.words or []:
+            if w.word.strip():
+                words.append({"s": r3(w.start), "e": r3(w.end), "w": w.word, "p": r3(w.probability)})
+    return {"model": WHISPER_REPO, "revision": WHISPER_REV, "device": device, "compute": compute, "threads": THREADS,
+            "settings": SETTINGS, "words": words}

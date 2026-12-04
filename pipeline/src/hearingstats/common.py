@@ -9,11 +9,12 @@ HEARINGS = ROOT / "hearings"
 RAW = ROOT / "data" / "raw"
 SITE_DATA = ROOT.parent / "site" / "public" / "data"
 
-WHISPER_REPO = "mlx-community/whisper-large-v3-mlx"
-WHISPER_REV = "49e6aa286ad60c14352c404340ded53710378a11"
+WHISPER_REPO = "Systran/faster-whisper-large-v3"
+WHISPER_REV = "edaa852ec7e145841d8ffdb056a99866b5f0a478"
 PYANNOTE_REPO = "pyannote/speaker-diarization-community-1"
 PYANNOTE_REV = "3533c8cf8e369892e6b79ff1bf80f7b0286a54ee"
 SAMPLE_RATE = 16000
+THREADS = 8
 
 
 def hearing_dir(slug):
