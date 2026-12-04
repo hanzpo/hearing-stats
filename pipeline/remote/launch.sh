@@ -43,12 +43,19 @@ fi
 sed -e "s|__BUCKET__|$BUCKET|" -e "s|__RUN__|$RUN|" -e "s|__SLUGS__|$SLUGS|" -e "s|__REGION__|$REGION|" \
   "$HERE/remote/userdata.sh" > "$TMP/userdata.sh"
 AMI=$(aws ssm get-parameter --name /aws/service/deeplearning/ami/x86_64/base-oss-nvidia-driver-gpu-amazon-linux-2023/latest/ami-id --query Parameter.Value --output text)
-ID=$(aws ec2 run-instances --image-id "$AMI" --instance-type "$TYPE" \
-  --iam-instance-profile Name="$ROLE" \
-  --instance-initiated-shutdown-behavior terminate \
-  --block-device-mappings '[{"DeviceName":"/dev/xvda","Ebs":{"VolumeSize":150,"VolumeType":"gp3","DeleteOnTermination":true}}]' \
-  --tag-specifications "ResourceType=instance,Tags=[{Key=Name,Value=hearing-stats-$RUN}]" \
-  --user-data "file://$TMP/userdata.sh" --query 'Instances[0].InstanceId' --output text)
+VPC=$(aws ec2 describe-vpcs --filters Name=isDefault,Values=true --query 'Vpcs[0].VpcId' --output text)
+ID=""
+for SUBNET in $(aws ec2 describe-subnets --filters Name=vpc-id,Values="$VPC" --query 'Subnets[].SubnetId' --output text); do
+  ID=$(aws ec2 run-instances --image-id "$AMI" --instance-type "$TYPE" --subnet-id "$SUBNET" \
+    --iam-instance-profile Name="$ROLE" \
+    --instance-initiated-shutdown-behavior terminate \
+    --block-device-mappings '[{"DeviceName":"/dev/xvda","Ebs":{"VolumeSize":150,"VolumeType":"gp3","DeleteOnTermination":true}}]' \
+    --tag-specifications "ResourceType=instance,Tags=[{Key=Name,Value=hearing-stats-$RUN}]" \
+    --user-data "file://$TMP/userdata.sh" --query 'Instances[0].InstanceId' --output text 2>"$TMP/err") && break
+  ID=""
+  echo "no capacity in $SUBNET: $(tail -1 "$TMP/err")"
+done
+[ -n "$ID" ] || { echo "no zone had capacity for $TYPE"; exit 1; }
 echo "run $RUN on $ID ($TYPE, $AMI)"
 
 for _ in $(seq 1 240); do
