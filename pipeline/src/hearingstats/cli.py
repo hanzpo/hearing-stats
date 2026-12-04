@@ -162,7 +162,7 @@ def verify(slug):
 def main():
     ap = argparse.ArgumentParser(prog="hs")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name in ("run", "review", "export", "verify", "validate"):
+    for name in ("run", "review", "export", "verify", "validate", "match"):
         p = sub.add_parser(name)
         p.add_argument("slug")
         if name == "run":
@@ -179,3 +179,6 @@ def main():
     elif a.cmd == "validate":
         from .validate import compare
         compare(a.slug)
+    elif a.cmd == "match":
+        from .validate import match
+        match(a.slug)

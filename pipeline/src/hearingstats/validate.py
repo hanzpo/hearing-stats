@@ -46,3 +46,45 @@ def compare(slug):
     unk = read_json(out_dir(slug) / "stats.json")["people"].get("unknown", {}).get("words", 0)
     print(f"official turns {len(turns)}, official words {to}, our words {tu}, unidentified words {unk}")
     print(f"largest share error: {max(abs(b - a) for *_, a, b in rows) * 100:.1f} points")
+
+
+def _grams(text, n=3):
+    toks = re.findall(r"[a-z0-9']+", text.lower())
+    return [" ".join(toks[i:i + n]) for i in range(len(toks) - n + 1)]
+
+
+def match(slug):
+    from .stats import assign_words, transcript_turns
+
+    h = load_hearing(slug)
+    labels = h["official_labels"]
+    name = h["official_transcript"].rsplit("/", 1)[-1]
+    off = {}
+    for who, t in official_turns(RAW / "official" / name):
+        off.setdefault(labels.get(who, who), set()).update(_grams(t))
+    df = {}
+    for gs in off.values():
+        for g in gs:
+            df[g] = df.get(g, 0) + 1
+    od = out_dir(slug)
+    words = read_json(od / "words.json")["words"]
+    excl = sorted(({"s": s["s"], "e": s["e"], "p": s["spk"]} for s in read_json(od / "diarization.json")["exclusive"]), key=lambda x: x["s"])
+    mine = {}
+    secs = {}
+    first = {}
+    for t in transcript_turns(assign_words(words, excl)):
+        mine.setdefault(t["p"], []).extend(_grams(t["text"]))
+        secs[t["p"]] = secs.get(t["p"], 0) + t["e"] - t["s"]
+        first.setdefault(t["p"], t["s"])
+    for spk in sorted(mine, key=lambda k: -secs[k]):
+        gs = mine[spk]
+        score = {}
+        for g in gs:
+            if g in df:
+                w = 1 / df[g]
+                for pid, s in off.items():
+                    if g in s:
+                        score[pid] = score.get(pid, 0) + w
+        tot = sum(score.values()) or 1
+        best = sorted(score.items(), key=lambda kv: -kv[1])[:3]
+        print(f"{spk}  {secs[spk] / 60:6.1f} min  first {first[spk]:7.0f}s  " + "  ".join(f"{p} {v / tot:.2f}" for p, v in best))
