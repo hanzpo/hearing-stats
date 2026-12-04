@@ -1,0 +1,110 @@
+slug: altman-2023-05-16
+title: 'Oversight of A.I.: Rules for Artificial Intelligence'
+date: '2023-05-16'
+committee: Senate Judiciary Subcommittee on Privacy, Technology, and the Law
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm
+source:
+  kind: youtube
+  id: AqbwNV61gCA
+  publisher: The Independent
+  format: '251'
+  ext: webm
+  sha256: 11e6fdf55638510d60f75a20e0d03b834b07bdacdb4136cae7e7a69918610f20
+people:
+  altman:
+    name: Sam Altman
+    role: witness
+    title: CEO, OpenAI
+  marcus:
+    name: Gary Marcus
+    role: witness
+    title: Professor emeritus, NYU
+  montgomery:
+    name: Christina Montgomery
+    role: witness
+    title: Chief privacy and trust officer, IBM
+  blumenthal:
+    name: Richard Blumenthal
+    party: D
+    state: CT
+    role: chair
+  hawley:
+    name: Josh Hawley
+    party: R
+    state: MO
+    role: member
+  booker:
+    name: Cory Booker
+    party: D
+    state: NJ
+    role: member
+  durbin:
+    name: Dick Durbin
+    party: D
+    state: IL
+    role: member
+  graham:
+    name: Lindsey Graham
+    party: R
+    state: SC
+    role: member
+  coons:
+    name: Chris Coons
+    party: D
+    state: DE
+    role: member
+  klobuchar:
+    name: Amy Klobuchar
+    party: D
+    state: MN
+    role: member
+  hirono:
+    name: Mazie Hirono
+    party: D
+    state: HI
+    role: member
+  welch:
+    name: Peter Welch
+    party: D
+    state: VT
+    role: member
+  padilla:
+    name: Alex Padilla
+    party: D
+    state: CA
+    role: member
+  ossoff:
+    name: Jon Ossoff
+    party: D
+    state: GA
+    role: member
+  blackburn:
+    name: Marsha Blackburn
+    party: R
+    state: TN
+    role: member
+  kennedy:
+    name: John Kennedy
+    party: R
+    state: LA
+    role: member
+speakers: {}
+official_labels:
+  Mr. Altman: altman
+  Professor Marcus: marcus
+  Ms. Montgomery: montgomery
+  Chair Blumenthal: blumenthal
+  Senator Blumenthal: blumenthal
+  Senator Hawley: hawley
+  Senator Booker: booker
+  Senator Durbin: durbin
+  Senator Graham: graham
+  Senator Coons: coons
+  Senator Klobuchar: klobuchar
+  Senator Hirono: hirono
+  Senator Welch: welch
+  Senator Padilla: padilla
+  Senator Ossoff: ossoff
+  Senator Blackburn: blackburn
+  Senator Kennedy: kennedy
+  Chair Durbin: durbin

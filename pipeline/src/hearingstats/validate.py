@@ -3,7 +3,10 @@ import re
 
 from .common import RAW, load_hearing, out_dir, read_json
 
-LABEL = re.compile(r"^    ((?:Chair|Chairman|Senator|Mr\.|Ms\.|Mrs\.|Dr\.|Professor) [A-Z][A-Za-z'-]+)\. (.*)$")
+LABEL = re.compile(
+    r"^    (The Chairman|The Chair|The Chairwoman|(?:Vice Chairman|Vice Chair|Chair|Chairman|Chairwoman|Ranking Member|Senator|Mr\.|Ms\.|Mrs\.|Dr\.|Professor) "
+    r"[A-Z][A-Za-z'-]+(?: [A-Z][A-Za-z'-]+){0,2})\. (.*)$"
+)
 
 
 def official_turns(path):
@@ -11,7 +14,7 @@ def official_turns(path):
     lines = text.splitlines()
     turns, started = [], False
     for line in lines:
-        if "[Whereupon" in line:
+        if "[Whereupon" in line and "adjourned" in line:
             break
         m = LABEL.match(line)
         if m:

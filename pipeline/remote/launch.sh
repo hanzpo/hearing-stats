@@ -59,7 +59,7 @@ done
 [ -n "$ID" ] || { echo "no zone had capacity for $TYPE"; exit 1; }
 echo "run $RUN on $ID ($TYPE, $AMI)"
 
-for _ in $(seq 1 240); do
+for _ in $(seq 1 420); do
   aws s3api head-object --bucket "$BUCKET" --key "runs/$RUN/DONE" >/dev/null 2>&1 && break
   STATE=$(aws ec2 describe-instances --instance-ids "$ID" --query 'Reservations[0].Instances[0].State.Name' --output text)
   [ "$STATE" = terminated ] && ! aws s3api head-object --bucket "$BUCKET" --key "runs/$RUN/DONE" >/dev/null 2>&1 && { echo "instance ended without results"; break; }

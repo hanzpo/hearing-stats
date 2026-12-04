@@ -1,7 +1,7 @@
 #!/bin/bash
 exec > /var/log/hs.log 2>&1
 set -x
-shutdown -h +180
+shutdown -h +420
 export AWS_REGION=__REGION__
 B=__BUCKET__
 RUN=__RUN__

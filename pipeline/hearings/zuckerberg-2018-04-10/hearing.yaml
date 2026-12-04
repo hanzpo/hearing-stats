@@ -1,0 +1,268 @@
+slug: zuckerberg-2018-04-10
+title: Facebook, Social Media Privacy, and the Use and Abuse of Data
+date: '2018-04-10'
+committee: Senate Committees on Commerce, Science, and Transportation and on the Judiciary
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-115shrg37801/html/CHRG-115shrg37801.htm
+source:
+  kind: youtube
+  id: qAZiDRonYZI
+  publisher: PBS NewsHour
+  format: '251'
+  ext: webm
+  sha256: 30449a2cacbd422ab8e785bb8c27cb94581d0069d7ee29434a4bfc099496b097
+people:
+  zuckerberg:
+    name: Mark Zuckerberg
+    role: witness
+    title: CEO, Facebook
+  grassley:
+    name: Chuck Grassley
+    party: R
+    state: IA
+    role: chair
+  thune:
+    name: John Thune
+    party: R
+    state: SD
+    role: chair
+  blumenthal:
+    name: Richard Blumenthal
+    party: D
+    state: CT
+    role: member
+  blunt:
+    name: Roy Blunt
+    party: R
+    state: MO
+    role: member
+  durbin:
+    name: Dick Durbin
+    party: D
+    state: IL
+    role: member
+  nelson:
+    name: Bill Nelson
+    party: D
+    state: FL
+    role: member
+  booker:
+    name: Cory Booker
+    party: D
+    state: NJ
+    role: member
+  tillis:
+    name: Thom Tillis
+    party: R
+    state: NC
+    role: member
+  feinstein:
+    name: Dianne Feinstein
+    party: D
+    state: CA
+    role: member
+  coons:
+    name: Chris Coons
+    party: D
+    state: DE
+    role: member
+  hassan:
+    name: Maggie Hassan
+    party: D
+    state: NH
+    role: member
+  tester:
+    name: Jon Tester
+    party: D
+    state: MT
+    role: member
+  hirono:
+    name: Mazie Hirono
+    party: D
+    state: HI
+    role: member
+  markey:
+    name: Ed Markey
+    party: D
+    state: MA
+    role: member
+  sullivan:
+    name: Dan Sullivan
+    party: R
+    state: AK
+    role: member
+  peters:
+    name: Gary Peters
+    party: D
+    state: MI
+    role: member
+  wicker:
+    name: Roger Wicker
+    party: R
+    state: MS
+    role: member
+  gardner:
+    name: Cory Gardner
+    party: R
+    state: CO
+    role: member
+  graham:
+    name: Lindsey Graham
+    party: R
+    state: SC
+    role: member
+  leahy:
+    name: Patrick Leahy
+    party: D
+    state: VT
+    role: member
+  cortez_masto:
+    name: Catherine Cortez Masto
+    party: D
+    state: NV
+    role: member
+  heller:
+    name: Dean Heller
+    party: R
+    state: NV
+    role: member
+  klobuchar:
+    name: Amy Klobuchar
+    party: D
+    state: MN
+    role: member
+  capito:
+    name: Shelley Moore Capito
+    party: R
+    state: WV
+    role: member
+  baldwin:
+    name: Tammy Baldwin
+    party: D
+    state: WI
+    role: member
+  schatz:
+    name: Brian Schatz
+    party: D
+    state: HI
+    role: member
+  kennedy:
+    name: John Kennedy
+    party: R
+    state: LA
+    role: member
+  whitehouse:
+    name: Sheldon Whitehouse
+    party: D
+    state: RI
+    role: member
+  udall:
+    name: Tom Udall
+    party: D
+    state: NM
+    role: member
+  cruz:
+    name: Ted Cruz
+    party: R
+    state: TX
+    role: member
+  hatch:
+    name: Orrin Hatch
+    party: R
+    state: UT
+    role: member
+  lee:
+    name: Mike Lee
+    party: R
+    state: UT
+    role: member
+  young:
+    name: Todd Young
+    party: R
+    state: IN
+    role: member
+  cantwell:
+    name: Maria Cantwell
+    party: D
+    state: WA
+    role: member
+  sasse:
+    name: Ben Sasse
+    party: R
+    state: NE
+    role: member
+  johnson:
+    name: Ron Johnson
+    party: R
+    state: WI
+    role: member
+  harris:
+    name: Kamala Harris
+    party: D
+    state: CA
+    role: member
+  fischer:
+    name: Deb Fischer
+    party: R
+    state: NE
+    role: member
+  flake:
+    name: Jeff Flake
+    party: R
+    state: AZ
+    role: member
+  cornyn:
+    name: John Cornyn
+    party: R
+    state: TX
+    role: member
+  moran:
+    name: Jerry Moran
+    party: R
+    state: KS
+    role: member
+speakers: {}
+official_labels:
+  Mr. Zuckerberg: zuckerberg
+  Chairman Grassley: grassley
+  Senator Grassley: grassley
+  Chairman Thune: thune
+  Senator Thune: thune
+  Senator Blumenthal: blumenthal
+  Senator Blunt: blunt
+  Senator Durbin: durbin
+  Senator Nelson: nelson
+  Senator Booker: booker
+  Senator Tillis: tillis
+  Senator Feinstein: feinstein
+  Senator Coons: coons
+  Senator Hassan: hassan
+  Senator Tester: tester
+  Senator Hirono: hirono
+  Senator Markey: markey
+  Senator Sullivan: sullivan
+  Senator Peters: peters
+  Senator Wicker: wicker
+  Senator Gardner: gardner
+  Senator Graham: graham
+  Senator Leahy: leahy
+  Senator Cortez Masto: cortez_masto
+  Senator Heller: heller
+  Senator Klobuchar: klobuchar
+  Senator Capito: capito
+  Senator Baldwin: baldwin
+  Senator Schatz: schatz
+  Senator Kennedy: kennedy
+  Senator Whitehouse: whitehouse
+  Senator Udall: udall
+  Senator Cruz: cruz
+  Senator Hatch: hatch
+  Senator Lee: lee
+  Senator Young: young
+  Senator Cantwell: cantwell
+  Senator Sasse: sasse
+  Senator Johnson: johnson
+  Senator Harris: harris
+  Senator Fischer: fischer
+  Senator Flake: flake
+  Senator Cornyn: cornyn
+  Senator Moran: moran

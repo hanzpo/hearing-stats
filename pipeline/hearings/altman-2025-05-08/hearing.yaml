@@ -1,0 +1,169 @@
+slug: altman-2025-05-08
+title: 'Winning the AI Race: Strengthening U.S. Capabilities in Computing and Innovation'
+date: '2025-05-08'
+committee: Senate Committee on Commerce, Science, and Transportation
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-119shrg61426/html/CHRG-119shrg61426.htm
+source:
+  kind: youtube
+  id: jOqTg1W_F5Q
+  publisher: CNBC Television
+  format: '251'
+  ext: webm
+  sha256: 8a0b139a9b0d9789221ed5aad7c1a63d471c6e96263990d6ad6f4436067d679d
+people:
+  altman:
+    name: Sam Altman
+    role: witness
+    title: CEO, OpenAI
+  su:
+    name: Lisa Su
+    role: witness
+    title: CEO, AMD
+  intrator:
+    name: Michael Intrator
+    role: witness
+    title: CEO, CoreWeave
+  smith:
+    name: Brad Smith
+    role: witness
+    title: Vice chair and president, Microsoft
+  cruz:
+    name: Ted Cruz
+    party: R
+    state: TX
+    role: chair
+  cantwell:
+    name: Maria Cantwell
+    party: D
+    state: WA
+    role: member
+  klobuchar:
+    name: Amy Klobuchar
+    party: D
+    state: MN
+    role: member
+  markey:
+    name: Ed Markey
+    party: D
+    state: MA
+    role: member
+  schatz:
+    name: Brian Schatz
+    party: D
+    state: HI
+    role: member
+  young:
+    name: Todd Young
+    party: R
+    state: IN
+    role: member
+  sullivan:
+    name: Dan Sullivan
+    party: R
+    state: AK
+    role: member
+  schmitt:
+    name: Eric Schmitt
+    party: R
+    state: MO
+    role: member
+  rosen:
+    name: Jacky Rosen
+    party: D
+    state: NV
+    role: member
+  moreno:
+    name: Bernie Moreno
+    party: R
+    state: OH
+    role: member
+  peters:
+    name: Gary Peters
+    party: D
+    state: MI
+    role: member
+  hickenlooper:
+    name: John Hickenlooper
+    party: D
+    state: CO
+    role: member
+  lujan:
+    name: Ben Ray Luján
+    party: D
+    state: NM
+    role: member
+  fetterman:
+    name: John Fetterman
+    party: D
+    state: PA
+    role: member
+  kim:
+    name: Andy Kim
+    party: D
+    state: NJ
+    role: member
+  lummis:
+    name: Cynthia Lummis
+    party: R
+    state: WY
+    role: member
+  sheehy:
+    name: Tim Sheehy
+    party: R
+    state: MT
+    role: member
+  curtis:
+    name: John Curtis
+    party: R
+    state: UT
+    role: member
+  budd:
+    name: Ted Budd
+    party: R
+    state: NC
+    role: member
+  moran:
+    name: Jerry Moran
+    party: R
+    state: KS
+    role: member
+  duckworth:
+    name: Tammy Duckworth
+    party: D
+    state: IL
+    role: member
+  blunt_rochester:
+    name: Lisa Blunt Rochester
+    party: D
+    state: DE
+    role: member
+speakers: {}
+official_labels:
+  Mr. Altman: altman
+  Ms. Su: su
+  Mr. Intrator: intrator
+  Mr. Smith: smith
+  The Chairman: cruz
+  Senator Cruz: cruz
+  Senator Cantwell: cantwell
+  Senator Klobuchar: klobuchar
+  Senator Markey: markey
+  Senator Schatz: schatz
+  Senator Young: young
+  Senator Sullivan: sullivan
+  Senator Schmitt: schmitt
+  Senator Rosen: rosen
+  Senator Moreno: moreno
+  Senator Peters: peters
+  Senator Hickenlooper: hickenlooper
+  Senator Lujan: lujan
+  Senator Fetterman: fetterman
+  Senator Kim: kim
+  Senator Lummis: lummis
+  Senator Sheehy: sheehy
+  Senator Curtis: curtis
+  Senator Budd: budd
+  Senator Moran: moran
+  Senator Duckworth: duckworth
+  Senator Blunt Rochester: blunt_rochester
+  Mr. Fetterman: fetterman

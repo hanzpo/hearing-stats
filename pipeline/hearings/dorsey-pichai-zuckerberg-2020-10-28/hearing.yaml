@@ -1,0 +1,163 @@
+slug: dorsey-pichai-zuckerberg-2020-10-28
+title: Does Section 230's Sweeping Immunity Enable Big Tech Bad Behavior?
+date: '2020-10-28'
+committee: Senate Committee on Commerce, Science, and Transportation
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-116shrg54131/html/CHRG-116shrg54131.htm
+source:
+  kind: youtube
+  id: MDl_SERbni4
+  publisher: Fox Business
+  format: '251'
+  ext: webm
+  sha256: 4480c4247073e1b33abd7ed3ff7d549f1affd7597234928813a25573661d24ba
+people:
+  dorsey:
+    name: Jack Dorsey
+    role: witness
+    title: CEO, Twitter
+  pichai:
+    name: Sundar Pichai
+    role: witness
+    title: CEO, Alphabet
+  zuckerberg:
+    name: Mark Zuckerberg
+    role: witness
+    title: CEO, Facebook
+  wicker:
+    name: Roger Wicker
+    party: R
+    state: MS
+    role: chair
+  cantwell:
+    name: Maria Cantwell
+    party: D
+    state: WA
+    role: member
+  gardner:
+    name: Cory Gardner
+    party: R
+    state: CO
+    role: member
+  scott_fl:
+    name: Rick Scott
+    party: R
+    state: FL
+    role: member
+  schatz:
+    name: Brian Schatz
+    party: D
+    state: HI
+    role: member
+  cruz:
+    name: Ted Cruz
+    party: R
+    state: TX
+    role: member
+  thune:
+    name: John Thune
+    party: R
+    state: SD
+    role: member
+  lee:
+    name: Mike Lee
+    party: R
+    state: UT
+    role: member
+  rosen:
+    name: Jacky Rosen
+    party: D
+    state: NV
+    role: member
+  johnson:
+    name: Ron Johnson
+    party: R
+    state: WI
+    role: member
+  blackburn:
+    name: Marsha Blackburn
+    party: R
+    state: TN
+    role: member
+  klobuchar:
+    name: Amy Klobuchar
+    party: D
+    state: MN
+    role: member
+  tester:
+    name: Jon Tester
+    party: D
+    state: MT
+    role: member
+  duckworth:
+    name: Tammy Duckworth
+    party: D
+    state: IL
+    role: member
+  markey:
+    name: Ed Markey
+    party: D
+    state: MA
+    role: member
+  peters:
+    name: Gary Peters
+    party: D
+    state: MI
+    role: member
+  capito:
+    name: Shelley Moore Capito
+    party: R
+    state: WV
+    role: member
+  blumenthal:
+    name: Richard Blumenthal
+    party: D
+    state: CT
+    role: member
+  baldwin:
+    name: Tammy Baldwin
+    party: D
+    state: WI
+    role: member
+  fischer:
+    name: Deb Fischer
+    party: R
+    state: NE
+    role: member
+  moran:
+    name: Jerry Moran
+    party: R
+    state: KS
+    role: member
+  udall:
+    name: Tom Udall
+    party: D
+    state: NM
+    role: member
+speakers: {}
+official_labels:
+  Mr. Dorsey: dorsey
+  Mr. Pichai: pichai
+  Mr. Zuckerberg: zuckerberg
+  The Chairman: wicker
+  Senator Wicker: wicker
+  Senator Cantwell: cantwell
+  Senator Gardner: gardner
+  Senator Scott: scott_fl
+  Senator Schatz: schatz
+  Senator Cruz: cruz
+  Senator Thune: thune
+  Senator Lee: lee
+  Senator Rosen: rosen
+  Senator Johnson: johnson
+  Senator Blackburn: blackburn
+  Senator Klobuchar: klobuchar
+  Senator Tester: tester
+  Senator Duckworth: duckworth
+  Senator Markey: markey
+  Senator Peters: peters
+  Senator Capito: capito
+  Senator Blumenthal: blumenthal
+  Senator Baldwin: baldwin
+  Senator Fischer: fischer
+  Senator Moran: moran
+  Senator Udall: udall

@@ -1,0 +1,111 @@
+slug: sandberg-dorsey-2018-09-05
+title: Foreign Influence Operations' Use of Social Media Platforms (Company Witnesses)
+date: '2018-09-05'
+committee: Senate Select Committee on Intelligence
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-115shrg31350/html/CHRG-115shrg31350.htm
+source:
+  kind: youtube
+  id: Tov1AydRhvc
+  publisher: CNBC Television
+  format: '140'
+  ext: m4a
+  sha256: c9103deb74926f3e29eb9540d6250a8f38588553d6bf513a15703f54f62301c3
+people:
+  sandberg:
+    name: Sheryl Sandberg
+    role: witness
+    title: COO, Facebook
+  dorsey:
+    name: Jack Dorsey
+    role: witness
+    title: CEO, Twitter
+  burr:
+    name: Richard Burr
+    party: R
+    state: NC
+    role: chair
+  warner:
+    name: Mark Warner
+    party: D
+    state: VA
+    role: member
+  rubio:
+    name: Marco Rubio
+    party: R
+    state: FL
+    role: member
+  king:
+    name: Angus King
+    party: I
+    state: ME
+    role: member
+  wyden:
+    name: Ron Wyden
+    party: D
+    state: OR
+    role: member
+  lankford:
+    name: James Lankford
+    party: R
+    state: OK
+    role: member
+  harris:
+    name: Kamala Harris
+    party: D
+    state: CA
+    role: member
+  cotton:
+    name: Tom Cotton
+    party: R
+    state: AR
+    role: member
+  manchin:
+    name: Joe Manchin
+    party: D
+    state: WV
+    role: member
+  risch:
+    name: Jim Risch
+    party: R
+    state: ID
+    role: member
+  blunt:
+    name: Roy Blunt
+    party: R
+    state: MO
+    role: member
+  reed:
+    name: Jack Reed
+    party: D
+    state: RI
+    role: member
+  collins:
+    name: Susan Collins
+    party: R
+    state: ME
+    role: member
+  heinrich:
+    name: Martin Heinrich
+    party: D
+    state: NM
+    role: member
+speakers: {}
+official_labels:
+  Ms. Sandberg: sandberg
+  Mr. Dorsey: dorsey
+  Chairman Burr: burr
+  Senator Burr: burr
+  Senator Warner: warner
+  Senator Rubio: rubio
+  Senator King: king
+  Senator Wyden: wyden
+  Senator Lankford: lankford
+  Senator Harris: harris
+  Senator Cotton: cotton
+  Senator Manchin: manchin
+  Senator Risch: risch
+  Senator Blunt: blunt
+  Senator Reed: reed
+  Senator Collins: collins
+  Senator Heinrich: heinrich
+  Vice Chairman Warner: warner

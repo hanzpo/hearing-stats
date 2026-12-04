@@ -1,0 +1,173 @@
+slug: child-safety-2024-01-31
+title: Big Tech and the Online Child Sexual Exploitation Crisis
+date: '2024-01-31'
+committee: Senate Committee on the Judiciary
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-118shrg57444/html/CHRG-118shrg57444.htm
+source:
+  kind: youtube
+  id: VDmeGQcpRLQ
+  publisher: PBS NewsHour
+  format: '251'
+  ext: webm
+  sha256: bdb3378ac0c19c67d9cda0daf36da1275f5278e5386c4f13f10d1845dfc14f1e
+people:
+  zuckerberg:
+    name: Mark Zuckerberg
+    role: witness
+    title: CEO, Meta
+  chew:
+    name: Shou Chew
+    role: witness
+    title: CEO, TikTok
+  spiegel:
+    name: Evan Spiegel
+    role: witness
+    title: CEO, Snap
+  yaccarino:
+    name: Linda Yaccarino
+    role: witness
+    title: CEO, X
+  citron:
+    name: Jason Citron
+    role: witness
+    title: CEO, Discord
+  durbin:
+    name: Dick Durbin
+    party: D
+    state: IL
+    role: chair
+  graham:
+    name: Lindsey Graham
+    party: R
+    state: SC
+    role: member
+  klobuchar:
+    name: Amy Klobuchar
+    party: D
+    state: MN
+    role: member
+  lee:
+    name: Mike Lee
+    party: R
+    state: UT
+    role: member
+  coons:
+    name: Chris Coons
+    party: D
+    state: DE
+    role: member
+  hawley:
+    name: Josh Hawley
+    party: R
+    state: MO
+    role: member
+  tillis:
+    name: Thom Tillis
+    party: R
+    state: NC
+    role: member
+  cotton:
+    name: Tom Cotton
+    party: R
+    state: AR
+    role: member
+  hirono:
+    name: Mazie Hirono
+    party: D
+    state: HI
+    role: member
+  cruz:
+    name: Ted Cruz
+    party: R
+    state: TX
+    role: member
+  blackburn:
+    name: Marsha Blackburn
+    party: R
+    state: TN
+    role: member
+  ossoff:
+    name: Jon Ossoff
+    party: D
+    state: GA
+    role: member
+  blumenthal:
+    name: Richard Blumenthal
+    party: D
+    state: CT
+    role: member
+  kennedy:
+    name: John Kennedy
+    party: R
+    state: LA
+    role: member
+  butler:
+    name: Laphonza Butler
+    party: D
+    state: CA
+    role: member
+  padilla:
+    name: Alex Padilla
+    party: D
+    state: CA
+    role: member
+  cornyn:
+    name: John Cornyn
+    party: R
+    state: TX
+    role: member
+  welch:
+    name: Peter Welch
+    party: D
+    state: VT
+    role: member
+  whitehouse:
+    name: Sheldon Whitehouse
+    party: D
+    state: RI
+    role: member
+  booker:
+    name: Cory Booker
+    party: D
+    state: NJ
+    role: member
+  schmitt:
+    name: Eric Schmitt
+    party: R
+    state: MO
+    role: member
+  grassley:
+    name: Chuck Grassley
+    party: R
+    state: IA
+    role: member
+speakers: {}
+official_labels:
+  Mr. Zuckerberg: zuckerberg
+  Mr. Chew: chew
+  Mr. Spiegel: spiegel
+  Ms. Yaccarino: yaccarino
+  Mr. Citron: citron
+  Chair Durbin: durbin
+  Senator Durbin: durbin
+  Senator Graham: graham
+  Senator Klobuchar: klobuchar
+  Senator Lee: lee
+  Senator Coons: coons
+  Senator Hawley: hawley
+  Senator Tillis: tillis
+  Senator Cotton: cotton
+  Senator Hirono: hirono
+  Senator Cruz: cruz
+  Senator Blackburn: blackburn
+  Senator Ossoff: ossoff
+  Senator Blumenthal: blumenthal
+  Senator Kennedy: kennedy
+  Senator Butler: butler
+  Senator Padilla: padilla
+  Senator Cornyn: cornyn
+  Senator Welch: welch
+  Senator Whitehouse: whitehouse
+  Senator Booker: booker
+  Senator Schmitt: schmitt
+  Senator Grassley: grassley

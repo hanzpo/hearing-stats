@@ -1,0 +1,131 @@
+slug: zuckerberg-dorsey-2020-11-17
+title: 'Breaking the News: Censorship, Suppression, and the 2020 Election'
+date: '2020-11-17'
+committee: Senate Committee on the Judiciary
+source:
+  kind: youtube
+  id: 2MPU-LOg8c4
+  publisher: CNBC Television
+  format: '251'
+  ext: webm
+  sha256: 199f5766ecff3a5f218aead1ff78cb13a2a575bde83c763a19f0461fa40277b4
+people:
+  dorsey:
+    name: Jack Dorsey
+    role: witness
+    title: CEO, Twitter
+  zuckerberg:
+    name: Mark Zuckerberg
+    role: witness
+    title: CEO, Facebook
+  graham:
+    name: Lindsey Graham
+    party: R
+    state: SC
+    role: chair
+  feinstein:
+    name: Dianne Feinstein
+    party: D
+    state: CA
+    role: member
+  grassley:
+    name: Chuck Grassley
+    party: R
+    state: IA
+    role: member
+  cornyn:
+    name: John Cornyn
+    party: R
+    state: TX
+    role: member
+  lee:
+    name: Mike Lee
+    party: R
+    state: UT
+    role: member
+  cruz:
+    name: Ted Cruz
+    party: R
+    state: TX
+    role: member
+  sasse:
+    name: Ben Sasse
+    party: R
+    state: NE
+    role: member
+  hawley:
+    name: Josh Hawley
+    party: R
+    state: MO
+    role: member
+  tillis:
+    name: Thom Tillis
+    party: R
+    state: NC
+    role: member
+  ernst:
+    name: Joni Ernst
+    party: R
+    state: IA
+    role: member
+  crapo:
+    name: Mike Crapo
+    party: R
+    state: ID
+    role: member
+  kennedy:
+    name: John Kennedy
+    party: R
+    state: LA
+    role: member
+  blackburn:
+    name: Marsha Blackburn
+    party: R
+    state: TN
+    role: member
+  leahy:
+    name: Patrick Leahy
+    party: D
+    state: VT
+    role: member
+  durbin:
+    name: Dick Durbin
+    party: D
+    state: IL
+    role: member
+  whitehouse:
+    name: Sheldon Whitehouse
+    party: D
+    state: RI
+    role: member
+  klobuchar:
+    name: Amy Klobuchar
+    party: D
+    state: MN
+    role: member
+  coons:
+    name: Chris Coons
+    party: D
+    state: DE
+    role: member
+  blumenthal:
+    name: Richard Blumenthal
+    party: D
+    state: CT
+    role: member
+  hirono:
+    name: Mazie Hirono
+    party: D
+    state: HI
+    role: member
+  booker:
+    name: Cory Booker
+    party: D
+    state: NJ
+    role: member
+  harris:
+    name: Kamala Harris
+    party: D
+    state: CA
+    role: member
+speakers: {}
