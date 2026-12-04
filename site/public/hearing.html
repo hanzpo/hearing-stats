@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearing stats</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><a class="name" href="/">Hearing stats</a><nav><a href="/">Hearings</a><a href="/method.html">Method</a></nav></header>
+<main>
+<h1 id="title"></h1>
+<div class="meta" id="meta"></div>
+<div class="numbers" id="numbers"></div>
+<div class="layout">
+  <div>
+    <h2>Timeline</h2>
+    <div class="timeline" id="timeline"></div>
+    <div class="legend" id="legend"></div>
+    <h2>Questioning rounds</h2>
+    <table id="rounds"></table>
+    <h2>Interruptions</h2>
+    <div class="filter" id="filter"></div>
+    <ul class="events" id="events"></ul>
+  </div>
+  <div class="side">
+    <div class="video"><div id="player"></div></div>
+    <div class="transcript" id="transcript">
+      <input id="search" type="search" placeholder="Search transcript">
+      <div id="turns"></div>
+    </div>
+  </div>
+</div>
+</main>
+<script src="https://www.youtube.com/iframe_api"></script>
+<script type="module" src="/hearing.js"></script>
+</body>
+</html>

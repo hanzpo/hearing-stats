@@ -1,0 +1,24 @@
+[project]
+name = "hearingstats"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+  "mlx-whisper",
+  "pyannote.audio>=4",
+  "soundfile",
+  "numpy",
+  "pyyaml",
+  "yt-dlp",
+]
+
+[project.scripts]
+hs = "hearingstats.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

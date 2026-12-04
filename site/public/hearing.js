@@ -1,0 +1,174 @@
+import { getJSON, clock, minutes, pct, who, tagFor, el, summary } from "./common.js";
+
+const slug = new URLSearchParams(location.search).get("h");
+const d = await getJSON(`/data/${slug}.json`);
+const S = summary(d);
+const role = (id) => (d.people[id] ? d.people[id].role : "unknown");
+const isWitness = (id) => role(id) === "witness";
+
+document.title = `${S.wit.map((w) => who(d, w)).join(", ")} · Hearing stats`;
+document.getElementById("title").textContent = S.wit.map((w) => who(d, w)).join(", ");
+document.getElementById("meta").textContent = `${d.title} · ${d.committee} · ${d.date}`;
+
+document.getElementById("numbers").append(
+  ...[
+    [pct(S.share), "of question time was the witness"],
+    [S.byQ, "times senators interrupted the witness"],
+    [S.byW, "times the witness interrupted a senator"],
+    [S.rounds, "questioning rounds"],
+  ].map(([n, l]) => el("div", {}, el("b", {}, String(n)), el("span", {}, l))),
+);
+
+let player = null;
+let pending = null;
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("player", {
+    videoId: d.source.id,
+    playerVars: { start: Math.floor(d.offset || 0), rel: 0, playsinline: 1 },
+    events: { onReady: () => pending != null && seek(pending) },
+  });
+};
+if (window.YT && YT.Player) window.onYouTubeIframeAPIReady();
+
+function seek(t) {
+  if (!player || !player.seekTo) return (pending = t);
+  player.seekTo((d.offset || 0) + Math.max(0, t), true);
+  player.playVideo();
+}
+
+const colour = (id) =>
+  isWitness(id) ? "var(--witness)" : role(id) === "chair" ? "var(--chair)" : role(id) === "unknown" ? "transparent" : "var(--questioner)";
+
+const tl = document.getElementById("timeline");
+tl.style.position = "relative";
+for (const t of d.turns) {
+  tl.append(el("i", {
+    style: `position:absolute;left:${(t.s / d.duration) * 100}%;width:${Math.max(0.05, ((t.e - t.s) / d.duration) * 100)}%;background:${colour(t.p)}`,
+    title: `${who(d, t.p)} ${clock(t.s)}`,
+  }));
+}
+tl.addEventListener("click", (e) => {
+  const r = tl.getBoundingClientRect();
+  seek(((e.clientX - r.left) / r.width) * d.duration);
+});
+document.getElementById("legend").append(
+  ...[["var(--witness)", "Witness"], ["var(--questioner)", "Senators"], ["var(--chair)", "Chair"]].map(([c, l]) =>
+    el("span", {}, el("i", { style: `background:${c}` }), l),
+  ),
+);
+
+const cols = [
+  ["Senator", (r) => who(d, r.questioner), false],
+  ["Start", (r) => r.s, true],
+  ["Senator talk", (r) => r.questioner_seconds, true],
+  ["Witness talk", (r) => r.witness_seconds, true],
+  ["Witness share", (r) => r.witness_seconds / (r.witness_seconds + r.questioner_seconds || 1), true],
+  ["Interrupted witness", (r) => r.interruptions_by_questioner, true],
+  ["Interrupted by witness", (r) => r.interruptions_of_questioner, true],
+];
+let sortKey = 1, sortDir = 1;
+const table = document.getElementById("rounds");
+
+function drawRounds() {
+  const rows = [...d.rounds].sort((a, b) => {
+    const x = cols[sortKey][1](a), y = cols[sortKey][1](b);
+    return (x < y ? -1 : x > y ? 1 : 0) * sortDir;
+  });
+  table.replaceChildren(
+    el("thead", {}, el("tr", {}, cols.map(([h, , num], i) =>
+      el("th", {
+        class: num ? "num" : "",
+        on: { click: () => { sortDir = sortKey === i ? -sortDir : i === 1 ? 1 : -1; sortKey = i; drawRounds(); } },
+      }, h + (sortKey === i ? (sortDir > 0 ? " ↑" : " ↓") : "")),
+    ))),
+    el("tbody", {}, rows.map((r) => {
+      const p = d.people[r.questioner];
+      const share = cols[4][1](r);
+      return el("tr", { on: { click: () => seek(r.s) } },
+        el("td", {}, who(d, r.questioner), " ", el("span", { class: "party" }, tagFor(p))),
+        el("td", { class: "num" }, clock(r.s)),
+        el("td", { class: "num" }, minutes(r.questioner_seconds)),
+        el("td", { class: "num" }, minutes(r.witness_seconds)),
+        el("td", {}, el("div", { class: "share" },
+          el("div", { class: "bar" }, el("i", { style: `width:${share * 100}%` })),
+          el("span", {}, pct(share)))),
+        el("td", { class: "num" }, String(r.interruptions_by_questioner)),
+        el("td", { class: "num" }, String(r.interruptions_of_questioner)),
+      );
+    })),
+  );
+}
+drawRounds();
+
+const filters = [
+  ["All", () => true],
+  ["Of the witness", (x) => isWitness(x.of)],
+  ["By the witness", (x) => isWitness(x.by)],
+  ["By the chair", (x) => role(x.by) === "chair"],
+];
+let fIdx = 0;
+const fbox = document.getElementById("filter");
+const events = document.getElementById("events");
+
+function drawEvents() {
+  fbox.replaceChildren(...filters.map(([l, fn], i) =>
+    el("button", { class: i === fIdx ? "on" : "", on: { click: () => { fIdx = i; drawEvents(); } } },
+      `${l} (${d.interruptions.filter(fn).length})`)));
+  events.replaceChildren(...d.interruptions.filter(filters[fIdx][1]).map((x) =>
+    el("li", {},
+      el("button", { on: { click: () => seek(x.t - 4) } }, clock(x.t)),
+      el("span", {}, `${who(d, x.by)} interrupted ${who(d, x.of)}`),
+    )));
+  if (!events.children.length) events.append(el("li", { class: "note" }, "None"));
+}
+drawEvents();
+
+const intStarts = new Map(d.interruptions.map((x) => [`${x.by}@${Math.round(x.t)}`, x]));
+const turnsBox = document.getElementById("turns");
+const nodes = d.turns.map((t) => {
+  let tag = null;
+  for (let k = -1; k <= 1 && !tag; k++) {
+    const x = intStarts.get(`${t.p}@${Math.round(t.s) + k}`);
+    if (x) tag = el("span", { class: "tag" }, `interrupts ${who(d, x.of)}`);
+  }
+  const p = el("p", {}, t.text);
+  const node = el("div", { class: `turn${isWitness(t.p) ? " witness" : ""}` },
+    el("button", { class: "time", on: { click: () => seek(t.s) } }, clock(t.s)),
+    el("span", { class: "who" }, who(d, t.p)),
+    tag, p);
+  node._text = t.text;
+  node._p = p;
+  return node;
+});
+turnsBox.append(...nodes);
+
+const esc = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+document.getElementById("search").addEventListener("input", (e) => {
+  const q = e.target.value.trim().toLowerCase();
+  for (const n of nodes) {
+    const hit = !q || n._text.toLowerCase().includes(q);
+    n.hidden = !hit;
+    if (!q) n._p.textContent = n._text;
+    else if (hit) {
+      const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+      n._p.innerHTML = esc(n._text).replace(re, (m) => `<mark>${m}</mark>`);
+    }
+  }
+});
+
+const box = document.getElementById("transcript");
+let hovering = false;
+box.addEventListener("mouseenter", () => (hovering = true));
+box.addEventListener("mouseleave", () => (hovering = false));
+let current = -1;
+setInterval(() => {
+  if (!player || !player.getCurrentTime || player.getPlayerState() !== 1) return;
+  const t = player.getCurrentTime() - (d.offset || 0);
+  let i = d.turns.findIndex((x) => x.e >= t);
+  if (i < 0 || d.turns[i].s > t + 1) return;
+  if (i === current) return;
+  if (current >= 0) nodes[current].classList.remove("now");
+  current = i;
+  nodes[i].classList.add("now");
+  if (!hovering && !nodes[i].hidden) box.scrollTo({ top: nodes[i].offsetTop - box.offsetTop - 60, behavior: "smooth" });
+}, 500);

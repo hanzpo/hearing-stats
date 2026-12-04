@@ -1,0 +1,21 @@
+{
+ "env": {
+  "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "machine": "arm64",
+  "packages": {
+   "mlx": "0.32.5",
+   "mlx-whisper": "0.4.3",
+   "numpy": "2.5.5",
+   "pyannote.audio": "4.2.0",
+   "torch": "2.15.0",
+   "yt-dlp": "2026.11.23"
+  },
+  "python": "3.12.11",
+  "system": "Darwin"
+ },
+ "stages": {
+  "audio": {
+   "audio.wav": "a0be6320c7673e649509425c65f3a434591bb06044fc95e8539a0a899650ae56"
+  }
+ }
+}
