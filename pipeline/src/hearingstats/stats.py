@@ -80,6 +80,15 @@ def transcript_turns(words):
     return [{"s": t["s"], "e": t["e"], "p": t["p"], "text": "".join(t["words"]).strip()} for t in turns]
 
 
+def correct(turns, corrections):
+    import re
+    pats = [(re.compile(r"(?<!\w)" + re.escape(a) + r"(?!\w)"), b) for a, b in corrections]
+    for t in turns:
+        for pat, b in pats:
+            t["text"] = pat.sub(b, t["text"])
+    return turns
+
+
 def interruptions(turns):
     found = []
     for b in turns:
@@ -142,7 +151,7 @@ def compute(h, words, diar):
     start = float(h.get("questioning_start", 0.0))
 
     labeled = assign_words(words["words"], excl)
-    tturns = transcript_turns(labeled)
+    tturns = correct(transcript_turns(labeled), h.get("corrections", []))
     ints = interruptions(turns)
     rds = rounds(excl, turns, ints, people, start, end)
 

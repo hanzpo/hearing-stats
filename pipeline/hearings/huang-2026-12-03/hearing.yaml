@@ -14,3 +14,17 @@ people:
   scott: {name: Tim Scott, role: chair, party: R, state: SC}
   warren: {name: Elizabeth Warren, role: member, party: D, state: MA}
 speakers: {}
+corrections:
+  - ["Wong", "Huang"]
+  - ["Mr. Wang lied", "Mr. Huang lied"]
+  - ["Mr. Wang donated", "Mr. Huang donated"]
+  - ["Mr. Wang sure", "Mr. Huang sure"]
+  - ["Mr. Wang, when", "Mr. Huang, when"]
+  - ["Alice Wang", "Alice Huang"]
+  - ["Mr. Wang, I'd", "Mr. Huang, I'd"]
+  - ["Mr. Wang, this", "Mr. Huang, this"]
+  - ["Mr. Wang, do", "Mr. Huang, do"]
+  - ["Mr. Wang, you", "Mr. Huang, you"]
+  - ["Cravel", "Cramer"]
+  - ["Reid", "Reed"]
+  - ["Haggerty", "Hagerty"]
