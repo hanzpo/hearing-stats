@@ -1,0 +1,162 @@
+slug: muilenburg-2019-10-29
+title: Aviation Safety and the Future of Boeing's 737 MAX
+date: '2019-10-29'
+chamber: senate
+committee: Senate Committee on Commerce, Science, and Transportation
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-116shrg52795/html/CHRG-116shrg52795.htm
+source:
+  kind: youtube
+  id: le_5I_yHgGw
+  publisher: Washington Post
+  format: '251'
+  ext: webm
+  sha256: 9d0bfb27f20e3e13e1846d96a51f5703ec3d8eb8300583075fd2eaf53f3045b3
+people:
+  muilenburg:
+    name: Dennis Muilenburg
+    role: witness
+    title: CEO, Boeing
+  hamilton:
+    name: John Hamilton
+    role: witness
+    title: Chief engineer, Boeing Commercial Airplanes
+  sumwalt:
+    name: Robert Sumwalt
+    role: witness
+    title: Chairman, NTSB
+  hart:
+    name: Christopher Hart
+    role: witness
+    title: Chair, Joint Authorities Technical Review
+  wicker:
+    name: Roger Wicker
+    party: R
+    state: MS
+    role: chair
+  blackburn:
+    name: Marsha Blackburn
+    party: R
+    state: TN
+    role: member
+  blumenthal:
+    name: Richard Blumenthal
+    party: D
+    state: CT
+    role: member
+  blunt:
+    name: Roy Blunt
+    party: R
+    state: MO
+    role: member
+  cantwell:
+    name: Maria Cantwell
+    party: D
+    state: WA
+    role: member
+  capito:
+    name: Shelley Capito
+    party: R
+    state: WV
+    role: member
+  cruz:
+    name: Ted Cruz
+    party: R
+    state: TX
+    role: member
+  duckworth:
+    name: Tammy Duckworth
+    party: D
+    state: IL
+    role: member
+  fischer:
+    name: Deb Fischer
+    party: R
+    state: NE
+    role: member
+  johnson:
+    name: Ron Johnson
+    party: R
+    state: WI
+    role: member
+  klobuchar:
+    name: Amy Klobuchar
+    party: D
+    state: MN
+    role: member
+  markey:
+    name: Ed Markey
+    party: D
+    state: MA
+    role: member
+  moran:
+    name: Jerry Moran
+    party: R
+    state: KS
+    role: member
+  peters:
+    name: Gary Peters
+    party: D
+    state: MI
+    role: member
+  rosen:
+    name: Jacky Rosen
+    party: D
+    state: NV
+    role: member
+  scott:
+    name: Rick Scott
+    party: R
+    state: FL
+    role: member
+  sullivan:
+    name: Dan Sullivan
+    party: R
+    state: AK
+    role: member
+  tester:
+    name: Jon Tester
+    party: D
+    state: MT
+    role: member
+  thune:
+    name: John Thune
+    party: R
+    state: SD
+    role: member
+  udall:
+    name: Tom Udall
+    party: D
+    state: NM
+    role: member
+  wicker_ms:
+    name: Roger Wicker
+    party: R
+    state: MS
+    role: chair
+speakers: {}
+official_labels:
+  Mr. Muilenburg: muilenburg
+  Mr. Hamilton: hamilton
+  Mr. Sumwalt: sumwalt
+  Mr. Hart: hart
+  Mr. Chairman: wicker
+  Senator Blackburn: blackburn
+  Senator Blumenthal: blumenthal
+  Senator Blunt: blunt
+  Senator Cantwell: cantwell
+  Senator Capito: capito
+  Senator Cruz: cruz
+  Senator Duckworth: duckworth
+  Senator Fischer: fischer
+  Senator Johnson: johnson
+  Senator Klobuchar: klobuchar
+  Senator Markey: markey
+  Senator Moran: moran
+  Senator Peters: peters
+  Senator Rosen: rosen
+  Senator Scott: scott
+  Senator Sullivan: sullivan
+  Senator Tester: tester
+  Senator Thune: thune
+  Senator Udall: udall
+  The Chairman: wicker_ms

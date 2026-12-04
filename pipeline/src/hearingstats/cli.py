@@ -100,6 +100,7 @@ def export(slug):
         "title": h["title"],
         "date": str(h["date"]),
         "committee": h["committee"],
+        "chamber": h.get("chamber", "senate"),
         "source": {k: h["source"][k] for k in ("kind", "id", "publisher")},
         "offset": h.get("trim", {}).get("start", 0),
         "notes": h.get("site_notes", []),
@@ -117,7 +118,7 @@ def export(slug):
     idx_path = SITE_DATA / "index.json"
     idx = read_json(idx_path) if idx_path.exists() else []
     idx = [x for x in idx if x["slug"] != slug] + [{
-        "slug": slug, "title": h["title"], "date": str(h["date"]), "committee": h["committee"],
+        "slug": slug, "title": h["title"], "date": str(h["date"]), "committee": h["committee"], "chamber": h.get("chamber", "senate"),
         "witnesses": [v["name"] for v in h["people"].values() if v["role"] == "witness"],
         **summary(data),
         "source": data["source"],

@@ -1,0 +1,309 @@
+slug: zuckerberg-2019-10-23
+title: An Examination of Facebook and Its Impact on the Financial Services and Housing Sectors
+date: '2019-10-23'
+chamber: house
+committee: House Committee on Financial Services
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-116hhrg42452/html/CHRG-116hhrg42452.htm
+source:
+  kind: youtube
+  id: isTB1Bpl9SA
+  publisher: House Financial Services Committee
+  format: '251'
+  ext: webm
+  sha256: c28727e43a5fb85ff0fe041544fa36afec907aed33566040619e83e54975a91e
+people:
+  zuckerberg:
+    name: Mark Zuckerberg
+    role: witness
+    title: CEO, Facebook
+  waters:
+    name: Maxine Waters
+    party: D
+    state: CA
+    role: chair
+  barr:
+    name: Andy Barr
+    party: R
+    state: KY
+    role: member
+  budd:
+    name: Ted Budd
+    party: R
+    state: NC
+    role: member
+  casten:
+    name: Sean Casten
+    party: D
+    state: IL
+    role: member
+  clay:
+    name: Lacy Clay
+    party: D
+    state: MO
+    role: member
+  cleaver:
+    name: Emanuel Cleaver
+    party: D
+    state: MO
+    role: member
+  davidson:
+    name: Warren Davidson
+    party: R
+    state: OH
+    role: member
+  emmer:
+    name: Tom Emmer
+    party: R
+    state: MN
+    role: member
+  foster:
+    name: Bill Foster
+    party: D
+    state: IL
+    role: member
+  gooden:
+    name: Lance Gooden
+    party: R
+    state: TX
+    role: member
+  gottheimer:
+    name: Josh Gottheimer
+    party: D
+    state: NJ
+    role: member
+  green:
+    name: Al Green
+    party: D
+    state: TX
+    role: member
+  hill:
+    name: French Hill
+    party: R
+    state: AR
+    role: member
+  himes:
+    name: Jim Himes
+    party: D
+    state: CT
+    role: member
+  hollingsworth:
+    name: Trey Hollingsworth
+    party: R
+    state: IN
+    role: member
+  huizenga:
+    name: Bill Huizenga
+    party: R
+    state: MI
+    role: member
+  kustoff:
+    name: David Kustoff
+    party: R
+    state: TN
+    role: member
+  loudermilk:
+    name: Barry Loudermilk
+    party: R
+    state: GA
+    role: member
+  lucas:
+    name: Frank Lucas
+    party: R
+    state: OK
+    role: member
+  luetkemeyer:
+    name: Blaine Luetkemeyer
+    party: R
+    state: MO
+    role: member
+  mcadams:
+    name: Ben McAdams
+    party: D
+    state: UT
+    role: member
+  mchenry:
+    name: Patrick McHenry
+    party: R
+    state: NC
+    role: member
+  meeks:
+    name: Gregory Meeks
+    party: D
+    state: NY
+    role: member
+  perlmutter:
+    name: Ed Perlmutter
+    party: D
+    state: CO
+    role: member
+  phillips:
+    name: Dean Phillips
+    party: D
+    state: MN
+    role: member
+  posey:
+    name: Bill Posey
+    party: R
+    state: FL
+    role: member
+  riggleman:
+    name: Denver Riggleman
+    party: R
+    state: VA
+    role: member
+  rose:
+    name: John Rose
+    party: R
+    state: TN
+    role: member
+  sannicolas:
+    name: Michael San Nicolas
+    party: D
+    state: GU
+    role: member
+  sannicolas_gu:
+    name: Michael San Nicolas
+    party: D
+    state: GU
+    role: member
+  scott:
+    name: David Scott
+    party: D
+    state: GA
+    role: member
+  sherman:
+    name: Brad Sherman
+    party: D
+    state: CA
+    role: member
+  stivers:
+    name: Steve Stivers
+    party: R
+    state: OH
+    role: member
+  tipton:
+    name: Scott Tipton
+    party: R
+    state: CO
+    role: member
+  vargas:
+    name: Juan Vargas
+    party: D
+    state: CA
+    role: member
+  williams:
+    name: Roger Williams
+    party: R
+    state: TX
+    role: member
+  axne:
+    name: Cynthia Axne
+    party: D
+    state: IA
+    role: member
+  beatty:
+    name: Joyce Beatty
+    party: D
+    state: OH
+    role: member
+  maloney:
+    name: Carolyn Maloney
+    party: D
+    state: NY
+    role: member
+  wagner:
+    name: Ann Wagner
+    party: R
+    state: MO
+    role: member
+  adams:
+    name: Alma Adams
+    party: D
+    state: NC
+    role: member
+  dean:
+    name: Madeleine Dean
+    party: D
+    state: PA
+    role: member
+  ocasiocortez:
+    name: Alexandria Ocasio-Cortez
+    party: D
+    state: NY
+    role: member
+  porter:
+    name: Katie Porter
+    party: D
+    state: CA
+    role: member
+  pressley:
+    name: Ayanna Pressley
+    party: D
+    state: MA
+    role: member
+  tlaib:
+    name: Rashida Tlaib
+    party: D
+    state: MI
+    role: member
+  velazquez:
+    name: Nydia Velázquez
+    party: D
+    state: NY
+    role: member
+  wexton:
+    name: Jennifer Wexton
+    party: D
+    state: VA
+    role: member
+speakers: {}
+official_labels:
+  Mr. Zuckerberg: zuckerberg
+  Chairwoman Waters: waters
+  Mr. Barr: barr
+  Mr. Budd: budd
+  Mr. Casten: casten
+  Mr. Clay: clay
+  Mr. Cleaver: cleaver
+  Mr. Davidson: davidson
+  Mr. Emmer: emmer
+  Mr. Foster: foster
+  Mr. Gooden: gooden
+  Mr. Gottheimer: gottheimer
+  Mr. Green: green
+  Mr. Hill: hill
+  Mr. Himes: himes
+  Mr. Hollingsworth: hollingsworth
+  Mr. Huizenga: huizenga
+  Mr. Kustoff: kustoff
+  Mr. Loudermilk: loudermilk
+  Mr. Lucas: lucas
+  Mr. Luetkemeyer: luetkemeyer
+  Mr. McAdams: mcadams
+  Mr. McHenry: mchenry
+  Mr. Meeks: meeks
+  Mr. Perlmutter: perlmutter
+  Mr. Phillips: phillips
+  Mr. Posey: posey
+  Mr. Riggleman: riggleman
+  Mr. Rose: rose
+  Mr. San Nicholas: sannicolas
+  Mr. San Nicolas: sannicolas_gu
+  Mr. Scott: scott
+  Mr. Sherman: sherman
+  Mr. Stivers: stivers
+  Mr. Tipton: tipton
+  Mr. Vargas: vargas
+  Mr. Williams: williams
+  Mrs. Axne: axne
+  Mrs. Beatty: beatty
+  Mrs. Maloney: maloney
+  Mrs. Wagner: wagner
+  Ms. Adams: adams
+  Ms. Dean: dean
+  Ms. Ocasio-Cortez: ocasiocortez
+  Ms. Porter: porter
+  Ms. Pressley: pressley
+  Ms. Tlaib: tlaib
+  Ms. Velazquez: velazquez
+  Ms. Wexton: wexton

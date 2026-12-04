@@ -1,0 +1,351 @@
+slug: zuckerberg-2018-04-11
+title: 'Facebook: Transparency and Use of Consumer Data'
+date: '2018-04-11'
+chamber: house
+committee: House Committee on Energy and Commerce
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-115hhrg30956/html/CHRG-115hhrg30956.htm
+source:
+  kind: youtube
+  id: 5xoQQdY26Ek
+  publisher: USA TODAY
+  format: '140'
+  ext: m4a
+  sha256: 1aa09eb936463aef631cd99fededb0e704b91ef5faea8fb15170ab3475599840
+people:
+  zuckerberg:
+    name: Mark Zuckerberg
+    role: witness
+    title: CEO, Facebook
+  barton:
+    name: Joe Barton
+    party: R
+    state: TX
+    role: member
+  bilirakis:
+    name: Gus Bilirakis
+    party: R
+    state: FL
+    role: member
+  bucshon:
+    name: Larry Bucshon
+    party: R
+    state: IN
+    role: member
+  burgess:
+    name: Michael Burgess
+    party: R
+    state: TX
+    role: member
+  butterfield:
+    name: G.K. Butterfield
+    party: D
+    state: NC
+    role: member
+  cardenas:
+    name: Tony Cárdenas
+    party: D
+    state: CA
+    role: member
+  carter:
+    name: Buddy Carter
+    party: R
+    state: GA
+    role: member
+  collins:
+    name: Chris Collins
+    party: R
+    state: NY
+    role: member
+  costello:
+    name: Ryan Costello
+    party: R
+    state: PA
+    role: member
+  cramer:
+    name: Kevin Cramer
+    party: R
+    state: ND
+    role: member
+  doyle:
+    name: Michael Doyle
+    party: D
+    state: PA
+    role: member
+  duncan:
+    name: Jeff Duncan
+    party: R
+    state: SC
+    role: member
+  engel:
+    name: Eliot Engel
+    party: D
+    state: NY
+    role: member
+  flores:
+    name: Bill Flores
+    party: R
+    state: TX
+    role: member
+  green:
+    name: Gene Green
+    party: D
+    state: TX
+    role: member
+  griffith:
+    name: Morgan Griffith
+    party: R
+    state: VA
+    role: member
+  guthrie:
+    name: Brett Guthrie
+    party: R
+    state: KY
+    role: member
+  harper:
+    name: Gregg Harper
+    party: R
+    state: MS
+    role: member
+  hudson:
+    name: Richard Hudson
+    party: R
+    state: NC
+    role: member
+  johnson:
+    name: Bill Johnson
+    party: R
+    state: OH
+    role: member
+  kennedy:
+    name: Joseph Kennedy
+    party: D
+    state: MA
+    role: member
+  kinzinger:
+    name: Adam Kinzinger
+    party: R
+    state: IL
+    role: member
+  lance:
+    name: Leonard Lance
+    party: R
+    state: NJ
+    role: member
+  latta:
+    name: Robert Latta
+    party: R
+    state: OH
+    role: member
+  loebsack:
+    name: David Loebsack
+    party: D
+    state: IA
+    role: member
+  long:
+    name: Billy Long
+    party: R
+    state: MO
+    role: member
+  lujan:
+    name: Ben Luján
+    party: D
+    state: NM
+    role: member
+  mckinley:
+    name: David McKinley
+    party: R
+    state: WV
+    role: member
+  mcnerney:
+    name: Jerry McNerney
+    party: D
+    state: CA
+    role: member
+  mullin:
+    name: Markwayne Mullin
+    party: R
+    state: OK
+    role: member
+  olson:
+    name: Pete Olson
+    party: R
+    state: TX
+    role: member
+  pallone:
+    name: Frank Pallone
+    party: D
+    state: NJ
+    role: member
+  peters:
+    name: Scott Peters
+    party: D
+    state: CA
+    role: member
+  ruiz:
+    name: Raul Ruiz
+    party: D
+    state: CA
+    role: member
+  rush:
+    name: Bobby Rush
+    party: D
+    state: IL
+    role: member
+  sarbanes:
+    name: John Sarbanes
+    party: D
+    state: MD
+    role: member
+  scalise:
+    name: Steve Scalise
+    party: R
+    state: LA
+    role: member
+  schrader:
+    name: Kurt Schrader
+    party: D
+    state: OR
+    role: member
+  shimkus:
+    name: John Shimkus
+    party: R
+    state: IL
+    role: member
+  tonko:
+    name: Paul Tonko
+    party: D
+    state: NY
+    role: member
+  upton:
+    name: Fred Upton
+    party: R
+    state: MI
+    role: member
+  walberg:
+    name: Tim Walberg
+    party: R
+    state: MI
+    role: member
+  walden:
+    name: Greg Walden
+    party: R
+    state: OR
+    role: chair
+  welch:
+    name: Peter Welch
+    party: D
+    state: VT
+    role: member
+  blackburn:
+    name: Marsha Blackburn
+    party: R
+    state: TN
+    role: member
+  brooks:
+    name: Susan Brooks
+    party: R
+    state: IN
+    role: member
+  dingell:
+    name: Debbie Dingell
+    party: D
+    state: MI
+    role: member
+  mcmorrisrodgers:
+    name: Cathy McMorris Rodgers
+    party: R
+    state: WA
+    role: member
+  walters:
+    name: Mimi Walters
+    party: R
+    state: CA
+    role: member
+  castor:
+    name: Kathy Castor
+    party: D
+    state: FL
+    role: member
+  clarke:
+    name: Yvette Clarke
+    party: D
+    state: NY
+    role: member
+  degette:
+    name: Diana DeGette
+    party: D
+    state: CO
+    role: member
+  eshoo:
+    name: Anna Eshoo
+    party: D
+    state: CA
+    role: member
+  matsui:
+    name: Doris Matsui
+    party: D
+    state: CA
+    role: member
+  schakowsky:
+    name: Jan Schakowsky
+    party: D
+    state: IL
+    role: member
+speakers: {}
+official_labels:
+  Mr. Zuckerberg: zuckerberg
+  Mr. Barton: barton
+  Mr. Bilirakis: bilirakis
+  Mr. Bucshon: bucshon
+  Mr. Burgess: burgess
+  Mr. Butterfield: butterfield
+  Mr. Cardenas: cardenas
+  Mr. Carter: carter
+  Mr. Collins: collins
+  Mr. Costello: costello
+  Mr. Cramer: cramer
+  Mr. Doyle: doyle
+  Mr. Duncan: duncan
+  Mr. Engel: engel
+  Mr. Flores: flores
+  Mr. Green: green
+  Mr. Griffith: griffith
+  Mr. Guthrie: guthrie
+  Mr. Harper: harper
+  Mr. Hudson: hudson
+  Mr. Johnson: johnson
+  Mr. Kennedy: kennedy
+  Mr. Kinzinger: kinzinger
+  Mr. Lance: lance
+  Mr. Latta: latta
+  Mr. Loebsack: loebsack
+  Mr. Long: long
+  Mr. Lujan: lujan
+  Mr. McKinley: mckinley
+  Mr. McNerney: mcnerney
+  Mr. Mullin: mullin
+  Mr. Olson: olson
+  Mr. Pallone: pallone
+  Mr. Peters: peters
+  Mr. Ruiz: ruiz
+  Mr. Rush: rush
+  Mr. Sarbanes: sarbanes
+  Mr. Scalise: scalise
+  Mr. Schrader: schrader
+  Mr. Shimkus: shimkus
+  Mr. Tonko: tonko
+  Mr. Upton: upton
+  Mr. Walberg: walberg
+  Mr. Walden: walden
+  Mr. Welch: welch
+  Mrs. Blackburn: blackburn
+  Mrs. Brooks: brooks
+  Mrs. Dingell: dingell
+  Mrs. McMorris Rodgers: mcmorrisrodgers
+  Mrs. Walters: walters
+  Ms. Castor: castor
+  Ms. Clarke: clarke
+  Ms. DeGette: degette
+  Ms. Eshoo: eshoo
+  Ms. Matsui: matsui
+  Ms. Schakowsky: schakowsky

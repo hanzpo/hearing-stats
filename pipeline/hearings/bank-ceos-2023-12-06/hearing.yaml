@@ -1,0 +1,182 @@
+slug: bank-ceos-2023-12-06
+title: Annual Oversight of Wall Street Firms
+date: '2023-12-06'
+chamber: senate
+committee: Senate Committee on Banking, Housing, and Urban Affairs
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-118shrg57430/html/CHRG-118shrg57430.htm
+source:
+  kind: youtube
+  id: Pi9wSjYBMJU
+  publisher: CNBC Television
+  format: '251'
+  ext: webm
+  sha256: 016885d24aa50945b8d23adaa45053410228570067c8ce11cba4ad8b278bf308
+people:
+  dimon:
+    name: Jamie Dimon
+    role: witness
+    title: CEO, JPMorgan Chase
+  moynihan:
+    name: Brian Moynihan
+    role: witness
+    title: CEO, Bank of America
+  solomon:
+    name: David Solomon
+    role: witness
+    title: CEO, Goldman Sachs
+  fraser:
+    name: Jane Fraser
+    role: witness
+    title: CEO, Citigroup
+  scharf:
+    name: Charles Scharf
+    role: witness
+    title: CEO, Wells Fargo
+  gorman:
+    name: James Gorman
+    role: witness
+    title: CEO, Morgan Stanley
+  ohanley:
+    name: Ronald O'Hanley
+    role: witness
+    title: CEO, State Street
+  vince:
+    name: Robin Vince
+    role: witness
+    title: CEO, BNY Mellon
+  brown:
+    name: Sherrod Brown
+    party: D
+    state: OH
+    role: chair
+  britt:
+    name: Katie Britt
+    party: R
+    state: AL
+    role: member
+  butler:
+    name: Laphonza Butler
+    party: D
+    state: CA
+    role: member
+  cortezmasto:
+    name: Catherine Cortez Masto
+    party: D
+    state: NV
+    role: member
+  daines:
+    name: Steve Daines
+    party: R
+    state: MT
+    role: member
+  fetterman:
+    name: John Fetterman
+    party: D
+    state: PA
+    role: member
+  hagerty:
+    name: Bill Hagerty
+    party: R
+    state: TN
+    role: member
+  kennedy:
+    name: John Kennedy
+    party: R
+    state: LA
+    role: member
+  lummis:
+    name: Cynthia Lummis
+    party: R
+    state: WY
+    role: member
+  menendez:
+    name: Bob Menendez
+    party: D
+    state: NJ
+    role: member
+  reed:
+    name: Jack Reed
+    party: D
+    state: RI
+    role: member
+  rounds:
+    name: Mike Rounds
+    party: R
+    state: SD
+    role: member
+  scott:
+    name: Tim Scott
+    party: R
+    state: SC
+    role: member
+  smith:
+    name: Tina Smith
+    party: D
+    state: MN
+    role: member
+  tester:
+    name: Jon Tester
+    party: D
+    state: MT
+    role: member
+  tillis:
+    name: Thom Tillis
+    party: R
+    state: NC
+    role: member
+  vanhollen:
+    name: Chris Van Hollen
+    party: D
+    state: MD
+    role: member
+  vance:
+    name: J.D. Vance
+    party: R
+    state: OH
+    role: member
+  warner:
+    name: Mark Warner
+    party: D
+    state: VA
+    role: member
+  warnock:
+    name: Raphael Warnock
+    party: D
+    state: GA
+    role: member
+  warren:
+    name: Elizabeth Warren
+    party: D
+    state: MA
+    role: member
+speakers: {}
+official_labels:
+  Mr. Dimon: dimon
+  Mr. Moynihan: moynihan
+  Mr. Solomon: solomon
+  Ms. Fraser: fraser
+  Mr. Scharf: scharf
+  Mr. Gorman: gorman
+  Mr. O'Hanley: ohanley
+  Mr. Vince: vince
+  Chair Brown: brown
+  Senator Britt: britt
+  Senator Butler: butler
+  Senator Cortez Masto: cortezmasto
+  Senator Daines: daines
+  Senator Fetterman: fetterman
+  Senator Hagerty: hagerty
+  Senator Kennedy: kennedy
+  Senator Lummis: lummis
+  Senator Menendez: menendez
+  Senator Reed: reed
+  Senator Rounds: rounds
+  Senator Scott: scott
+  Senator Smith: smith
+  Senator Tester: tester
+  Senator Tillis: tillis
+  Senator Van Hollen: vanhollen
+  Senator Vance: vance
+  Senator Warner: warner
+  Senator Warnock: warnock
+  Senator Warren: warren

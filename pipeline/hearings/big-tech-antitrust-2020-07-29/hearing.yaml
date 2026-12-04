@@ -1,0 +1,133 @@
+slug: big-tech-antitrust-2020-07-29
+title: 'Online Platforms and Market Power, Part 6: Examining the Dominance of Amazon, Apple, Facebook, and Google'
+date: '2020-07-29'
+chamber: house
+committee: House Judiciary Subcommittee on Antitrust, Commercial and Administrative Law
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-116hhrg41317/html/CHRG-116hhrg41317.htm
+source:
+  kind: youtube
+  id: nvrn35A8_9M
+  publisher: Bloomberg News
+  format: '251'
+  ext: webm
+  sha256: 488371d3496ffb2224337248c8bc461edd3ca1ce705e9168c95eaca68482dd2c
+people:
+  bezos:
+    name: Jeff Bezos
+    role: witness
+    title: CEO, Amazon
+  cook:
+    name: Tim Cook
+    role: witness
+    title: CEO, Apple
+  pichai:
+    name: Sundar Pichai
+    role: witness
+    title: CEO, Alphabet
+  zuckerberg:
+    name: Mark Zuckerberg
+    role: witness
+    title: CEO, Facebook
+  nadler:
+    name: Jerrold Nadler
+    party: D
+    state: NY
+    role: member
+  armstrong:
+    name: Kelly Armstrong
+    party: R
+    state: ND
+    role: member
+  buck:
+    name: Ken Buck
+    party: R
+    state: CO
+    role: member
+  cicilline:
+    name: David Cicilline
+    party: D
+    state: RI
+    role: chair
+  gaetz:
+    name: Matt Gaetz
+    party: R
+    state: FL
+    role: member
+  johnson:
+    name: Hank Johnson
+    party: D
+    state: GA
+    role: member
+  jordan:
+    name: Jim Jordan
+    party: R
+    state: OH
+    role: member
+  neguse:
+    name: Joe Neguse
+    party: D
+    state: CO
+    role: member
+  raskin:
+    name: Jamie Raskin
+    party: D
+    state: MD
+    role: member
+  sensenbrenner:
+    name: James Sensenbrenner
+    party: R
+    state: WI
+    role: member
+  steube:
+    name: Gregory Steube
+    party: R
+    state: FL
+    role: member
+  steube_fl:
+    name: Gregory Steube
+    party: R
+    state: FL
+    role: member
+  demings:
+    name: Val Demings
+    party: D
+    state: FL
+    role: member
+  mcbath:
+    name: Lucy McBath
+    party: D
+    state: GA
+    role: member
+  jayapal:
+    name: Pramila Jayapal
+    party: D
+    state: WA
+    role: member
+  scanlon:
+    name: Mary Scanlon
+    party: D
+    state: PA
+    role: member
+speakers: {}
+official_labels:
+  Mr. Bezos: bezos
+  Mr. Cook: cook
+  Mr. Pichai: pichai
+  Mr. Zuckerberg: zuckerberg
+  Chairman Nadler: nadler
+  Mr. Armstrong: armstrong
+  Mr. Buck: buck
+  Mr. Cicilline: cicilline
+  Mr. Gaetz: gaetz
+  Mr. Johnson: johnson
+  Mr. Jordan: jordan
+  Mr. Nadler: nadler
+  Mr. Neguse: neguse
+  Mr. Raskin: raskin
+  Mr. Sensenbrenner: sensenbrenner
+  Mr. Steub: steube
+  Mr. Steube: steube_fl
+  Mrs. Demings: demings
+  Mrs. McBath: mcbath
+  Ms. Jayapal: jayapal
+  Ms. Scanlon: scanlon

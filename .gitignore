@@ -9,3 +9,4 @@ pipeline/data/work/
 *.mp4
 *.m4a
 .env
+pipeline/data/legislators/

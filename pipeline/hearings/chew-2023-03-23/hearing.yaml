@@ -1,0 +1,321 @@
+slug: chew-2023-03-23
+title: 'TikTok: How Congress Can Safeguard American Data Privacy and Protect Children from Online Harms'
+date: '2023-03-23'
+chamber: house
+committee: House Committee on Energy and Commerce
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-118hhrg53839/html/CHRG-118hhrg53839.htm
+source:
+  kind: youtube
+  id: xenDgmLSOXM
+  publisher: CNBC Television
+  format: '251'
+  ext: webm
+  sha256: a7385e6057b74cec6c42ba2931a9e80e8e3c79ad45027ce879eb1205b59818b3
+people:
+  chew:
+    name: Shou Chew
+    role: witness
+    title: CEO, TikTok
+  allen:
+    name: Rick Allen
+    party: R
+    state: GA
+    role: member
+  armstrong:
+    name: Kelly Armstrong
+    party: R
+    state: ND
+    role: member
+  balderson:
+    name: Troy Balderson
+    party: R
+    state: OH
+    role: member
+  bilirakis:
+    name: Gus Bilirakis
+    party: R
+    state: FL
+    role: member
+  burgess:
+    name: Michael Burgess
+    party: R
+    state: TX
+    role: member
+  cardenas:
+    name: Tony Cárdenas
+    party: D
+    state: CA
+    role: member
+  carter:
+    name: Buddy Carter
+    party: R
+    state: GA
+    role: member
+  crenshaw:
+    name: Dan Crenshaw
+    party: R
+    state: TX
+    role: member
+  curtis:
+    name: John Curtis
+    party: R
+    state: UT
+    role: member
+  duncan:
+    name: Jeff Duncan
+    party: R
+    state: SC
+    role: member
+  dunn:
+    name: Neal Dunn
+    party: R
+    state: FL
+    role: member
+  fulcher:
+    name: Russ Fulcher
+    party: R
+    state: ID
+    role: member
+  griffith:
+    name: Morgan Griffith
+    party: R
+    state: VA
+    role: member
+  guthrie:
+    name: Brett Guthrie
+    party: R
+    state: KY
+    role: member
+  hudson:
+    name: Richard Hudson
+    party: R
+    state: NC
+    role: member
+  johnson:
+    name: Bill Johnson
+    party: R
+    state: OH
+    role: member
+  joyce:
+    name: John Joyce
+    party: R
+    state: PA
+    role: member
+  latta:
+    name: Robert Latta
+    party: R
+    state: OH
+    role: member
+  obernolte:
+    name: Jay Obernolte
+    party: R
+    state: CA
+    role: member
+  pallone:
+    name: Frank Pallone
+    party: D
+    state: NJ
+    role: member
+  palmer:
+    name: Gary Palmer
+    party: R
+    state: AL
+    role: member
+  pence:
+    name: Greg Pence
+    party: R
+    state: IN
+    role: member
+  peters:
+    name: Scott Peters
+    party: D
+    state: CA
+    role: member
+  pfluger:
+    name: August Pfluger
+    party: R
+    state: TX
+    role: member
+  ruiz:
+    name: Raul Ruiz
+    party: D
+    state: CA
+    role: member
+  sarbanes:
+    name: John Sarbanes
+    party: D
+    state: MD
+    role: member
+  soto:
+    name: Darren Soto
+    party: D
+    state: FL
+    role: member
+  tonko:
+    name: Paul Tonko
+    party: D
+    state: NY
+    role: member
+  veasey:
+    name: Marc Veasey
+    party: D
+    state: TX
+    role: member
+  walberg:
+    name: Tim Walberg
+    party: R
+    state: MI
+    role: member
+  weber:
+    name: Randy Weber
+    party: R
+    state: TX
+    role: member
+  cammack:
+    name: Kat Cammack
+    party: R
+    state: FL
+    role: member
+  dingell:
+    name: Debbie Dingell
+    party: D
+    state: MI
+    role: member
+  fletcher:
+    name: Lizzie Fletcher
+    party: D
+    state: TX
+    role: member
+  harshbarger:
+    name: Diana Harshbarger
+    party: R
+    state: TN
+    role: member
+  lesko:
+    name: Debbie Lesko
+    party: R
+    state: AZ
+    role: member
+  millermeeks:
+    name: Mariannette Miller-Meeks
+    party: R
+    state: IA
+    role: member
+  mcmorrisrodgers:
+    name: Cathy McMorris Rodgers
+    party: R
+    state: WA
+    role: chair
+  trahan:
+    name: Lori Trahan
+    party: D
+    state: MA
+    role: member
+  barragan:
+    name: Nanette Barragán
+    party: D
+    state: CA
+    role: member
+  bluntrochester:
+    name: Lisa Blunt Rochester
+    party: D
+    state: DE
+    role: member
+  castor:
+    name: Kathy Castor
+    party: D
+    state: FL
+    role: member
+  clarke:
+    name: Yvette Clarke
+    party: D
+    state: NY
+    role: member
+  craig:
+    name: Angie Craig
+    party: D
+    state: MN
+    role: member
+  degette:
+    name: Diana DeGette
+    party: D
+    state: CO
+    role: member
+  eshoo:
+    name: Anna Eshoo
+    party: D
+    state: CA
+    role: member
+  kuster:
+    name: Ann Kuster
+    party: D
+    state: NH
+    role: member
+  matsui:
+    name: Doris Matsui
+    party: D
+    state: CA
+    role: member
+  schakowsky:
+    name: Jan Schakowsky
+    party: D
+    state: IL
+    role: member
+  schrier:
+    name: Kim Schrier
+    party: D
+    state: WA
+    role: member
+speakers: {}
+official_labels:
+  Mr. Chew: chew
+  Mr. Allen: allen
+  Mr. Armstrong: armstrong
+  Mr. Balderson: balderson
+  Mr. Bilirakis: bilirakis
+  Mr. Burgess: burgess
+  Mr. Cardenas: cardenas
+  Mr. Carter: carter
+  Mr. Crenshaw: crenshaw
+  Mr. Curtis: curtis
+  Mr. Duncan: duncan
+  Mr. Dunn: dunn
+  Mr. Fulcher: fulcher
+  Mr. Griffith: griffith
+  Mr. Guthrie: guthrie
+  Mr. Hudson: hudson
+  Mr. Johnson: johnson
+  Mr. Joyce: joyce
+  Mr. Latta: latta
+  Mr. Obernolte: obernolte
+  Mr. Pallone: pallone
+  Mr. Palmer: palmer
+  Mr. Pence: pence
+  Mr. Peters: peters
+  Mr. Pfluger: pfluger
+  Mr. Ruiz: ruiz
+  Mr. Sarbanes: sarbanes
+  Mr. Soto: soto
+  Mr. Tonko: tonko
+  Mr. Veasey: veasey
+  Mr. Walberg: walberg
+  Mr. Weber: weber
+  Mrs. Cammack: cammack
+  Mrs. Dingell: dingell
+  Mrs. Fletcher: fletcher
+  Mrs. Harshbarger: harshbarger
+  Mrs. Lesko: lesko
+  Mrs. Miller-Meeks: millermeeks
+  Mrs. Rodgers: mcmorrisrodgers
+  Mrs. Trahan: trahan
+  Ms. Barragan: barragan
+  Ms. Blunt Rochester: bluntrochester
+  Ms. Castor: castor
+  Ms. Clarke: clarke
+  Ms. Craig: craig
+  Ms. DeGette: degette
+  Ms. Eshoo: eshoo
+  Ms. Kuster: kuster
+  Ms. Matsui: matsui
+  Ms. Schakowsky: schakowsky
+  Ms. Schrier: schrier

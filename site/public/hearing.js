@@ -10,6 +10,10 @@ const isWitness = (id) => role(id) === "witness";
 const many = Object.values(d.people).filter((p) => p.role === "witness").length > 1;
 const W = many ? "the witnesses" : "the witness";
 const Wcap = many ? "Witnesses" : "Witness";
+const house = d.chamber === "house";
+const Q = house ? "representatives" : "senators";
+const Q1 = house ? "representative" : "senator";
+const Q1cap = house ? "Representative" : "Senator";
 
 document.title = `${S.wit.map((w) => who(d, w)).join(", ")} · Hearing stats`;
 document.getElementById("title").textContent = S.wit.map((w) => who(d, w)).join(", ");
@@ -25,8 +29,8 @@ for (const n of d.notes || []) document.getElementById("meta").after(el("p", { c
 document.getElementById("numbers").append(
   ...[
     [pct(S.share), `of question time was ${W}`],
-    [S.byQ, `times senators interrupted ${W}`],
-    [S.byW, `times ${W} interrupted a senator`],
+    [S.byQ, `times ${Q} interrupted ${W}`],
+    [S.byW, `times ${W} interrupted a ${Q1}`],
     [S.rounds, "questioning rounds"],
   ].map(([n, l]) => el("div", {}, el("b", {}, String(n)), el("span", {}, l))),
 );
@@ -71,14 +75,14 @@ tl.addEventListener("click", (e) => {
   seek(((e.clientX - r.left) / r.width) * d.duration);
 });
 document.getElementById("legend").append(
-  ...[["var(--witness)", Wcap], ["var(--questioner)", "Senators"], ["var(--chair)", "Chair"], ["var(--mark)", "Interruption"]].map(([c, l]) =>
+  ...[["var(--witness)", Wcap], ["var(--questioner)", house ? "Representatives" : "Senators"], ["var(--chair)", "Chair"], ["var(--mark)", "Interruption"]].map(([c, l]) =>
     el("span", {}, el("i", { style: `background:${c}` }), l),
   ),
 );
 
 const cols = [
-  ["Senator", (r) => who(d, r.questioner), false],
-  ["Senator talk", (r) => r.questioner_seconds, true],
+  [Q1cap, (r) => who(d, r.questioner), false],
+  [`${Q1cap} talk`, (r) => r.questioner_seconds, true],
   ["Witness talk", (r) => r.witness_seconds, true],
   ["Witness share", (r) => r.witness_seconds / (r.witness_seconds + r.questioner_seconds || 1), true],
   [`Cut off ${many ? "witnesses" : "witness"}`, (r) => r.interruptions_by_questioner, true],
@@ -149,7 +153,7 @@ const cards = [
       .map((r) => [...namedAt(r.questioner, r.s), pct(roundShare(r)), r.s])],
   ["Longest witness answers",
     longest((t) => isWitness(t.p)).map((t) => [...namedAt(t.p, t.s), minutes(t.e - t.s), t.s])],
-  ["Longest senator turns",
+  [`Longest ${Q1} turns`,
     longest((t) => !isWitness(t.p) && d.people[t.p]).map((t) => [...namedAt(t.p, t.s), minutes(t.e - t.s), t.s])],
 ];
 

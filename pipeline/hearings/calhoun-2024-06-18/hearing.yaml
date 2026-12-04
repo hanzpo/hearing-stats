@@ -1,0 +1,63 @@
+slug: calhoun-2024-06-18
+title: 'Boeing''s Broken Safety Culture: CEO Dave Calhoun Testifies'
+date: '2024-06-18'
+chamber: senate
+committee: Senate Homeland Security Permanent Subcommittee on Investigations
+official_transcript: https://www.govinfo.gov/content/pkg/CHRG-118shrg56049/html/CHRG-118shrg56049.htm
+source:
+  kind: youtube
+  id: 4CyukZGmOlY
+  publisher: CBS News
+  format: '251'
+  ext: webm
+  sha256: 4209fb379aa979c8bcca787144cb8c749558a43aa55fe8382624fdaf89dca6b6
+people:
+  calhoun:
+    name: Dave Calhoun
+    role: witness
+    title: CEO, Boeing
+  mckenzie:
+    name: Howard McKenzie
+    role: witness
+    title: Chief engineer, Boeing
+  blumenthal:
+    name: Richard Blumenthal
+    party: D
+    state: CT
+    role: chair
+  butler:
+    name: Laphonza Butler
+    party: D
+    state: CA
+    role: member
+  hassan:
+    name: Maggie Hassan
+    party: D
+    state: NH
+    role: member
+  hawley:
+    name: Josh Hawley
+    party: R
+    state: MO
+    role: member
+  johnson:
+    name: Ron Johnson
+    party: R
+    state: WI
+    role: member
+  marshall:
+    name: Roger Marshall
+    party: R
+    state: KS
+    role: member
+speakers: {}
+official_labels:
+  Mr. Calhoun: calhoun
+  Mr. McKenzie: mckenzie
+  Senator Blumenthal: blumenthal
+  Senator Butler: butler
+  Senator Hassan: hassan
+  Senator Hawley: hawley
+  Senator Johnson: johnson
+  Senator Marshal: marshall
+  Senator Marshall: marshall
